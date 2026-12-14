@@ -1,0 +1,145 @@
+<?xml version="1.0" encoding="utf-8"?>
+<window>
+  <id>155109</id>
+  <defaultcontrol>50</defaultcontrol>
+  <allowoverlay>no</allowoverlay>
+  <controls>
+	<control>
+		<description>BG</description>
+		<type>image</type>
+		<id>1</id>
+		<width>1920</width>
+		<height>1080</height>
+	</control>
+	<control>
+		<description>viewport list</description>
+		<type>image</type>
+		<id>0</id>
+		<posX>0</posX>
+		<posY>92</posY>
+		<width>1893</width>
+		<height>795</height>
+		<texture>viewport_settings.png</texture>
+	</control>
+	
+	<control>
+		<description>RSS background</description>
+		<type>image</type>
+		<id>0</id>
+		<posX>0</posX>
+		<posY>829</posY>
+		<width>1865</width>
+		<height>96</height>
+		<texture>basichome_rss_bg.png</texture>
+	</control>
+    
+	<control Style="HeaderLabels">
+		<animation effect="fade" start="0" end="100" time="300" delay="350">WindowOpen</animation>
+		<animation effect="fade" start="100" end="0" time="0" delay="0">WindowClose</animation>
+		<type>label</type>
+		<description>Settings label</description>
+		<id>121</id>
+		<posX>185</posX>
+		<posY>38</posY>
+		<width>500</width>
+		<label>897</label>
+		<font>font22</font>
+	</control>
+	
+	<control Style="BlueColor">
+		<animation effect="fade" start="0" end="100" time="300" delay="350">WindowOpen</animation>
+		<animation effect="fade" start="100" end="0" time="0" delay="0">WindowClose</animation>
+		<type>label</type>
+		<description>Settings label</description>
+		<id>0</id>
+        <posX>600</posX>
+        <posY>875</posY>
+		<width>500</width>
+		<label>SkinSettings</label>
+		<align>left</align>
+		<font>font12</font>
+	</control>
+	
+    <control>
+      <type>group</type>
+      <description>group element</description>
+		<animation effect="fade" start="0" end="100" time="300" delay="350">WindowOpen</animation>
+		<animation effect="fade" start="100" end="0" time="0" delay="0">WindowClose</animation>
+	  <posX>130</posX>
+	  <posY>156</posY>
+      <layout>StackLayout</layout>
+      <control>
+        <description>MovingPictures Settings</description>
+        <type>button</type>
+        <id>50</id>
+	    <label>-</label>
+        <onleft>50</onleft>
+        <onright>50</onright>
+        <onup>53</onup>
+        <ondown>54</ondown>
+      </control>
+      <control>
+        <description>MovingPictures Settings</description>
+        <type>button</type>
+        <id>54</id>
+	    <label>-</label>
+        <onleft>54</onleft>
+        <onright>54</onright>
+        <onup>50</onup>
+        <ondown>51</ondown>
+      </control>
+      <control>
+        <description>TV Settings</description>
+        <type>button</type>
+        <id>51</id>
+	    <label>-</label>
+        <onleft>51</onleft>
+        <onright>51</onright>
+        <onup>54</onup>
+        <ondown>52</ondown>
+      </control>
+      <control>
+        <description>TVSeries Settings</description>
+        <type>button</type>
+        <id>52</id>
+	    <label>-</label>
+        <onleft>52</onleft>
+        <onright>52</onright>
+        <onup>51</onup>
+        <ondown>56</ondown>
+      </control>
+      <control>
+        <description>Video Settings</description>
+        <type>button</type>
+        <id>56</id>
+	    <label>-</label>
+        <onleft>53</onleft>
+        <onright>53</onright>
+        <onup>52</onup>
+        <ondown>55</ondown>
+      </control>
+      <control>
+        <description>Misc Settings</description>
+        <type>button</type>
+        <id>55</id>
+	    <label>-</label>
+        <onleft>55</onleft>
+        <onright>55</onright>
+        <onup>56</onup>
+        <ondown>53</ondown>
+      </control>
+      <control>
+        <description>Skin Update</description>
+        <type>button</type>
+        <id>53</id>
+	    <label>-</label>
+        <onleft>53</onleft>
+        <onright>53</onright>
+        <onup>55</onup>
+        <ondown>50</ondown>
+      </control>
+    </control>
+    <import>common.time.xml</import>
+	<import>avallanche.version.xml</import>
+  </controls>
+</window>

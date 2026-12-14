@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+	<id>3002</id>
+	<defaultcontrol>2</defaultcontrol>
+	<allowoverlay>no</allowoverlay>
+	<controls>
+
+
+		<control>
+			<description>rec logo</description>
+			<type>image</type>
+			<id>4</id>
+			<posX>182</posX>
+			<posY>15</posY>
+			<width>72</width>
+			<height>30</height>
+			<texture>rec_indicator.png</texture>
+			<animation effect="fade" start="100" end="40" time="600" delay="200" tween="cubic" easing="inout" condition="true" pulse="true">Conditional</animation>
+			<animation effect="fade" start="0" end="100" time="300" delay="350">WindowOpen</animation>
+			<animation effect="fade" start="100" end="0" time="0" delay="0">WindowClose</animation>
+		</control>
+
+	</controls>
+</window>

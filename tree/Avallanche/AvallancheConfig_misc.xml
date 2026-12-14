@@ -1,0 +1,178 @@
+<?xml version="1.0" encoding="utf-8"?>
+<window>
+  <id>155110</id>
+  <defaultcontrol>2</defaultcontrol>
+  <allowoverlay>no</allowoverlay>
+  <controls>
+<import>settings.menu.xml</import>
+	
+	<control Style="BlueColor">
+		<type>label</type>
+		<description>Settings label</description>
+		<id>0</id>
+        <posX>600</posX>
+        <posY>875</posY>
+		<width>500</width>
+		<label>#Avallanche.SkinSettings | #Avallanche.SkinSettingsMisc</label>
+		<align>left</align>
+		<font>font12</font>
+		<animation effect="fade" start="0" end="100" time="300" delay="350">WindowOpen</animation>
+		<animation effect="fade" start="100" end="0" time="0" delay="0">WindowClose</animation>
+	</control>
+	
+	<control Style="BlueColor">
+		<type>label</type>
+		<id>1</id>
+		<posX>766</posX>
+		<posY>158</posY>
+		<width>500</width>
+		<label>Miscellaneous</label>
+		<font>font20</font>
+	</control>
+
+      <control Style="SettingsButtonLarge">
+        <description>Disable Poster</description>
+        <type>checkbutton</type>
+        <id>11</id>
+		<label>Disable display of Poster in listview</label>
+		<posX>736</posX>
+		<posY>272</posY>
+        <onleft>10011</onleft>
+        <onright>4</onright>
+        <onup>10</onup>
+        <ondown>2</ondown>
+	<visible>!Control.IsVisible(7)</visible>
+      </control>	
+	
+      <control Style="SettingsButtonLarge">
+        <description>Hide Poster</description>
+        <type>checkbutton</type>
+        <id>2</id>
+		<label>Hide Poster on listview when not scrolling</label>
+		<posX>736</posX>
+		<posY>324</posY>
+        <onleft>10011</onleft>
+        <onright>4</onright>
+        <onup>11</onup>
+        <ondown>3</ondown>
+      </control>
+	  
+      <control Style="SettingsButtonLarge">
+        <description>Show RSS on Basichome/Home</description>
+        <type>checkbutton</type>
+        <id>3</id>
+		<label>Enable RSS Feeds on BasicHome/Home</label>
+		<posX>736</posX>
+		<posY>376</posY>
+        <onleft>10011</onleft>
+        <onright>4</onright>
+        <onup>2</onup>
+        <ondown>4</ondown>
+      </control>
+	  
+      <control Style="SettingsButtonLarge">
+        <description>Show Hidden Menu Image</description>
+        <type>checkbutton</type>
+        <id>4</id>
+		<label>Show Hidden Menu Image</label>
+		<posX>736</posX>
+		<posY>428</posY>
+        <onleft>10011</onleft>
+        <onright>4</onright>
+        <onup>3</onup>
+        <ondown>5</ondown>
+      </control>
+      
+      <control Style="SettingsButtonLarge">
+        <description>larger fonts</description>
+        <type>checkbutton</type>
+        <id>5</id>
+		<posX>736</posX>
+		<posY>480</posY>
+        <onleft>10011</onleft>
+        <onright>4</onright>
+        <onup>4</onup>
+        <ondown>7</ondown>
+	<visible>!Control.IsVisible(7)</visible>
+      </control>
+      
+      <control Style="SettingsButtonLarge">
+        <description>5 Day Weather</description>
+        <type>checkbutton</type>
+        <id>7</id>
+		<posX>736</posX>
+		<posY>480</posY>
+        <onleft>10011</onleft>
+        <onright>4</onright>
+        <onup>5</onup>
+        <ondown>6</ondown>
+      </control>
+      
+      <control Style="SettingsButtonLarge">
+        <description>Transparency/Opacity Settings</description>
+        <type>button</type>
+        <id>6</id>
+		<posX>736</posX>
+		<posY>532</posY>
+        <onleft>10011</onleft>
+        <onright>4</onright>
+        <onup>7</onup>
+        <ondown>8</ondown>
+      </control>
+      
+      <control Style="SettingsButtonLarge">
+        <description>Transparency/Opacity Settings</description>
+        <type>button</type>
+        <id>8</id>
+		<posX>736</posX>
+		<posY>532</posY>
+        <onleft>10011</onleft>
+        <onright>4</onright>
+        <onup>6</onup>
+        <ondown>9</ondown>
+	<visible>!Control.IsVisible(7)</visible>
+      </control>
+      
+      <control Style="SettingsButtonLarge">
+        <description>Color Settings</description>
+        <type>button</type>
+        <id>9</id>
+		<posX>736</posX>
+		<posY>584</posY>
+        <onleft>10011</onleft>
+        <onright>4</onright>
+        <onup>8</onup>
+        <ondown>12</ondown>
+      </control>
+
+      <control Style="SettingsButtonLarge">
+        <description>Stop Animation</description>
+        <type>checkbutton</type>
+        <id>12</id>
+	<label>Show Backgroundanimation</label>
+		<posX>736</posX>
+		<posY>636</posY>
+        <onleft>10011</onleft>
+        <onright>4</onright>
+        <onup>8</onup>
+        <ondown>10</ondown>
+      </control>
+
+      <control Style="SettingsButtonLarge">
+        <description>Basichome Hide</description>
+        <type>checkbutton</type>
+        <id>10</id>
+		<label>Basichome Hide</label>
+		<posX>736</posX>
+		<posY>740</posY>
+        <onleft>10011</onleft>
+        <onright>4</onright>
+        <onup>9</onup>
+        <ondown>11</ondown>
+	<visible>!Control.IsVisible(7)</visible>
+      </control>	  
+	  
+<import>common.time.xml</import>
+<import>avallanche.version.xml</import>
+  </controls>
+</window>

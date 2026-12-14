@@ -1,0 +1,38 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+  <controls>
+
+    <control>     
+       	<id>50001</id>
+      	<type>image</type>
+      	<posX>309</posX>
+      	<posY>402</posY>
+      	<width>247</width>
+      	<height>350</height>      
+      	<texture flipY="true" diffuse="Thumb_Mask.png" mask="poster_mask.png">#MediaBrowser.Image.Movie.Primary</texture>
+      	<visible>!string.equals(#MediaBrowser.Selected.Type,Episode) + !Control.HasFocus(10005)</visible>
+     	<animation effect="fade" time="350" delay="520" reversible="false">visible</animation>
+	<animation effect="fade" start="100" end="0" time="0" condition="control.IsVisible(50)">conditional</animation>
+	
+	<animation effect="fade" start="100" end="0" time="0" >WindowClose</animation>
+    </control>
+
+     	<!-- ClearArt MePoMB-->
+
+	 	<control>
+        		<description>MediaBrowser.Image.Movie.Logo</description>        
+        		<type>image</type>
+        		<id>0</id>
+        		<posX>1350</posX>
+        		<posY>250</posY>
+        		<width>250</width>
+        		<height>100</height>        		
+			<animation effect="fade" time="250">Visible</animation>
+			<animation effect="fade" time="0">WindowClose</animation>
+        		<texture>#MediaBrowser.Image.Movie.Logo</texture>
+			<visible>!Control.IsVisible(50) + !Control.HasFocus(10005) + !string.equals(#MediaBrowser.Selected.Type,Episode)</visible>     
+     		</control> 
+
+
+  </controls>
+</window>

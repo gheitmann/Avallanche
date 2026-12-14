@@ -1,0 +1,165 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+<id>508</id>
+<defaultcontrol>20</defaultcontrol>
+<allowoverlay>no</allowoverlay>
+<controls>
+
+		<control>
+			<description>background image</description>
+			<type>image</type>
+			<id>1</id>
+			<width>1920</width>
+			<height>1080</height>
+			<texture>semi_trans_back_general_menu.png</texture>
+			<animation effect="fade" time="200">windowopen</animation>
+			<animation effect="fade" time="100">windowclose</animation>
+		</control>
+
+		<control>
+			<description>listcontrol background</description>
+			<type>image</type>
+			<id>0</id>
+			<posX>367</posX>
+			<posY>80</posY>
+			<width>1286</width>
+			<height>939</height>
+			<texture>movingpictures_details_background.png</texture>			
+		</control>
+
+			
+
+
+	
+    	<control>
+		<type>image</type>
+		<description>Album Art image</description>
+		<id>10</id>
+		<posX>1300</posX>
+		<posY>300</posY>
+		<width>280</width>
+		<height>280</height>
+		<texture mask="basichome_music_mask.png">-</texture>
+		<keepaspectratio>yes</keepaspectratio>
+	</control>
+    
+    
+    <control>
+      <type>label</type>
+      <description>Album Cover Art Label</description>
+      <id>11</id>
+      <posX>1320</posX>
+      <posY>600</posY>
+      <label>4519</label>
+      <font>font12</font>
+      <textcolor>ff6FAFE1</textcolor>
+    </control>
+    <control>
+      <type>fadelabel</type>
+      <description>Artist value</description>
+      <id>12</id>
+      <posX>2448</posX>
+      <posY>167</posY>
+      <width>800</width>
+      <label>-</label>
+      <font>font16</font>
+      <textcolor>ffffffff</textcolor>
+    </control>
+    <control>
+      <type>fadelabel</type>
+      <description>Album value</description>
+      <id>13</id>
+      <posX>2448</posX>
+      <posY>130</posY>
+      <width>800</width>
+      <label>-</label>
+      <font>font16</font>
+      <textcolor>ffffffff</textcolor>
+    </control>
+    <control>
+      <type>label</type>
+      <description>Release year value</description>
+      <id>14</id>
+      <posX>2440</posX>
+      <posY>200</posY>
+      <label>-</label>
+      <font>font16</font>
+      <textcolor>ffffffff</textcolor>
+    </control>
+    <control>
+      <type>label</type>
+      <description>No matches label</description>
+      <id>15</id>
+      <posX>0</posX>
+      <posY>200</posY>
+      <width>1280</width>
+      <align>center</align>
+      <label>4516</label>
+      <visible>false</visible>
+      <font>font18</font>
+      <textcolor>ffffffff</textcolor>
+    </control>
+    <control>
+      <type>listcontrol</type>
+      <description>album view listcontrol</description>
+      <id>25</id>
+      <posX>450</posX>
+      <posY>250</posY>
+      <height>700</height>
+      <width>800</width>
+      <textXOff>10</textXOff>
+      <textYOff>2</textYOff>
+      <textXOff2>800</textXOff2>
+      <textYOff2>60</textYOff2>
+      <textXOff3>76</textXOff3>
+      <textYOff3>32</textYOff3>
+      <PinIconXOff>80</PinIconXOff>
+      <PinIconYOff>34</PinIconYOff>
+      <PinIconWidth>25</PinIconWidth>
+      <PinIconHeight>25</PinIconHeight>
+      <textureHeight>105</textureHeight>
+      <itemWidth>100</itemWidth>
+      <itemHeight>100</itemHeight>
+      <IconXOff>10</IconXOff>
+      <IconYOff>2</IconYOff>
+      <keepaspectratio>yes</keepaspectratio>
+      <font>font13</font>
+      <font2>font10</font2>
+      <font3>font10</font3>      
+      <spinWidth>40</spinWidth>
+      <spinHeight>40</spinHeight>
+      <spinPosX>20</spinPosX>
+      <spinPosY>20</spinPosY>
+      <spaceBetweenItems>0</spaceBetweenItems>
+      <onright>21</onright>
+    </control>
+
+    <control>
+		<type>button</type>
+		<description>Skip button</description>
+		<id>20</id>
+		<posX>450</posX>
+		<posY>680</posY>
+		<onleft>20</onleft>
+		<onright>25</onright>
+		<onup>20</onup>
+		<ondown>21</ondown>
+		<label>4520</label>
+		<width>224</width>
+	</control>
+
+    <control>
+      <type>button</type>
+      <description>Cancel button</description>
+      <id>21</id>
+      <posX>1300</posX>
+      <posY>720</posY>
+      <onleft>21</onleft>
+      <onright>25</onright>
+      <onup>20</onup>
+      <ondown>21</ondown>
+      <label>222</label>
+      <width>224</width>
+    </control>
+</controls>
+</window>

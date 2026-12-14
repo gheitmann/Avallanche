@@ -1,0 +1,1961 @@
+<?xml version="1.0" encoding="utf-8"?>
+<window>
+	<id>7987</id>
+	<defaultcontrol>10000</defaultcontrol>
+	<allowoverlay>no</allowoverlay>
+	<controls>
+
+	<!-- DUMMY LABEL (Movie Thumbs) - MyFilms 6.1.0  -->
+    		<control>
+      			<description>Dummy Label for Movie Thumbs available</description>
+      			<type>label</type>
+      			<id>45</id>
+      			<posX>-50</posX>
+      			<posY>-50</posY>
+      			<visible>false</visible>
+      			<focusable>no</focusable>
+      			<!-- to make a control visible only when movie thumbs are available do this: <visible>control.isvisible(45)</visible> -->
+      			<!-- to make a control invisible when movie thumbs are available do this: <visible>!control.isvisible(45)</visible> -->
+    		</control>
+
+		<control>
+			<type>label</type>
+			<description>(Fanart) - Visible when Fanart found</description>
+			<id>35</id>
+			<posX>0</posX>
+			<posY>0</posY>
+			<visible>yes</visible>
+			<focusable>no</focusable>
+		</control>
+
+		
+		<!--            :: MOVIE BACKDROP ::            -->
+		<control>
+			<description>DEFAULT BACKGROUND</description>
+			<type>image</type>
+			<id>0</id>
+			<posX>0</posX>
+			<posY>0</posY>
+			<width>1920</width>
+			<height>1080</height>
+			<texture>background.png</texture>
+			<shouldCache>true</shouldCache>
+		</control>
+
+		<control>
+			<description>Movie Backdrop</description>
+			<type>image</type>
+			<id>1000</id>
+			<posX>0</posX>
+			<posY>0</posY>
+			<width>1920</width>
+			<height>1080</height>
+			<texture>#myfilms.fanart</texture>	
+			<keepaspectratio>no</keepaspectratio>		
+			<animation effect="fade" time="250">WindowClose</animation>	
+			<animation effect="fade" time="250">WindowOpen</animation>
+		</control>
+
+		<control>
+			<description>Alternate Movie Backdrop</description>
+			<type>multiimage</type>
+			<id>1001</id>
+			<posX>0</posX>
+			<posY>0</posY>
+			<width>1920</width>
+			<height>1080</height>
+			<timeperimage>6000</timeperimage>
+			<fadetime>1500</fadetime>
+			<loop>yes</loop>		  
+			<randomize>true</randomize>
+			<keepaspectratio>no</keepaspectratio> 
+			<animation effect="fade" time="250">WindowClose</animation>	
+			<animation effect="fade" time="250">WindowOpen</animation>
+		</control>
+
+		<!--            :: MAIN DETAILS ::            -->
+
+		<control>
+			<description>Vignette background</description>
+			<type>image</type>
+			<id>0</id>
+			<posX>202</posX>
+			<posY>179</posY>
+			<width>1518</width>
+			<height>872</height>
+			<texture>myfilms_details_bg.png</texture>
+			<visible>![control.hasfocus(10099)|control.hasfocus(10100)]</visible>
+			<animation effect="fade" time="250">WindowClose</animation>	
+			<animation effect="fade" time="0">WindowOpen</animation>
+		</control>
+
+
+		<!-- Mouse Buttons -->
+
+		<control>
+			<description>Overview</description>
+			<type>button</type>
+			<id>10000</id>
+			<posX>248</posX>
+			<posY>155</posY>
+			<width>302</width>
+			<height>99</height>		
+			<onup>10099</onup>
+			<ondown>11899</ondown>
+			<onleft>66610</onleft>
+			<onright>10001</onright>
+			<label>Start/Overview</label>
+			<font>font11</font>
+			<textcolor>white</textcolor>
+			<textcolorNoFocus>ffffffff</textcolorNoFocus>
+			<textYOff>-10</textYOff>				
+			<textalign>center</textalign>	
+			<textureFocus>myfilms_tab_left_focus.png</textureFocus>
+			<textureNoFocus>myfilms_tab_left_nofocus.png</textureNoFocus>
+			<visible allowhiddenfocus="true">![Control.HasFocus(10099)|control.hasfocus(10100)]</visible>
+			<animation effect="fade" time="250">WindowClose</animation>	
+			<animation effect="fade" time="0">WindowOpen</animation>
+		</control>
+
+		<control>
+			<description>Description</description>		
+			<type>button</type>
+			<id>10001</id>
+			<posX>534</posX>
+			<posY>155</posY>
+			<width>302</width>
+			<height>70</height>
+			<onup>10099</onup>
+			<ondown>11899</ondown>
+			<onleft>10000</onleft>
+			<onright>10002</onright>
+			<label>Description</label>
+			<font>font11</font>
+			<textcolor>white</textcolor>
+			<textcolorNoFocus>ffffffff</textcolorNoFocus>
+			<textYOff>4</textYOff>				
+			<textalign>center</textalign>	
+			<textureFocus>myfilms_tab_middle_focus.png</textureFocus>
+			<textureNoFocus>myfilms_tab_middle_nofocus.png</textureNoFocus>
+			<visible allowhiddenfocus="true">![Control.HasFocus(10099)|control.hasfocus(10100)]</visible>
+			<animation effect="fade" time="250">WindowClose</animation>	
+			<animation effect="fade" time="0">WindowOpen</animation>
+		</control>
+
+		<control>
+			<description>Comments</description>		
+			<type>button</type>
+			<id>10002</id>			
+			<posX>819</posX>
+			<posY>155</posY>
+			<width>302</width>
+			<height>70</height>
+			<onup>10099</onup>
+			<ondown>11899</ondown>
+			<onleft>10001</onleft>
+			<onright>10003</onright>
+			<label>Comments</label>
+			<font>font11</font>
+			<textcolor>white</textcolor>
+			<textcolorNoFocus>ffffffff</textcolorNoFocus>	
+			<textYOff>4</textYOff>				
+			<textalign>center</textalign>		
+			<textureFocus>myfilms_tab_middle_focus.png</textureFocus>
+			<textureNoFocus>myfilms_tab_middle_nofocus.png</textureNoFocus>
+			<visible>![Control.HasFocus(10099)|control.hasfocus(10100)]</visible>
+			<animation effect="fade" time="250">WindowClose</animation>	
+			<animation effect="fade" time="0">WindowOpen</animation>
+		</control>
+
+		<control>
+			<description>Actor Details</description>		
+			<type>button</type>
+			<id>10003</id>			
+			<posX>1104</posX>
+			<posY>155</posY>
+			<width>302</width>
+			<height>70</height>
+			<onup>10099</onup>
+			<ondown>11899</ondown>
+			<onleft>10002</onleft>
+			<onright>10004</onright>
+			<label>Actors</label>
+			<font>font11</font>
+			<textcolor>white</textcolor>
+			<textcolorNoFocus>ffffffff</textcolorNoFocus>	
+			<textYOff>4</textYOff>				
+			<textalign>center</textalign>			
+			<textureFocus>myfilms_tab_middle_focus.png</textureFocus>
+			<textureNoFocus>myfilms_tab_middle_nofocus.png</textureNoFocus>
+			<visible>![Control.HasFocus(10099)|control.hasfocus(10100)]</visible>
+			<animation effect="fade" time="250">WindowClose</animation>	
+			<animation effect="fade" time="0">WindowOpen</animation>
+		</control>
+
+		<control>
+			<description>Technical Details</description>		
+			<type>button</type>
+			<id>10004</id>			
+			<posX>1389</posX>
+			<posY>155</posY>
+			<width>285</width>
+			<height>99</height>
+			<onup>10099</onup>
+			<ondown>11899</ondown>
+			<onleft>10003</onleft>
+			<onright>10099</onright>
+			<label>Technical Info</label>
+			<font>font11</font>
+			<textcolor>white</textcolor>
+			<textcolorNoFocus>ffffffff</textcolorNoFocus>	
+			<textYOff>-10</textYOff>	
+			<textalign>center</textalign>				
+			<textureFocus>myfilms_tab_right_focus.png</textureFocus>
+			<textureNoFocus>myfilms_tab_right_nofocus.png</textureNoFocus>
+			<visible>![Control.HasFocus(10099)|control.hasfocus(10100)]</visible>
+			<animation effect="fade" time="250">WindowClose</animation>	
+			<animation effect="fade" time="0">WindowOpen</animation>
+		</control>
+
+		<control>
+			<description>Full Colour Fanart View</description>		
+			<type>button</type>
+			<id>10099</id>			
+			<posX>-2000</posX>
+			<posY>155</posY>
+			<onleft>10000</onleft>
+			<onup>10099</onup>
+			<ondown>11899</ondown>
+			<onright>10100</onright>
+			<label>-</label>
+			<font>font11</font>
+			<textcolor>white</textcolor>
+			<textcolorNoFocus>ffffffff</textcolorNoFocus>				
+			<textureFocus>-</textureFocus>
+			<textureNoFocus>-</textureNoFocus>
+			<animation effect="fade" time="250">WindowClose</animation>	
+			<animation effect="fade" time="0">WindowOpen</animation>		
+		</control>
+	
+		<control>
+      			<type>button</type>
+      			<description>Movie Thumbs View</description>
+      			<posX>2000</posX>
+      			<posY>1</posY>
+      			<id>10100</id>
+      			<onup>10000</onup>
+      			<ondown>10000</ondown>
+      			<onleft>10099</onleft>
+      			<onright>10100</onright>
+      			<label>-</label>
+      			<font>font10</font>
+      			<align>left</align>
+      			<textureFocus>-</textureFocus>
+      			<textureNoFocus>-</textureNoFocus>
+      			<visible>Control.isvisible(35)</visible>
+    		</control>
+    
+
+		<!--            :: HEADER ::            -->
+		<control Style="HeaderLabels">
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+			<type>label</type>
+			<id>1</id>
+			<posX>-2000</posX>
+			<posY>38</posY>
+			<width>500</width>
+			<label>My Films</label>
+			<font>font22</font>
+			<visible>![Control.HasFocus(10099)|control.hasfocus(10100)]</visible>
+		</control>			
+
+		<import>MyFilms.details.hiddenmenu.xml</import>
+		
+		<!--            Buttons            -->
+
+		
+
+		<control>
+			<description>Trailer Button</description>
+			<type>button</type>
+			<posX>470</posX>
+			<posY>840</posY>
+			<id>11899</id>
+			<label>-</label>			
+			<onleft>107</onleft>
+			<onright>10001</onright>
+			<onup>10000</onup>
+			<ondown>10000</ondown>
+			<width>58</width>
+			<height>59</height>			
+			<textureFocus>movie_details_trailer_focus.png</textureFocus>
+			<textureNoFocus>movie_details_trailer_nofocus.png</textureNoFocus>
+			<visible>![Control.HasFocus(10099)|control.hasfocus(10100)]</visible>
+			<animation effect="fade" time="250">Visible</animation>
+			<animation effect="fade" time="0">WindowClose</animation>
+		</control>
+
+		<control>
+			<description>Options</description>
+			<type>button</type>
+			<posX>390</posX>
+			<posY>840</posY>
+			<id>107</id>
+			<label>-</label>
+			<onup>10000</onup>
+			<ondown>10000</ondown>
+			<onleft>110</onleft>
+			<onright>11899</onright>
+			<width>58</width>
+			<height>59</height>					
+			<textureFocus>movie_details_options_focus.png</textureFocus>
+			<textureNoFocus>movie_details_options_nofocus.png</textureNoFocus>
+			<visible>![Control.HasFocus(10099)|control.hasfocus(10100)]</visible>
+			<animation effect="fade" time="250">Visible</animation>
+			<animation effect="fade" time="0">WindowClose</animation>
+		</control>
+		
+		<control>
+			<description>Trakt</description>
+			<type>button</type>
+			<posX>310</posX>
+			<posY>840</posY>
+			<id>110</id>
+			<label>-</label>
+			<onup>10000</onup>
+			<ondown>10000</ondown>
+			<onleft>11899</onleft>
+			<onright>107</onright>
+			<width>58</width>
+			<height>59</height>					
+			<textureFocus>movie_details_trakt_focus.png</textureFocus>
+			<textureNoFocus>movie_details_trakt_nofocus.png</textureNoFocus>
+			<visible>![Control.HasFocus(10099)|control.hasfocus(10100)]</visible>
+			<animation effect="fade" time="250">Visible</animation>
+			<animation effect="fade" time="0">WindowClose</animation>
+		</control>
+
+		<!-- Description -->
+
+		
+
+		<control>
+			<description>Movie Title</description>
+			<type>fadelabel</type>
+			<id>0</id>
+			<posX>585</posX>
+			<posY>271</posY>
+			<width>1005</width>
+			<font>font20</font>
+			<label>#myfilms.user.mastertitle.value</label>
+			<visible>![Control.HasFocus(10099)|control.hasfocus(10100)]</visible>
+			<animation effect="fade" time="250">WindowClose</animation>	
+			<animation effect="fade" time="0">WindowOpen</animation>		
+		</control>
+
+
+		<control Style="InfoLabelDetails">
+			<description>Secundary Titel label</description>		
+			<type>fadelabel</type>
+			<id>1</id>
+			<posX>-2000</posX>
+			<posY>185</posY>
+			<label>#myfilms.db.originaltitle.label:</label>
+			<width>170</width>
+			<visible>![Control.HasFocus(10001)|Control.HasFocus(10002)|Control.HasFocus(10003)|Control.HasFocus(10004)|Control.HasFocus(10099)|control.hasfocus(10100)]</visible>	
+			<animation effect="fade" time="250">WindowClose</animation>	
+			<animation effect="fade" time="0">WindowOpen</animation>			
+		</control>
+
+		<control Style="InfoValueDetails">
+			<description>Secundary Titel Value</description>
+			<type>fadelabel</type>
+			<id>2026</id>
+			<posX>-2000</posX>
+			<posY>192</posY>
+			<label>#myfilms.db.originaltitle.value</label>
+			<font>font12</font>
+			<align>left</align>			
+			<width>535</width>
+			<visible>![Control.HasFocus(10001)|Control.HasFocus(10002)|Control.HasFocus(10003)|Control.HasFocus(10004)|Control.HasFocus(10099)|control.hasfocus(10100)]</visible>			
+			<animation effect="fade" time="250">WindowClose</animation>	
+			<animation effect="fade" time="0">WindowOpen</animation>				
+		</control>
+
+		<control Style="InfoLabelDetails">
+			<description>User label</description>
+			<type>label</type>
+			<id>2033</id>
+			<posX>585</posX>
+			<posY>352</posY>
+			<label>#myfilms.user.detailsitem1.label:</label>
+			<width>200</width>
+			<visible>![Control.HasFocus(10001)|Control.HasFocus(10002)|Control.HasFocus(10003)|Control.HasFocus(10004)|Control.HasFocus(10099)|control.hasfocus(10100)]</visible>			
+			<animation effect="fade" time="250">WindowClose</animation>	
+			<animation effect="fade" time="0">WindowOpen</animation>				
+		</control>
+
+		<control Style="InfoValueDetails">
+			<description>User Value</description>
+			<type>fadelabel</type>
+			<id>2063</id>
+			<posX>840</posX>
+			<posY>352</posY>
+			<label>#myfilms.user.detailsitem1.value</label>
+			<width>560</width>			
+			<font>font12</font>
+			<align>left</align>				
+			<visible>![Control.HasFocus(10001)|Control.HasFocus(10002)|Control.HasFocus(10003)|Control.HasFocus(10004)|Control.HasFocus(10099)|control.hasfocus(10100)]</visible>		
+			<animation effect="fade" time="250">WindowClose</animation>	
+			<animation effect="fade" time="0">WindowOpen</animation>				
+		</control>
+
+		<control Style="InfoLabelDetails">
+			<description>User label</description>		
+			<type>label</type>
+			<id>1</id>
+			<posX>585</posX>
+			<posY>394</posY>
+			<label>#myfilms.user.detailsitem2.label:</label>
+			<width>170</width>
+			<visible>![Control.HasFocus(10001)|Control.HasFocus(10002)|Control.HasFocus(10003)|Control.HasFocus(10004)|Control.HasFocus(10099)|control.hasfocus(10100)]</visible>	
+			<animation effect="fade" time="250">WindowClose</animation>	
+			<animation effect="fade" time="0">WindowOpen</animation>				
+		</control>
+
+		<control Style="InfoValueDetails">
+			<description>User Value</description>
+			<type>label</type>
+			<id>2068</id>
+			<posX>840</posX>
+			<posY>394</posY>
+			<label>#myfilms.user.detailsitem2.value</label>
+			<font>font12</font>
+			<align>left</align>
+			<visible>![Control.HasFocus(10001)|Control.HasFocus(10002)|Control.HasFocus(10003)|Control.HasFocus(10004)|Control.HasFocus(10099)|control.hasfocus(10100)]</visible>		
+			<animation effect="fade" time="250">WindowClose</animation>	
+			<animation effect="fade" time="0">WindowOpen</animation>				
+		</control>
+
+		<control Style="InfoLabelDetails">
+			<description>User label</description>
+			<type>label</type>
+			<id>2032</id>
+			<posX>585</posX>
+			<posY>435</posY>
+			<label>#myfilms.user.detailsitem3.label:</label>
+			<width>170</width>
+			<visible>![Control.HasFocus(10001)|Control.HasFocus(10002)|Control.HasFocus(10003)|Control.HasFocus(10004)|Control.HasFocus(10099)|control.hasfocus(10100)]</visible>		
+			<animation effect="fade" time="250">WindowClose</animation>	
+			<animation effect="fade" time="0">WindowOpen</animation>				
+		</control>
+
+		<control Style="InfoValueDetails">
+			<description>User Value</description>
+			<type>fadelabel</type>
+			<id>2062</id>
+			<posX>840</posX>
+			<posY>435</posY>
+			<label>#myfilms.user.detailsitem3.value</label>
+			<width>535</width>
+			<font>font12</font>
+			<align>left</align>				
+			<visible>![Control.HasFocus(10001)|Control.HasFocus(10002)|Control.HasFocus(10003)|Control.HasFocus(10004)|Control.HasFocus(10099)|control.hasfocus(10100)]</visible>		
+			<animation effect="fade" time="250">WindowClose</animation>	
+			<animation effect="fade" time="0">WindowOpen</animation>				
+		</control>
+
+		<control Style="InfoLabelDetails">
+			<description>User label</description>
+			<type>label</type>
+			<id>2034</id>
+			<posX>585</posX>
+			<posY>476</posY>
+			<label>#myfilms.user.detailsitem4.label:</label>
+			<width>170</width>
+			<visible>![Control.HasFocus(10001)|Control.HasFocus(10002)|Control.HasFocus(10003)|Control.HasFocus(10004)|Control.HasFocus(10099)|control.hasfocus(10100)]</visible>	
+			<animation effect="fade" time="250">WindowClose</animation>	
+			<animation effect="fade" time="0">WindowOpen</animation>				
+		</control>
+
+		<control Style="InfoValueDetails">
+			<description>User Value</description>
+			<type>fadelabel</type>
+			<id>2064</id>
+			<posX>840</posX>
+			<posY>476</posY>
+			<label>#myfilms.user.detailsitem4.value</label>
+			<width>535</width>
+			<font>font12</font>
+			<align>left</align>				
+			<visible>![Control.HasFocus(10001)|Control.HasFocus(10002)|Control.HasFocus(10003)|Control.HasFocus(10004)|Control.HasFocus(10099)|control.hasfocus(10100)]</visible>		
+			<animation effect="fade" time="250">WindowClose</animation>	
+			<animation effect="fade" time="0">WindowOpen</animation>				
+		</control>
+
+		<control Style="InfoLabelDetails">
+			<description>User label</description>
+			<type>fadelabel</type>
+			<id>2065</id>
+			<posX>585</posX>
+			<posY>517</posY>
+			<label>#myfilms.user.detailsitem5.label:</label>
+			<width>535</width>
+			<visible>![Control.HasFocus(10001)|Control.HasFocus(10002)|Control.HasFocus(10003)|Control.HasFocus(10004)|Control.HasFocus(10099)|control.hasfocus(10100)]</visible>			
+			<animation effect="fade" time="250">WindowClose</animation>	
+			<animation effect="fade" time="0">WindowOpen</animation>				
+		</control>
+
+		<control Style="InfoValueDetails">
+			<description>User value</description>
+			<type>fadelabel</type>
+			<id>2040</id>
+			<posX>840</posX>
+			<posY>517</posY>
+			<width>782</width>
+			<height>30</height>
+			<label>#myfilms.user.detailsitem5.value</label>
+			<font>font12</font>
+			<align>left</align>				
+			<visible>![Control.HasFocus(10001)|Control.HasFocus(10002)|Control.HasFocus(10003)|Control.HasFocus(10004)|Control.HasFocus(10099)|control.hasfocus(10100)]</visible>	
+			<animation effect="fade" time="250">WindowClose</animation>	
+			<animation effect="fade" time="0">WindowOpen</animation>				
+		</control>
+
+		<control Style="InfoLabelDetails">
+			<description>User label</description>
+			<type>fadelabel</type>
+			<id>2065</id>
+			<posX>585</posX>
+			<posY>557</posY>
+			<label>#myfilms.user.detailsitem6.label:</label>
+			<width>535</width>
+			<visible>![Control.HasFocus(10001)|Control.HasFocus(10002)|Control.HasFocus(10003)|Control.HasFocus(10004)|Control.HasFocus(10099)|control.hasfocus(10100)]</visible>			
+			<animation effect="fade" time="250">WindowClose</animation>	
+			<animation effect="fade" time="0">WindowOpen</animation>				
+		</control>
+
+		<control Style="InfoValueDetails">
+			<description>User value</description>
+			<type>fadelabel</type>
+			<id>2040</id>
+			<posX>840</posX>
+			<posY>557</posY>
+			<width>782</width>
+			<height>30</height>
+			<label>#myfilms.user.detailsitem6.value</label>
+			<font>font12</font>
+			<align>left</align>				
+			<visible>![Control.HasFocus(10001)|Control.HasFocus(10002)|Control.HasFocus(10003)|Control.HasFocus(10004)|Control.HasFocus(10099)|control.hasfocus(10100)]</visible>	
+			<animation effect="fade" time="250">WindowClose</animation>	
+			<animation effect="fade" time="0">WindowOpen</animation>				
+		</control>
+
+		<control Style="InfoValueDetails">
+			<description>description (overview)</description>
+			<type>textboxscrollup</type>
+			<id>2050</id>
+			<posX>585</posX>
+			<posY>600</posY>
+			<width>1032</width>
+			<height>228</height>
+			<label>#myfilms.db.description.value</label>
+			<font>font12</font>
+			<visible>![Control.HasFocus(10001)|Control.HasFocus(10002)|Control.HasFocus(10003)|Control.HasFocus(10004)|Control.HasFocus(10099)|control.hasfocus(10100)]</visible>	
+			<animation effect="fade" time="250">WindowClose</animation>	
+			<animation effect="fade" time="0">WindowOpen</animation>				
+		</control> 
+
+		<control>
+			<animation effect="fade" time="100">WindowOpen</animation>
+			<animation effect="fade" time="100">WindowClose</animation>
+			<type>imagelist</type>
+			<id>1028</id>
+			<posX>683</posX>
+			<posY>855</posY>
+			<width>310</width>
+			<height>29</height>
+			<textureWidth>28</textureWidth>
+			<textureHeight>27</textureHeight>
+			<subitems>
+				<subitem>starblue.png</subitem>
+				<subitem>starwhite.png</subitem>
+			</subitems>
+			<orientation>horizontal</orientation>
+			<align>left</align>
+			<imagesToDraw>10</imagesToDraw>
+			<percentage>#myfilms.db.rating.value</percentage>
+			<visible>![Control.HasFocus(10099)|control.hasfocus(10100)]</visible>
+		</control>
+
+		<control>
+			<description>Rating Value</description>
+			<type>label</type>
+			<id>2061</id>
+			<posX>1018</posX>
+			<posY>850</posY>
+			<label>#myfilms.db.rating.value</label>
+			<font>font14</font>
+			<width>100</width>
+			<visible>![Control.HasFocus(10099)|control.hasfocus(10100)]</visible>
+			<animation effect="fade" time="250">WindowClose</animation>	
+			<animation effect="fade" time="0">WindowOpen</animation>				
+		</control>
+
+
+		<!--  Detailmenu for Description  -->
+
+		<control>
+			<description>Description (Beschreibung)</description>
+			<type>textboxscrollup</type>
+			<id>2050</id>
+			<posX>585</posX>
+			<posY>354</posY>
+			<width>1039</width>
+			<height>456</height>
+			<label>#myfilms.db.description.value</label>
+			<font>font14</font>
+			<visible>Control.HasFocus(10001)+![Control.HasFocus(10099)|control.hasfocus(10100)]</visible>
+			<animation effect="fade" time="250">WindowClose</animation>	
+			<animation effect="fade" time="0">WindowOpen</animation>			
+		</control>
+
+
+		<!--  Detailmenu for Comments  -->
+
+		<control>
+			<description>Comments value (Kommentare)</description>
+			<type>textboxscrollup</type>
+			<id>2050</id>
+			<posX>585</posX>
+			<posY>354</posY>
+			<width>1039</width>
+			<height>456</height>
+			<label>#myfilms.db.comments.value</label>
+			<font>font12</font>
+			<visible>Control.HasFocus(10002)+![Control.HasFocus(10099)|control.hasfocus(10100)]</visible>
+			<animation effect="fade" time="250">WindowClose</animation>	
+			<animation effect="fade" time="0">WindowOpen</animation>			
+		</control>
+
+
+		<!--  Detailmenu for Actors  -->
+
+
+		<control>
+			<description>Actors value</description>
+			<type>textboxscrollup</type>
+			<id>1</id>
+			<posX>585</posX>
+			<posY>354</posY>
+			<width>1039</width>
+			<height>230</height>
+			<label>#myfilms.db.actors.value</label>
+			<font>font12</font>
+			<visible>Control.HasFocus(10003)+![Control.HasFocus(10099)|control.hasfocus(10100)]</visible>
+			<animation effect="fade" time="250">WindowClose</animation>	
+			<animation effect="fade" time="0">WindowOpen</animation>			
+		</control>
+
+		<control>
+			<description>Actors 1 Label</description>
+			<type>label</type>
+			<id>1</id>
+			<posX>585</posX>
+			<posY>805</posY>
+			<width>1039</width>
+			<height>422</height>
+			<label>#myfilms.db.actors.actor1.name</label>
+			<font>font8</font>
+			<visible>Control.HasFocus(10003)+![Control.HasFocus(10099)|control.hasfocus(10100)]</visible>
+			<animation effect="fade" time="250">WindowClose</animation>
+			<animation effect="fade" time="0">WindowOpen</animation>
+		</control>
+
+		<control>
+			<description>Actors 1 image</description>
+			<type>image</type>
+			<id>0</id>
+			<posX>585</posX>
+			<posY>625</posY>
+			<width>117</width>
+			<height>166</height>
+			<texture mask="poster_mask.png">#myfilms.db.actors.actor1.image</texture>
+			<visible>Control.HasFocus(10003)+![Control.HasFocus(10099)|control.hasfocus(10100)]</visible>
+			<animation effect="fade" time="250">WindowClose</animation>
+			<animation effect="fade" time="0">WindowOpen</animation>
+		</control>
+
+		<control>
+			<description>Actors 2 Label</description>
+			<type>label</type>
+			<id>1</id>
+			<posX>795</posX>
+			<posY>805</posY>
+			<width>1039</width>
+			<height>422</height>
+			<label>#myfilms.db.actors.actor2.name</label>
+			<font>font8</font>
+			<visible>Control.HasFocus(10003)+![Control.HasFocus(10099)|control.hasfocus(10100)]</visible>
+			<animation effect="fade" time="250">WindowClose</animation>
+			<animation effect="fade" time="0">WindowOpen</animation>
+		</control>
+
+		<control>
+			<description>Actors 2 image</description>
+			<type>image</type>
+			<id>0</id>
+			<posX>795</posX>
+			<posY>625</posY>
+			<width>117</width>
+			<height>166</height>
+			<texture mask="poster_mask.png">#myfilms.db.actors.actor2.image</texture>
+			<visible>Control.HasFocus(10003)+![Control.HasFocus(10099)|control.hasfocus(10100)]</visible>
+			<animation effect="fade" time="250">WindowClose</animation>
+			<animation effect="fade" time="0">WindowOpen</animation>
+		</control>
+
+		<control>
+			<description>Actors 3 Label</description>
+			<type>label</type>
+			<id>1</id>
+			<posX>1025</posX>
+			<posY>805</posY>
+			<width>1039</width>
+			<height>422</height>
+			<label>#myfilms.db.actors.actor3.name</label>
+			<font>font8</font>
+			<visible>Control.HasFocus(10003)+![Control.HasFocus(10099)|control.hasfocus(10100)]</visible>
+			<animation effect="fade" time="250">WindowClose</animation>
+			<animation effect="fade" time="0">WindowOpen</animation>
+		</control>
+
+		<control>
+			<description>Actors 3 image</description>
+			<type>image</type>
+			<id>0</id>
+			<posX>1025</posX>
+			<posY>625</posY>
+			<width>117</width>
+			<height>166</height>
+			<texture mask="poster_mask.png">#myfilms.db.actors.actor3.image</texture>
+			<visible>Control.HasFocus(10003)+![Control.HasFocus(10099)|control.hasfocus(10100)]</visible>
+			<animation effect="fade" time="250">WindowClose</animation>
+			<animation effect="fade" time="0">WindowOpen</animation>
+		</control>
+
+		<control>
+			<description>Actors 4 Label</description>
+			<type>label</type>
+			<id>1</id>
+			<posX>1255</posX>
+			<posY>805</posY>
+			<width>1039</width>
+			<height>422</height>
+			<label>#myfilms.db.actors.actor4.name</label>
+			<font>font8</font>
+			<visible>Control.HasFocus(10003)+![Control.HasFocus(10099)|control.hasfocus(10100)]</visible>
+			<animation effect="fade" time="250">WindowClose</animation>
+			<animation effect="fade" time="0">WindowOpen</animation>
+		</control>
+
+		<control>
+			<description>Actors 4 image</description>
+			<type>image</type>
+			<id>0</id>
+			<posX>1255</posX>
+			<posY>625</posY>
+			<width>117</width>
+			<height>166</height>
+			<texture mask="poster_mask.png">#myfilms.db.actors.actor4.image</texture>
+			<visible>Control.HasFocus(10003)+![Control.HasFocus(10099)|control.hasfocus(10100)]</visible>
+			<animation effect="fade" time="250">WindowClose</animation>
+			<animation effect="fade" time="0">WindowOpen</animation>
+		</control>
+
+		<control>
+			<description>Actors 5 Label</description>
+			<type>label</type>
+			<id>1</id>
+			<posX>1485</posX>
+			<posY>805</posY>
+			<width>1039</width>
+			<height>422</height>
+			<label>#myfilms.db.actors.actor5.name</label>
+			<font>font8</font>
+			<visible>Control.HasFocus(10003)+![Control.HasFocus(10099)|control.hasfocus(10100)]</visible>
+			<animation effect="fade" time="250">WindowClose</animation>
+			<animation effect="fade" time="0">WindowOpen</animation>
+		</control>
+
+		<control>
+			<description>Actors 5 image</description>
+			<type>image</type>
+			<id>0</id>
+			<posX>1485</posX>
+			<posY>625</posY>
+			<width>117</width>
+			<height>166</height>
+			<texture mask="poster_mask.png">#myfilms.db.actors.actor5.image</texture>
+			<visible>Control.HasFocus(10003)+![Control.HasFocus(10099)|control.hasfocus(10100)]</visible>
+			<animation effect="fade" time="250">WindowClose</animation>
+			<animation effect="fade" time="0">WindowOpen</animation>
+		</control>		
+
+
+		<!--   Detailmenu for Technical Details  -->
+
+		<control Style="InfoLabelDetails">
+			<type>fadelabel</type>
+			<id>1</id>
+			<posX>585</posX>
+			<posY>352</posY>
+			<label>#myfilms.db.videoformat.label:</label>
+			<width>200</width>
+			<visible>Control.HasFocus(10004)</visible>
+			<animation effect="fade" time="250">WindowClose</animation>	
+			<animation effect="fade" time="0">WindowOpen</animation>				
+		</control>
+
+		<control Style="InfoValueDetails">
+			<type>fadelabel</type>
+			<id>1</id>
+			<posX>840</posX>
+			<posY>352</posY>
+			<label>#myfilms.db.videoformat.value</label>
+			<width>535</width>
+			<font>font12</font>
+			<visible>Control.HasFocus(10004)</visible>
+			<animation effect="fade" time="250">WindowClose</animation>	
+			<animation effect="fade" time="0">WindowOpen</animation>				
+		</control>
+
+		<control Style="InfoLabelDetails">
+			<type>fadelabel</type>
+			<id>1</id>
+			<posX>1142</posX>
+			<posY>352</posY>
+			<label>#myfilms.db.videobitrate.label:</label>
+			<width>200</width>
+			<visible>Control.HasFocus(10004)</visible>
+			<animation effect="fade" time="250">WindowClose</animation>	
+			<animation effect="fade" time="0">WindowOpen</animation>				
+		</control>
+
+		<control Style="InfoValueDetails">
+			<type>label</type>
+			<id>1</id>
+			<posX>1395</posX>
+			<posY>352</posY>
+			<label>#myfilms.db.videobitrate.value kbit/sec.</label>
+			<font>font12</font>
+			<width>535</width>
+			<visible>Control.HasFocus(10004)</visible>
+			<animation effect="fade" time="250">WindowClose</animation>	
+			<animation effect="fade" time="0">WindowOpen</animation>				
+		</control>
+
+		<control Style="InfoLabelDetails">
+			<type>fadelabel</type>
+			<id>1</id>
+			<posX>585</posX>
+			<posY>394</posY>
+			<label>#myfilms.db.resolution.label:</label>
+			<width>200</width>
+			<visible>Control.HasFocus(10004)</visible>
+			<animation effect="fade" time="250">WindowClose</animation>	
+			<animation effect="fade" time="0">WindowOpen</animation>				
+		</control>
+
+		<control Style="InfoValueDetails">
+			<type>fadelabel</type>
+			<id>1</id>
+			<posX>840</posX>
+			<posY>394</posY>
+			<label>#myfilms.db.resolution.value</label>
+			<width>535</width>
+			<font>font12</font>
+			<visible>Control.HasFocus(10004)</visible>
+			<animation effect="fade" time="250">WindowClose</animation>	
+			<animation effect="fade" time="0">WindowOpen</animation>				
+		</control>
+
+		<control Style="InfoLabelDetails">
+			<type>fadelabel</type>
+			<id>1</id>
+			<posX>1142</posX>
+			<posY>394</posY>
+			<label>#myfilms.db.calc.aspectratio.label:</label>
+			<width>200</width>
+			<visible>Control.HasFocus(10004)</visible>
+			<animation effect="fade" time="250">WindowClose</animation>	
+			<animation effect="fade" time="0">WindowOpen</animation>				
+		</control>
+
+		<control Style="InfoValueDetails">
+			<type>fadelabel</type>
+			<id>1</id>
+			<posX>1395</posX>
+			<posY>394</posY>
+			<label>#myfilms.db.calc.aspectratio.value</label>
+			<width>535</width>
+			<font>font12</font>
+			<visible>Control.HasFocus(10004)</visible>
+			<animation effect="fade" time="250">WindowClose</animation>	
+			<animation effect="fade" time="0">WindowOpen</animation>				
+		</control>
+
+		<control Style="InfoLabelDetails">
+			<type>fadelabel</type>
+			<id>1</id>
+			<posX>585</posX>
+			<posY>435</posY>
+			<label>174</label>
+			<label>#myfilms.db.framerate.label:</label>
+			<width>200</width>
+			<visible>Control.HasFocus(10004)</visible>
+			<animation effect="fade" time="250">WindowClose</animation>	
+			<animation effect="fade" time="0">WindowOpen</animation>				
+		</control>
+
+		<control Style="InfoValueDetails">
+			<type>fadelabel</type>
+			<id>1</id>
+			<posX>840</posX>
+			<posY>435</posY>
+			<label>#myfilms.db.framerate.value fps</label>
+			<width>535</width>
+			<font>font12</font>
+			<visible>Control.HasFocus(10004)</visible>
+			<animation effect="fade" time="250">WindowClose</animation>	
+			<animation effect="fade" time="0">WindowOpen</animation>				
+		</control>
+
+		<control Style="InfoLabelDetails">
+			<type>fadelabel</type>
+			<id>1</id>
+			<posX>1142</posX>
+			<posY>435</posY>
+			<label>#myfilms.db.calc.imageformat.label:</label>
+			<width>200</width>
+			<visible>Control.HasFocus(10004)</visible>
+			<animation effect="fade" time="250">WindowClose</animation>	
+			<animation effect="fade" time="0">WindowOpen</animation>				
+		</control>
+
+		<control Style="InfoValueDetails">
+			<type>fadelabel</type>
+			<id>1</id>
+			<posX>1395</posX>
+			<posY>435</posY>
+			<label>#myfilms.db.calc.imageformat.value</label>
+			<width>535</width>
+			<font>font12</font>
+			<visible>Control.HasFocus(10004)</visible>
+			<animation effect="fade" time="250">WindowClose</animation>	
+			<animation effect="fade" time="0">WindowOpen</animation>				
+		</control>
+
+		<control Style="InfoLabelDetails">
+			<type>fadelabel</type>
+			<id>1</id>
+			<posX>585</posX>
+			<posY>476</posY>
+			<label>#myfilms.db.audioformat.label:</label>
+			<width>200</width>
+			<visible>Control.HasFocus(10004)</visible>
+			<animation effect="fade" time="250">WindowClose</animation>	
+			<animation effect="fade" time="0">WindowOpen</animation>				
+		</control>
+
+		<control Style="InfoValueDetails">
+			<type>fadelabel</type>
+			<id>1</id>
+			<posX>840</posX>
+			<posY>476</posY>
+			<label>#myfilms.db.audioformat.value</label>
+			<width>300</width>
+			<font>font12</font>
+			<visible>Control.HasFocus(10004)</visible>
+			<animation effect="fade" time="250">WindowClose</animation>	
+			<animation effect="fade" time="0">WindowOpen</animation>				
+		</control>
+
+		<control Style="InfoLabelDetails">
+			<type>fadelabel</type>
+			<id>1</id>
+			<posX>1142</posX>
+			<posY>476</posY>
+			<label>#myfilms.db.audiobitrate.label:</label>
+			<width>200</width>
+			<visible>Control.HasFocus(10004)</visible>
+			<animation effect="fade" time="250">WindowClose</animation>	
+			<animation effect="fade" time="0">WindowOpen</animation>				
+		</control>
+
+		<control Style="InfoValueDetails">
+			<type>fadelabel</type>
+			<id>1</id>
+			<posX>1395</posX>
+			<posY>476</posY>
+			<label>#myfilms.db.audiobitrate.value kbit/sec.</label>
+			<width>535</width>
+			<font>font12</font>
+			<visible>Control.HasFocus(10004)</visible>
+			<animation effect="fade" time="250">WindowClose</animation>	
+			<animation effect="fade" time="0">WindowOpen</animation>				
+		</control>
+
+		<control Style="InfoLabelDetails">
+			<type>fadelabel</type>
+			<id>1</id>
+			<posX>585</posX>
+			<posY>516</posY>
+			<label>#myfilms.db.number.label:</label>
+			<width>200</width>
+			<visible>Control.HasFocus(10004)</visible>
+			<animation effect="fade" time="250">WindowClose</animation>	
+			<animation effect="fade" time="0">WindowOpen</animation>				
+		</control>
+
+		<control Style="InfoValueDetails">
+			<type>fadelabel</type>
+			<id>1</id>
+			<posX>840</posX>
+			<posY>516</posY>
+			<label>No. #myfilms.db.number.value</label>
+			<width>535</width>
+			<font>font12</font>
+			<visible>Control.HasFocus(10004)</visible>
+			<animation effect="fade" time="250">WindowClose</animation>	
+			<animation effect="fade" time="0">WindowOpen</animation>				
+		</control>
+
+		<control Style="InfoLabelDetails">
+			<type>fadelabel</type>
+			<id>1</id>
+			<posX>1142</posX>
+			<posY>516</posY>
+			<label>#myfilms.db.checked.label:</label>
+			<width>200</width>
+			<visible>Control.HasFocus(10004)</visible>
+			<animation effect="fade" time="250">WindowClose</animation>	
+			<animation effect="fade" time="0">WindowOpen</animation>				
+		</control>
+
+		<control Style="InfoValueDetails">
+			<type>fadelabel</type>
+			<id>1</id>
+			<posX>1395</posX>
+			<posY>516</posY>
+			<label>#myfilms.db.checked.value</label>
+			<width>535</width>
+			<font>font12</font>
+			<visible>Control.HasFocus(10004)</visible>
+			<animation effect="fade" time="250">WindowClose</animation>	
+			<animation effect="fade" time="0">WindowOpen</animation>				
+		</control>
+
+		<control Style="InfoLabelDetails">
+			<type>fadelabel</type>
+			<id>1</id>
+			<posX>585</posX>
+			<posY>556</posY>
+			<label>#myfilms.db.date.label:</label>
+			<width>200</width>
+			<visible>Control.HasFocus(10004)</visible>
+			<animation effect="fade" time="250">WindowClose</animation>	
+			<animation effect="fade" time="0">WindowOpen</animation>				
+		</control>
+
+		<control Style="InfoValueDetails">
+			<type>fadelabel</type>
+			<id>1</id>
+			<posX>840</posX>
+			<posY>556</posY>
+			<label>#myfilms.db.date.value</label>
+			<width>535</width>
+			<font>font12</font>
+			<visible>Control.HasFocus(10004)</visible>
+			<animation effect="fade" time="250">WindowClose</animation>	
+			<animation effect="fade" time="0">WindowOpen</animation>				
+		</control>
+
+		<control Style="InfoLabelDetails">
+			<type>fadelabel</type>
+			<id>1</id>
+			<posX>1142</posX>
+			<posY>556</posY>
+			<label>#myfilms.db.dateadded.label:</label>
+			<width>200</width>
+			<visible>Control.HasFocus(10004)</visible>
+			<animation effect="fade" time="250">WindowClose</animation>	
+			<animation effect="fade" time="0">WindowOpen</animation>				
+		</control>
+
+		<control Style="InfoValueDetails">
+			<type>fadelabel</type>
+			<id>1</id>
+			<posX>1395</posX>
+			<posY>556</posY>
+			<label>#myfilms.db.dateadded.value</label>
+			<width>535</width>
+			<font>font12</font>
+			<visible>Control.HasFocus(10004)</visible>
+			<animation effect="fade" time="250">WindowClose</animation>	
+			<animation effect="fade" time="0">WindowOpen</animation>				
+		</control>
+
+		<control Style="InfoLabelDetails">
+			<type>fadelabel</type>
+			<id>1</id>
+			<posX>585</posX>
+			<posY>596</posY>
+			<label>#myfilms.db.mediatype.label:</label>
+			<width>200</width>
+			<visible>Control.HasFocus(10004)</visible>
+			<animation effect="fade" time="250">WindowClose</animation>	
+			<animation effect="fade" time="0">WindowOpen</animation>				
+		</control> 
+
+		<control Style="InfoValueDetails">
+			<type>fadelabel</type>
+			<id>1</id>
+			<posX>840</posX>
+			<posY>596</posY>
+			<label>#myfilms.db.mediatype.value</label>
+			<width>535</width>
+			<font>font12</font>
+			<visible>Control.HasFocus(10004)</visible>
+			<animation effect="fade" time="250">WindowClose</animation>	
+			<animation effect="fade" time="0">WindowOpen</animation>				
+		</control>
+
+		<control Style="InfoLabelDetails">
+			<type>fadelabel</type>
+			<id>1</id>
+			<posX>1142</posX>
+			<posY>596</posY>
+			<label>#myfilms.db.medialabel.label:</label>
+			<width>200</width>
+			<visible>Control.HasFocus(10004)</visible>
+			<animation effect="fade" time="250">WindowClose</animation>	
+			<animation effect="fade" time="0">WindowOpen</animation>				
+		</control>
+
+		<control Style="InfoValueDetails">
+			<type>fadelabel</type>
+			<id>1</id>
+			<posX>1395</posX>
+			<posY>596</posY>
+			<label>#myfilms.db.medialabel.value</label>
+			<width>535</width>
+			<font>font12</font>
+			<visible>Control.HasFocus(10004)</visible>
+			<animation effect="fade" time="250">WindowClose</animation>	
+			<animation effect="fade" time="0">WindowOpen</animation>				
+		</control>
+
+		<control Style="InfoLabelDetails">
+			<type>fadelabel</type>
+			<id>1</id>
+			<posX>585</posX>
+			<posY>636</posY>
+			<label>#myfilms.db.disks.label:</label>
+			<width>200</width>
+			<visible>Control.HasFocus(10004)</visible>
+			<animation effect="fade" time="250">WindowClose</animation>	
+			<animation effect="fade" time="0">WindowOpen</animation>				
+		</control>
+
+		<control Style="InfoValueDetails">
+			<type>fadelabel</type>
+			<id>1</id>
+			<posX>840</posX>
+			<posY>636</posY>
+			<label>#myfilms.db.disks.value Datei(en)</label>
+			<width>535</width>
+			<font>font12</font>
+			<visible>Control.HasFocus(10004)</visible>
+			<animation effect="fade" time="250">WindowClose</animation>	
+			<animation effect="fade" time="0">WindowOpen</animation>				
+		</control>
+
+		<control Style="InfoLabelDetails">
+			<type>fadelabel</type>
+			<id>1</id>
+			<posX>1142</posX>
+			<posY>636</posY>
+			<label>#myfilms.db.size.label:</label>
+			<width>200</width>
+			<visible>Control.HasFocus(10004)</visible>
+			<animation effect="fade" time="250">WindowClose</animation>	
+			<animation effect="fade" time="0">WindowOpen</animation>				
+		</control>
+
+		<control Style="InfoValueDetails">
+			<type>fadelabel</type>
+			<id>1</id>
+			<posX>1395</posX>
+			<posY>636</posY>
+			<label>#myfilms.db.size.value MB</label>
+			<width>535</width>
+			<font>font12</font>
+			<visible>Control.HasFocus(10004)</visible>
+			<animation effect="fade" time="250">WindowClose</animation>	
+			<animation effect="fade" time="0">WindowOpen</animation>				
+		</control>
+
+
+		<control Style="InfoLabelDetails">
+			<type>fadelabel</type>
+			<id>1</id>
+			<posX>585</posX>
+			<posY>676</posY>
+			<label>#myfilms.db.url.label:</label>
+			<width>200</width>
+			<visible>Control.HasFocus(10004)</visible>
+			<animation effect="fade" time="250">WindowClose</animation>	
+			<animation effect="fade" time="0">WindowOpen</animation>				
+		</control>
+
+		<control Style="InfoValueDetails">
+			<type>fadelabel</type>
+			<id>1</id>
+			<posX>840</posX>
+			<posY>676</posY>
+			<width>782</width>
+			<label>#myfilms.db.url.value</label>
+			<font>font12</font>
+			<visible>Control.HasFocus(10004)</visible>
+			<animation effect="fade" time="250">WindowClose</animation>	
+			<animation effect="fade" time="0">WindowOpen</animation>				
+		</control>
+
+		<control Style="InfoLabelDetails">
+			<type>fadelabel</type>
+			<id>1</id>
+			<posX>585</posX>
+			<posY>716</posY>
+			<label>#myfilms.user.source.label:</label>
+			<width>200</width>
+			<visible>Control.HasFocus(10004)</visible>
+			<animation effect="fade" time="250">WindowClose</animation>	
+			<animation effect="fade" time="0">WindowOpen</animation>				
+		</control>
+
+		<control Style="InfoValueDetails">
+			<type>fadelabel</type>
+			<id>1</id>
+			<posX>840</posX>
+			<posY>716</posY>
+			<label>#myfilms.user.source.value</label>
+			<width>782</width>
+			<font>font12</font>
+			<visible>Control.HasFocus(10004)</visible>
+			<animation effect="fade" time="250">WindowClose</animation>	
+			<animation effect="fade" time="0">WindowOpen</animation>				
+		</control>
+
+		<control Style="InfoLabelDetails">
+			<type>fadelabel</type>
+			<id>1</id>
+			<posX>585</posX>
+			<posY>756</posY>
+			<label>#myfilms.user.sourcetrailer.label:</label>
+			<width>200</width>
+			<visible>Control.HasFocus(10004)</visible>
+			<animation effect="fade" time="250">WindowClose</animation>	
+			<animation effect="fade" time="0">WindowOpen</animation>				
+		</control>
+
+		<control Style="InfoValueDetails">
+			<type>fadelabel</type>
+			<id>1</id>
+			<posX>840</posX>
+			<posY>756</posY>
+			<label>#myfilms.user.sourcetrailer.value</label>
+			<width>782</width>
+			<font>font12</font>
+			<visible>Control.HasFocus(10004)</visible>
+			<animation effect="fade" time="250">WindowClose</animation>	
+			<animation effect="fade" time="0">WindowOpen</animation>				
+		</control> 
+		
+<!-- CDArt Blank-->		
+		<control>
+                        <description>Rotating blank disc</description>
+                        <type>image</type>
+                        <id>0</id>
+                        <posX>310</posX>
+                        <posY>400</posY>
+                        <width>245</width>
+                        <height>245</height>
+                        <texture>..\..\..\thumbs\CDArt\Movies\cd.png</texture>
+                        <keepaspectratio>yes</keepaspectratio>
+			<visible>![Control.HasFocus(10099)|control.hasfocus(10100)]</visible>
+			<animation effect="slide" start="0" end="0,-125" time="3000" delay="800" tween="back" condition="control.IsVisible(10000)" reversible="false">WindowOpen</animation>							
+                        <animation effect="rotate" delay="0" end="-360" centre="475,258" time="9000" loop="true" condition="true">Conditional</animation> 
+                        <animation effect="fade" start="0" end="100" time="350" delay="520" reversible="false">WindowOpen</animation>			
+			<animation effect="fade" start="100" end="0" time="0" reversible="false">WindowClose</animation>
+			                
+               </control>
+		
+<!-- CDArt MePoTools-->
+		
+                	<control>
+                        <description>Rotating Movie disc</description>
+                        <type>image</type>
+                        <id>564</id>
+                        <posX>310</posX>
+                        <posY>400</posY>
+                        <width>245</width>
+                        <height>245</height>
+                        <texture mask="cd_mask.png">..\..\..\Thumbs\CDArt\Movies\#(string.trim(#myfilms.db.imdb_id.value)).png</texture>
+                        <keepaspectratio>yes</keepaspectratio>
+                        <visible>![Control.HasFocus(10099)|control.hasfocus(10100)]</visible>
+			<animation effect="slide" start="0" end="0,-125" time="3000" delay="800" tween="back" condition="control.IsVisible(10000)" reversible="false">WindowOpen</animation>							
+                        <animation effect="rotate" delay="0" end="-360" centre="475,258" time="9000" loop="true" condition="true">Conditional</animation> 
+                        <animation effect="fade" start="0" end="100" time="350" delay="520" reversible="false">WindowOpen</animation>			
+			<animation effect="fade" start="100" end="0" time="0" reversible="false">WindowClose</animation> 
+                </control>
+                
+<!-- DVDArt-->
+
+		<control>
+                        <description>Rotating Movie disc</description>
+                        <type>image</type>
+                        <id>565</id>
+                        <posX>310</posX>
+                        <posY>400</posY>
+                        <width>245</width>
+                        <height>245</height>
+                        <texture mask="cd_mask.png">..\..\..\thumbs\MovingPictures\DVDArt\FullSize\#(string.trim(#myfilms.user.item5.value)).png</texture>
+                        <keepaspectratio>yes</keepaspectratio>
+                        <visible>![Control.HasFocus(10099)|control.hasfocus(10100)]+!Control.HasThumb(564)</visible>
+			<animation effect="slide" start="0" end="0,-125" time="3000" delay="800" tween="back" condition="control.IsVisible(10000)" reversible="false">WindowOpen</animation>							
+                        <animation effect="rotate" delay="0" end="-360" centre="475,258" time="9000" loop="true" condition="true">Conditional</animation> 
+                        <animation effect="fade" start="0" end="100" time="350" delay="520" reversible="false">WindowOpen</animation>			
+			<animation effect="fade" start="100" end="0" time="0" reversible="false">WindowClose</animation>		
+                </control>
+
+		<!-- Covers -->
+
+			<control>
+			<animation effect="fade" start="0" end="100" time="300" delay="350">WindowOpen</animation>
+			<animation effect="fade" start="100" end="0" time="0" delay="0">WindowClose</animation>
+			<animation effect="fade" start="0" end="100" time="300" delay="350" reversible="false">visible</animation>
+			<description>Default Cover Art</description>
+			<type>image</type>
+			<id>0</id>
+			<posX>309</posX>
+			<posY>402</posY>
+			<width>250</width>
+			<height>354</height>
+			<texture flipY="true" diffuse="Thumb_Mask_test.png" mask="video_filmstrip_mask.png">defaultdvdcover.png</texture>
+			<visible>![Control.HasFocus(10099)|control.hasfocus(10100)]</visible>
+		</control>
+
+		<control>
+			<animation effect="fade" time="100">WindowOpen</animation>
+			<animation effect="fade" time="100">WindowClose</animation>
+			<description>Thumbnail with no video playing</description>
+			<type>image</type>
+			<id>2024</id>
+			<posX>309</posX>
+			<posY>402</posY>
+			<width>245</width>
+			<height>350</height>
+			<texture flipY="true" diffuse="Thumb_Mask_test.png" mask="poster_mask.png">#myfilms.picture</texture>		
+			<visible>![Control.HasFocus(10099)|control.hasfocus(10100)]+!player.hasmedia</visible>
+		</control>
+		<control>
+			<description>Unwatched</description>
+			<type>image</type>
+			<id>0</id>
+			<posX>474</posX>
+			<posY>402</posY>
+			<width>80</width>
+			<height>80</height>
+			<texture>NewOverlayUnwatched.png</texture>
+			<visible>![facadeview.smallicons | facadeview.largeicons | facadeview.filmstrip | facadeview.coverflow] + !string.contains(#myfilms.user.watched.value)+!string.contains(#myfilms.globalfilter.unwatched,True)+!string.equals(#myfilms.user.mastertitle.groupcount) + ![Control.HasFocus(10099)|control.hasfocus(10100)]</visible>
+			<animation effect="fade" time="250">WindowClose</animation>	
+			<animation effect="fade" time="250">WindowOpen</animation>		
+    	</control>
+		<control>
+			<animation effect="fade" time="100">WindowOpen</animation>
+			<animation effect="fade" time="100">WindowClose</animation>
+			<description>Thumbnail Frame with no video playing</description>
+			<type>image</type>
+			<id>0</id>
+			<posX>278</posX>
+			<posY>398</posY>
+			<width>280</width>
+			<height>354</height>
+			<texture flipY="true" diffuse="Thumb_Mask_test.png" mask="video_filmstrip_mask.png">video_filmstrip_frame.png</texture>
+			<visible>![Control.HasFocus(10099)|control.hasfocus(10100)]+!player.hasmedia</visible>
+		</control>		
+
+		<control>
+			<animation effect="fade" time="100">WindowOpen</animation>
+			<animation effect="fade" time="100">WindowClose</animation>
+			<description>Thumbnail with no video playing</description>
+			<type>image</type>
+			<id>2024</id>
+			<posX>305</posX>
+			<posY>354</posY>
+			<width>250</width>
+			<height>354</height>
+			<texture flipY="true" diffuse="Thumb_Mask_test.png" mask="poster_mask.png">#myfilms.picture</texture>		
+			<visible>![Control.HasFocus(10099)|control.hasfocus(10100)]+player.hasmedia</visible>
+		</control>
+
+		<control>
+			<animation effect="fade" time="100">WindowOpen</animation>
+			<animation effect="fade" time="100">WindowClose</animation>
+			<description>Thumbnail Frame with no video playing</description>
+			<type>image</type>
+			<id>0</id>
+			<posX>278</posX>
+			<posY>354</posY>
+			<width>280</width>
+			<height>354</height>
+			<texture flipY="true" diffuse="Thumb_Mask_test.png" mask="video_filmstrip_mask.png">video_filmstrip_frame.png</texture>
+			<visible>![Control.HasFocus(10099)|control.hasfocus(10100)]+player.hasmedia</visible>
+		</control>	
+
+
+
+
+
+
+
+
+
+
+
+		<!-- File Infos for Bottom -->
+
+		<control>
+			<type>image</type>
+			<description>Info Frame</description>			
+			<id>1</id>
+			<posX>587</posX>
+			<posY>834</posY>
+			<width>1041</width>
+			<height>119</height>
+			<texture>myfilms_details_frame.png</texture>
+			<visible>![Control.HasFocus(10099)|control.hasfocus(10100)]</visible>
+			<animation effect="fade" time="250">WindowClose</animation>	
+			<animation effect="fade" time="250">WindowOpen</animation>
+		</control>
+
+		<control>
+			<type>image</type>
+			<description>Info Frame</description>			
+			<id>1</id>
+			<posX>297</posX>
+			<posY>906</posY>
+			<width>247</width>
+			<height>47</height>
+			<texture>myfilms_details_button_frame.png</texture>
+			<visible>![Control.HasFocus(10099)|control.hasfocus(10100)]</visible>
+			<animation effect="fade" time="250">WindowClose</animation>	
+			<animation effect="fade" time="250">WindowOpen</animation>
+		</control>
+
+		<control>
+			<description>Languages label</description>
+			<type>label</type>
+			<id>1</id>
+			<posX>594</posX>
+			<posY>914</posY>
+			<label>#myfilms.db.languages.label:</label>
+			<font>font11</font>		
+			<width>1033</width>
+			<visible>![Control.HasFocus(10099)|control.hasfocus(10100)]</visible>
+			<animation effect="fade" time="250">WindowClose</animation>	
+			<animation effect="fade" time="0">WindowOpen</animation>	
+		</control>
+
+		<control>
+			<description>Subtitle label </description>
+			<type>label</type>
+			<id>1</id>
+			<posX>904</posX>
+			<posY>914</posY>
+			<label>|  #myfilms.db.subtitles.label:</label>
+			<font>font11</font>		
+			<width>1033</width>
+			<visible>![Control.HasFocus(10099)|control.hasfocus(10100)]</visible>
+			<animation effect="fade" time="250">WindowClose</animation>	
+			<animation effect="fade" time="0">WindowOpen</animation>	
+		</control>
+
+		<control>
+			<description>Languages value</description>
+			<type>fadelabel</type>
+			<id>1</id>
+			<posX>740</posX>
+			<posY>914</posY>
+			<label>#myfilms.db.languages.value</label>
+			<font>font11</font>		
+			<width>168</width>
+			<visible>![Control.HasFocus(10099)|control.hasfocus(10100)]</visible>
+			<animation effect="fade" time="250">WindowClose</animation>	
+			<animation effect="fade" time="0">WindowOpen</animation>	
+		</control>
+
+		<control>
+			<description>Subtitles value</description>
+			<type>fadelabel</type>
+			<id>1</id>
+			<posX>1029</posX>
+			<posY>914</posY>
+			<label>#myfilms.db.subtitles.value</label>
+			<font>font11</font>		
+			<width>602</width>
+			<visible>![Control.HasFocus(10099)|control.hasfocus(10100)]</visible>
+			<animation effect="fade" time="250">WindowClose</animation>	
+			<animation effect="fade" time="0">WindowOpen</animation>	
+		</control> 
+
+		<control>
+			<type>image</type>
+			<description>thumb Logos ID 2012</description>
+			<id>2012</id>
+			<posX>1120</posX>
+			<posY>851</posY>
+			<width>700</width>
+			<height>38</height>
+			<texture>#myfilms.logos_id2012</texture>
+			<keepaspectratio>yes</keepaspectratio>
+			<spaceBetweenItems>2</spaceBetweenItems>
+			<visible>![Control.HasFocus(10099)|control.hasfocus(10100)]</visible>
+			<animation effect="fade" time="250">WindowClose</animation>	
+			<animation effect="fade" time="0">WindowOpen</animation>	
+		</control>
+
+<control>
+      <type>image</type>
+      <description>thumb Logos ID 2003</description>
+      <id>2003</id>
+      <posX>565</posX>
+	  <posY>851</posY>      
+      <height>35</height>
+      <align>right</align>	  
+      <texture>#myfilms.logos_id2003</texture>
+      <keepaspectratio>yes</keepaspectratio>     
+      <animation effect="fade" time="250">WindowClose</animation>	
+	  <animation effect="fade" time="0">WindowOpen</animation>	
+      <visible>![Control.HasFocus(10099)|control.hasfocus(10100)]</visible>
+    </control>
+
+
+		<!-- Start Special View for FullColorFanart -->
+
+		<control>
+			<description>Fanart Overlay</description>
+			<type>image</type>
+			<id>0</id>
+			<width>1518</width>
+			<height>267</height>
+			<posX>202</posX>		
+			<posY>814</posY>		
+			<texture>MyFilms_fanart info_panel.png</texture>
+			<visible>[Control.HasFocus(10099)|control.hasfocus(10100)]</visible>
+			<animation effect="fade" time="250">WindowClose</animation>	
+			<animation effect="fade" time="0">WindowOpen</animation>				
+		</control>
+
+		<control>
+			<type>fadelabel</type>
+			<description>Title (FullColor Fanart View)</description>
+			<id>1</id>
+			<posX>270</posX>
+			<posY>906</posY>
+			<width>1390</width>
+			<align>center</align>
+			<font>font20</font>			
+			<label>#myfilms.user.mastertitle.value</label>
+			<visible>[Control.HasFocus(10099)|control.hasfocus(10100)]</visible>
+			<animation effect="fade" time="250">WindowClose</animation>	
+			<animation effect="fade" time="0">WindowOpen</animation>	
+		</control> 
+
+		<control Style="BlueColor">
+			<type>fadelabel</type>
+			<description>Year and Category (FullColor Fanart View)</description>
+			<id>1</id>
+			<posX>270</posX>
+			<posY>956</posY>
+			<width>1390</width>
+			<align>center</align>
+			<font>font14</font>
+			<label>#myfilms.db.year.value - #myfilms.db.length.value #myfilms.db.length.unit - #myfilms.db.category.value</label>
+			<visible>[Control.HasFocus(10099)|control.hasfocus(10100)]</visible>
+			<animation effect="fade" time="250">WindowClose</animation>	
+			<animation effect="fade" time="0">WindowOpen</animation>	
+		</control> 
+
+		<control>
+			<animation effect="fade" time="100">WindowOpen</animation>
+			<animation effect="fade" time="100">WindowClose</animation>
+			<type>imagelist</type>
+			<id>1</id>
+			<posX>772</posX>
+			<posY>986</posY>
+			<width>346</width>
+			<height>29</height>
+			<textureWidth>28</textureWidth>
+			<textureHeight>28</textureHeight>			
+			<subitems>
+				<subitem>starblue.png</subitem>
+				<subitem>starwhite.png</subitem>
+			</subitems>
+			<orientation>horizontal</orientation>
+			<align>left</align>
+			<imagesToDraw>10</imagesToDraw>
+			<percentage>#myfilms.db.rating.value</percentage>
+			<visible>[Control.HasFocus(10099)|control.hasfocus(10100)]</visible>
+		</control>
+
+		<control>
+			<description>Rating Value</description>
+			<type>label</type>
+			<id>2061</id>
+			<posX>1108</posX>
+			<posY>980</posY>
+			<label>#myfilms.db.rating.value</label>
+			<font>font14</font>
+			<width>100</width>
+			<visible>[Control.HasFocus(10099)|control.hasfocus(10100)]</visible>
+			<animation effect="fade" time="250">WindowClose</animation>	
+			<animation effect="fade" time="0">WindowOpen</animation>				
+		</control>
+
+		
+
+		<!-- End Special View for FullColorFanart -->
+
+
+		<!-- Watched/Unwatched Icon -->
+
+		<!-- 	<control>
+		<type>image</type>
+		<description>Watched Icon</description>
+		<id>1</id>
+		<posX>352</posX>
+		<posY>245</posY>
+		<width>45</width>
+		<height>25</height>
+		<texture>watched_icon.png</texture>
+		<visible>![Control.HasFocus(10099)|control.hasfocus(10100)]+string.contains(#myfilms.db.checked.value,False)</visible>
+		<animation effect="fade" time="250">WindowClose</animation>	
+		<animation effect="fade" time="250">WindowOpen</animation>
+	</control>
+	
+	<control>
+		<type>image</type>
+		<description>UnWatched Icon</description>
+		<id>1</id>
+		<posX>352</posX>
+		<posY>245</posY>
+		<width>45</width>
+		<height>25</height>
+		<texture>unwatched_icon.png</texture>
+		<visible>![Control.HasFocus(10099)|control.hasfocus(10100)]+string.contains(#myfilms.db.checked.value,True)</visible>
+		<animation effect="fade" time="250">WindowClose</animation>	
+		<animation effect="fade" time="250">WindowOpen</animation>
+	</control> -->
+
+
+
+		<!-- Fanart/Movie Available Info -->
+
+		<control>
+			<description>Movie available Info Label</description>
+			<type>fadelabel</type>
+			<id>1</id>
+			<posX>342</posX>
+			<posY>914</posY>
+			<width>80</width>
+			<label>Film</label>
+			<font>font11</font>
+			<visible>![Control.HasFocus(10099)|control.hasfocus(10100)]</visible>
+			<animation effect="fade" time="250">WindowClose</animation>	
+			<animation effect="fade" time="0">WindowOpen</animation>				
+		</control>
+
+		<control>
+			<description>Movie unavailable Icon</description>
+			<type>image</type>
+			<id>1</id>
+			<posX>297</posX>
+			<posY>911</posY>
+			<width>38</width>
+			<height>38</height>
+			<texture>led_red.png</texture>
+			<keepaspectratio>yes</keepaspectratio>
+			<centered>yes</centered>
+			<visible>!string.equals(#myfilms.user.source.value) + ![Control.HasFocus(10099)|control.hasfocus(10100)]</visible>
+			<animation effect="fade" time="250">WindowClose</animation>	
+			<animation effect="fade" time="0">WindowOpen</animation>				
+		</control>
+
+		<control>
+			<description>Movie available Icon</description>
+			<type>image</type>
+			<id>1</id>
+			<posX>297</posX>
+			<posY>911</posY>
+			<width>38</width>
+			<height>38</height>
+			<texture>led_green.png</texture>
+			<keepaspectratio>yes</keepaspectratio>
+			<centered>yes</centered>
+			<visible>string.equals(#myfilms.user.source.value) + ![Control.HasFocus(10099)|control.hasfocus(10100)]</visible>
+			<animation effect="fade" time="250">WindowClose</animation>	
+			<animation effect="fade" time="0">WindowOpen</animation>				
+		</control>
+
+		<control>
+			<description>Movie available Icon</description>
+			<type>image</type>
+			<id>1</id>
+			<posX>297</posX>
+			<posY>911</posY>
+			<width>38</width>
+			<height>38</height>
+			<texture>led_yellow.png</texture>
+			<keepaspectratio>yes</keepaspectratio>
+			<centered>yes</centered>
+			<visible>string.equals(#myfilms.user.source.value)++string.contains(#myfilms.user.source.isonline,False) + ![Control.HasFocus(10099)|control.hasfocus(10100)]</visible>
+			<animation effect="fade" time="250">WindowClose</animation>	
+			<animation effect="fade" time="0">WindowOpen</animation>				
+		</control>
+
+		<!-- Trailer Available Info -->
+
+		<control>
+			<description>Trailer available Info Label</description>
+			<type>fadelabel</type>
+			<id>1</id>
+			<posX>480</posX>
+			<posY>914</posY>
+			<width>80</width>
+			<label>Trailer</label>
+			<font>font11</font>
+			<visible>![Control.HasFocus(10099)|control.hasfocus(10100)]</visible>
+			<animation effect="fade" time="250">WindowClose</animation>	
+			<animation effect="fade" time="0">WindowOpen</animation>				
+		</control>
+
+		<!-- 		<control Style="BlueColor">
+			<description>Trailer Count</description>
+			<type>label</type>
+			<id>1</id>
+			<posX>435</posX>
+			<posY>912</posY>
+			<width>80</width>
+			<label>#myfilms.user.sourcetrailer.count</label>
+			<font>font12</font>
+			<visible>!Control.HasFocus(10003) + !Control.HasFocus(10004) + ![Control.HasFocus(10099)|control.hasfocus(10100)]</visible>
+			<animation effect="fade" time="250">WindowClose</animation>	
+			<animation effect="fade" time="0">WindowOpen</animation>				
+		</control> -->
+
+		<control>
+			<description>Trailer unavailable Icon</description>
+			<type>image</type>
+			<id>1</id>
+			<posX>435</posX>
+			<posY>911</posY>
+			<width>38</width>
+			<height>38</height>
+			<texture>led_red.png</texture>
+			<keepaspectratio>yes</keepaspectratio>
+			<centered>yes</centered>
+			<visible>!string.equals(#myfilms.user.sourcetrailer.value) + ![Control.HasFocus(10099)|control.hasfocus(10100)]</visible>
+			<animation effect="fade" time="250">WindowClose</animation>	
+			<animation effect="fade" time="0">WindowOpen</animation>				
+		</control>
+
+		<control>
+			<description>Trailer available Icon</description>
+			<type>image</type>
+			<id>1</id>
+			<posX>435</posX>
+			<posY>911</posY>
+			<width>38</width>
+			<height>38</height>
+			<texture>led_green.png</texture>
+			<keepaspectratio>yes</keepaspectratio>
+			<centered>yes</centered>
+			<visible>string.equals(#myfilms.user.sourcetrailer.value) + ![Control.HasFocus(10099)|control.hasfocus(10100)]</visible>
+			<animation effect="fade" time="250">WindowClose</animation>	
+			<animation effect="fade" time="0">WindowOpen</animation>				
+		</control>
+
+		<control>
+			<description>Trailer available Icon</description>
+			<type>image</type>
+			<id>1</id>
+			<posX>435</posX>
+			<posY>911</posY>
+			<width>38</width>
+			<height>38</height>
+			<texture>led_yellow.png</texture>
+			<keepaspectratio>yes</keepaspectratio>
+			<centered>yes</centered>
+			<visible>string.equals(#myfilms.user.sourcetrailer.value)++string.contains(#myfilms.user.sourcetrailer.isonline,False) + ![Control.HasFocus(10099)|control.hasfocus(10100)]</visible>
+			<animation effect="fade" time="250">WindowClose</animation>	
+			<animation effect="fade" time="0">WindowOpen</animation>				
+		</control>
+
+		<control>
+			<type>animation</type>
+			<description>Waiting during search</description>
+			<id>2080</id>
+			<posX>578</posX>
+			<posY>348</posY>
+			<width>64</width>
+			<height>64</height>
+			<textures>common.waiting.1.png;common.waiting.2.png;common.waiting.3.png;common.waiting.4.png;common.waiting.5.png;common.waiting.6.png;common.waiting.7.png;common.waiting.8.png</textures>
+			<Duration>0:0:01.5</Duration>
+			<keepaspectratio>yes</keepaspectratio>
+		</control>
+
+		<!-- Movie Thumbnails -->
+
+		<control>
+      			<description>background selecteditem</description>
+      			<type>image</type>
+      			<id>0</id>
+      			<posX>260</posX>
+      			<posY>130</posY>
+      			<width>1400</width>
+      			<height>700</height>
+      			<texture mask="pictures_filmstrip_mask.png">general_overlay_selecteditem.png</texture>			
+      			<colordiffuse>ffffffff</colordiffuse>
+      			<visible>control.hasfocus(10100)</visible>
+			<animation effect="fade" time="250">WindowClose</animation>	
+			<animation effect="fade" time="250">WindowOpen</animation>
+    		</control>
+
+
+    <control>
+      <description>Movie Thumbs - composite control consisting of a list control and a thumbnail panel</description>
+      <type>facadeview</type>
+      <id>51</id>
+      <control>
+        <type>listcontrol</type>
+        <description>listcontrol</description>
+        <onleft>10099</onleft>
+        <posX>847</posX>
+        <width>433</width>
+        <height>590</height>
+        <visible>Control.HasFocus(10100)</visible>
+      </control>
+      <control>
+        <description>Thumbnail Panel</description>
+        <type>thumbnailpanel</type>
+        <onleft>10099</onleft>
+        <posX>300</posX>
+        <posY>140</posY>
+        <width>1380</width>
+        <height>680</height>
+        <scrollOffset>1</scrollOffset>
+        <itemWidth>220</itemWidth>
+        <itemHeight>155</itemHeight>
+        <textureWidth>220</textureWidth>
+        <textureHeight>155</textureHeight>
+        <thumbWidth>320</thumbWidth>
+        <thumbHeight>256</thumbHeight>
+        <thumbPosX>3</thumbPosX>
+        <thumbPosY>3</thumbPosY>
+        <itemWidthBig>330</itemWidthBig>
+        <itemHeightBig>225</itemHeightBig>
+        <textureWidthBig>330</textureWidthBig>
+        <textureHeightBig>225</textureHeightBig>
+        <thumbWidthBig>318</thumbWidthBig>
+        <thumbHeightBig>215</thumbHeightBig>
+        <thumbPosXBig>6</thumbPosXBig>
+        <thumbPosYBig>5</thumbPosYBig>
+        <unfocusedAlpha>120</unfocusedAlpha>
+        <hideUnfocusTexture>no</hideUnfocusTexture>
+        <renderFocusText>no</renderFocusText>
+        <renderUnfocusText>no</renderUnfocusText>
+        <imageFolder>-</imageFolder>
+        <imageFolderFocus>-</imageFolderFocus>
+        <thumbZoom>no</thumbZoom>
+        <keepaspectratio>no</keepaspectratio>
+        <enableFocusZoom>no</enableFocusZoom>
+        <spinCanFocus>no</spinCanFocus>
+        <spinPosX>2815</spinPosX>
+        <textureMask>onlinevideos_thumb_mask.png</textureMask>
+        <showFrame>true</showFrame>
+        <frameNoFocus>onlinevideos_thumb_nofocus.png</frameNoFocus>
+        <frameFocus>onlinevideos_thumb_nofocus.png</frameFocus>        
+        <visible>Control.HasFocus(10100)</visible>
+        <animation effect="fade" time="250">visiblechange</animation>
+        <animation effect="fade" time="250">WindowClose</animation>
+        <animation effect="fade" time="200">WindowOpen</animation>
+      </control>
+    </control>
+    <control>
+      <description>MultiImage Movie Thumbs</description>
+      <type>multiimage</type>
+      <id>1002</id>
+      <posX>2000</posX>
+      <posY>2000</posY>
+      <width>265</width>
+      <height>170</height>
+      <imagepath></imagepath>
+      <timeperimage>2000</timeperimage>
+      <fadetime>1000</fadetime>
+      <loop>yes</loop>
+      <align>center</align>
+      <valign>center</valign>
+      <randomize>true</randomize>
+      <visible>Control.isvisible(45)+Control.HasFocus(10001)</visible>
+      <animation effect="fade" time="250">visiblechange</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" time="250" tween="cubic" easing="inout" start="1,1" end="100,100" reversible="true" condition="Control.HasFocus(10001)+Control.IsVisible(45)">conditional</animation>
+    </control>
+
+		
+		<control>
+			<animation effect="slide" start="-60,0" end="0,0" tween="quadratic" easing="in" time="250" delay="400">WindowOpen</animation>
+			<animation effect="slide" start="0,0" end="-60,0" tween="quadratic" easing="in" time="250" delay="100">WindowClose</animation>
+			<id>1</id>
+			<type>image</type>
+			<posX>0</posX>
+			<posY>440</posY>
+			<width>64</width>
+			<height>199</height>
+			<texture>hiddenmenu_tab.png</texture>
+			<visible>[Control.HasFocus(10000) | Control.HasFocus(10001) | Control.HasFocus(10002) | Control.HasFocus(10003) | Control.HasFocus(10004) | Control.HasFocus(107) | Control.HasFocus(11899)]</visible>
+		</control>
+
+<!-- ClearLogo-->
+
+		<control>
+        		<description>Clear Logo</description>        
+        		<type>image</type>
+        		<id>555</id>
+        		<posX>1350</posX>
+        		<posY>250</posY>
+        		<width>250</width>
+        		<height>100</height>
+        		<keepaspectratio>yes</keepaspectratio><animation effect="fade" time="250">Visible</animation>
+			<animation effect="fade" time="0">WindowClose</animation>
+        		<texture>..\..\..\Thumbs\ClearLogo\Movies\#(string.trim(#myfilms.db.imdb_id.value)).png</texture>
+			<visible>![Control.HasFocus(10099)|control.hasfocus(10100)]</visible>       
+     		</control>
+
+		
+	</controls>
+</window>

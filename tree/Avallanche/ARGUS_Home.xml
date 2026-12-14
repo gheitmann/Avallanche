@@ -1,0 +1,369 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+	<id>1</id>
+	<defaultcontrol>6</defaultcontrol>
+	<allowoverlay>no</allowoverlay>
+	<controls>
+
+		<control>
+			<description>BG</description>
+			<type>image</type>
+			<id>1</id>
+			<width>1920</width>
+			<height>1080</height>
+			<texture>background.png</texture>
+		</control>
+
+		<control>
+			<description>background listview</description>
+			<type>image</type>
+			<id>1</id>
+			<posX>0</posX>
+			<posY>0</posY>
+			<width>1920</width>
+			<height>1080</height>
+			<texture>overlay_long.png</texture>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+			<animation effect="slide" time="250" start="-1890,0">WindowOpen</animation>
+			<animation effect="slide" time="250" end="-1890,0">WindowClose</animation>
+		</control>
+
+
+		<control>
+			<description>background listview</description>
+			<type>image</type>
+			<id>2020</id>
+			<posX>1</posX>
+			<posY>92</posY>
+			<width>1893</width>
+			<height>796</height>
+			<texture>viewport_noposter_tv.png</texture>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+			<animation effect="slide" time="250" start="-1890,0">WindowOpen</animation>
+			<animation effect="slide" time="250" end="-1890,0">WindowClose</animation>
+		</control>
+
+		<control>
+			<description>video window</description>
+			<type>videowindow</type>
+			<id>99</id>
+			<posX>0</posX>
+			<posY>120</posY>
+			<width>1195</width>
+			<height>739</height>
+			<onleft>6</onleft>
+			<onright>6</onright>
+			<action>18</action>
+			<textureFocus>tv_green_border.png</textureFocus>
+			<animation effect="fade" start="0" end="100" time="300" delay="350">WindowOpen</animation>
+			<animation effect="fade" start="100" end="0" time="0" delay="0">WindowClose</animation>
+		</control>
+		
+		<control Style="HeaderLabels">
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+			<type>label</type>
+			<id>1</id>
+			<posX>185</posX>
+			<posY>38</posY>
+			<width>500</width>
+			<label>100001</label>
+			<font>font22</font>
+		</control>
+
+		<import>common.time.xml</import>
+
+		<control>
+			<type>group</type>
+			<description>group element</description>
+			<posX>1195</posX>
+			<posY>155</posY>
+			<layout>StackLayout(0, Vertical, true)</layout>	
+			<animation effect="fade" start="0" end="100" time="300" delay="350">WindowOpen</animation>
+			<animation effect="fade" start="100" end="0" time="0" delay="0">WindowClose</animation>
+
+			<!-- left Buttons		 -->		
+			<control Style="TVButton">
+				<description>TV On/Off button</description>
+				<type>checkbutton</type>
+				<id>6</id>
+				<label>707</label>
+				<textureFocus>tvhome_item_selected_toggleon.png</textureFocus>
+				<textureNoFocus>tvhome_item_toggleon.png</textureNoFocus>
+				<onup>76</onup>
+				<ondown>2</ondown>
+				<onright>99</onright>
+				<onleft>99</onleft>
+				<width>670</width>
+				<textXOff>36</textXOff>
+				<height>67</height>
+				<textYOff>15</textYOff>
+				<font>font12</font>
+				<textalign>left</textalign>
+			</control>
+
+			<control Style="TVButton">
+				<description>TVGuide</description>
+				<type>button</type>
+				<id>2</id>
+				<label>600</label>
+				<onup>6</onup>
+				<ondown>5</ondown>
+				<onright>99</onright>
+				<onleft>99</onleft>
+				<textalign>left</textalign>
+				<width>670</width>
+				<textXOff>36</textXOff>
+				<height>67</height>
+				<textYOff>15</textYOff>
+				<font>font12</font>
+				<textureFocus>tvhome_item_selected.png</textureFocus>
+				<textureNoFocus>-</textureNoFocus>
+			</control>
+
+			<control Style="TVButton">
+				<description>Channel button</description>
+				<type>button</type>
+				<id>5</id>
+				<label>602</label>
+				<onup>2</onup>
+				<ondown>9</ondown>
+				<onright>99</onright>
+				<onleft>99</onleft>
+				<textalign>left</textalign>
+				<width>670</width>
+				<textXOff>36</textXOff>
+				<height>67</height>
+				<textYOff>15</textYOff>
+				<font>font12</font>
+				<textureFocus>tvhome_item_selected.png</textureFocus>
+				<textureNoFocus>-</textureNoFocus>
+			</control>
+
+			<control Style="TVButton">
+				<description>Teletext</description>
+				<type>button</type>
+				<id>9</id>
+				<label>1441</label>
+				<onup>5</onup>
+				<ondown>4</ondown>
+				<onright>99</onright>
+				<onleft>99</onleft>
+				<textalign>left</textalign>
+				<width>670</width>
+				<textXOff>36</textXOff>
+				<height>67</height>
+				<textYOff>15</textYOff>
+				<font>font12</font>
+				<textureFocus>tvhome_item_selected.png</textureFocus>
+				<textureNoFocus>-</textureNoFocus>
+			</control>
+
+			<control Style="TVButton">
+				<description>Recordings</description>
+				<type>button</type>
+				<id>4</id>
+				<label>604</label>
+				<hyperlink>603</hyperlink>
+				<onup>9</onup>
+				<ondown>8</ondown>
+				<onright>99</onright>
+				<onleft>99</onleft>
+				<textalign>left</textalign>
+				<width>670</width>
+				<textXOff>36</textXOff>
+				<height>67</height>
+				<textYOff>15</textYOff>
+				<font>font12</font>
+				<textureFocus>tvhome_item_selected.png</textureFocus>
+				<textureNoFocus/>
+			</control>
+
+			<control Style="TVButton">
+				<description>Active Recordings</description>
+				<type>button</type>
+				<id>8</id>
+				<label>Active Recordings</label>
+				<onup>4</onup>
+				<ondown>7</ondown>
+				<onright>99</onright>
+				<onleft>99</onleft>
+				<textalign>left</textalign>
+				<width>670</width>
+				<textXOff>36</textXOff>
+				<height>67</height>
+				<textYOff>15</textYOff>
+				<font>font12</font>
+				<textureFocus>tvhome_item_selected.png</textureFocus>
+				<textureNoFocus>-</textureNoFocus>
+			</control>
+
+			<control Style="TVButton">
+				<description>Upcoming Programms</description>
+				<type>button</type>
+				<id>7</id>
+				<label>603</label>
+				<onup>8</onup>
+				<ondown>3</ondown>
+				<onright>99</onright>
+				<onleft>99</onleft>
+				<textalign>left</textalign>
+				<width>670</width>
+				<textXOff>36</textXOff>
+				<height>67</height>
+				<textYOff>15</textYOff>
+				<font>font12</font>
+				<textureFocus>tvhome_item_selected.png</textureFocus>
+				<textureNoFocus>-</textureNoFocus>
+			</control>
+
+			<control Style="TVButton">
+				<description>Search</description>
+				<type>button</type>
+				<id>3</id>
+				<label>Search</label>
+				<onup>7</onup>
+				<ondown>76</ondown>
+				<onright>99</onright>
+				<onleft>99</onleft>
+				<textalign>left</textalign>
+				<width>670</width>
+				<textXOff>36</textXOff>
+				<height>67</height>
+				<textYOff>15</textYOff>
+				<font>font12</font>
+				<textureFocus>tvhome_item_selected.png</textureFocus>
+				<textureNoFocus>-</textureNoFocus>
+			</control>
+			
+			<control Style="TVButton">
+				<description>Search</description>
+				<type>button</type>
+				<id>76</id>
+				<label>1300</label>
+				<onup>3</onup>
+				<ondown>6</ondown>
+				<onright>99</onright>
+				<onleft>99</onleft>
+				<hyperlink>9811</hyperlink>
+				<textalign>left</textalign>
+				<width>670</width>
+				<textXOff>36</textXOff>
+				<height>67</height>
+				<textYOff>15</textYOff>
+				<font>font12</font>
+				<textureFocus>tvhome_item_selected.png</textureFocus>
+				<textureNoFocus>-</textureNoFocus>
+				<visible>plugin.IsEnabled(MP-TV Series)</visible>
+			</control>			
+
+		</control>
+
+
+		<control>
+			<description>Playing Channel</description>
+			<type>image</type>
+			<id>1</id>
+			<posX>20</posX>
+			<posY>876</posY>
+			<width>90</width>
+			<height>90</height>
+			<texture>#TV.View.thumb</texture>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+
+
+		<control Style="BlueColor">
+			<description>Play info label</description>
+			<type>fadelabel</type>
+			<id>1</id>
+			<posX>150</posX>
+			<posY>915</posY>
+			<width>850</width>
+			<label>#TV.View.start - #TV.View.stop #TV.View.channel #TV.Guide.Genre</label>
+			<font>font12</font>
+			<animation effect="fade" start="0" end="100" time="300" delay="350">WindowOpen</animation>
+			<animation effect="fade" start="100" end="0" time="0" delay="0">WindowClose</animation>
+		</control>
+
+		<control>
+			<description>Current program title</description>
+			<type>fadelabel</type>
+			<id>131</id>
+			<posX>150</posX>
+			<posY>870</posY>
+			<width>1175</width>
+			<label>#TV.View.title</label>
+			<font>font16</font>
+			<animation effect="fade" start="0" end="100" time="300" delay="350">WindowOpen</animation>
+			<animation effect="fade" start="100" end="0" time="0" delay="0">WindowClose</animation>
+		</control>
+
+		<control>
+			<description>Description1</description>
+			<type>textboxscrollup</type>
+			<id>15</id>
+			<posX>150</posX>
+			<posY>960</posY>
+			<width>1700</width>
+			<height>120</height>
+			<font>font12</font>
+			<seperator>----------------------------------------------------------------------------------------------</seperator>
+			<label>#TV.View.description</label>
+			<lineSpacing>0.85</lineSpacing>
+			<animation effect="fade" start="0" end="100" time="300" delay="350">WindowOpen</animation>
+			<animation effect="fade" start="100" end="0" time="0" delay="0">WindowClose</animation>
+		</control>
+
+		<control>
+			<description>Progress background</description>
+			<type>image</type>
+			<id>1</id>
+			<posX>2576</posX>
+			<posY>480</posY>
+			<width>622</width>
+			<height>15</height>
+			<texture>osd_progress_bg.png</texture>
+			<animation effect="fade" start="0" end="100" time="300" delay="350">WindowOpen</animation>
+			<animation effect="fade" start="100" end="0" time="0" delay="0">WindowClose</animation>
+		</control>
+
+		<control>
+			<description>progress bar</description>
+			<type>progress</type>
+			<id>1</id>
+			<posX>2565</posX>
+			<posY>480</posY>
+			<width>640</width>
+			<height>15</height>
+			<label>#TV.View.Percentage</label>
+			<visible>yes</visible>
+			<animation effect="fade" start="0" end="100" time="300" delay="350">WindowOpen</animation>
+			<animation effect="fade" start="100" end="0" time="0" delay="0">WindowClose</animation>
+		</control>
+
+		<control>
+			<description>record pin</description>
+			<type>image</type>
+			<id>24</id>
+			<posX>462</posX>
+			<posY>526</posY>
+			<texture>tvguide_record_button.png</texture>
+			<visible>no</visible>
+			<animation effect="fade" start="0" end="100" time="300" delay="350">WindowOpen</animation>
+			<animation effect="fade" start="100" end="0" time="0" delay="0">WindowClose</animation>
+		</control>
+			
+		<control>
+		  <description>Dummy label to hold global settings for this skin!</description>
+		  <type>label</type>
+		  <id>420</id>
+		  <label>#settings:logo-icon-size=84,84;guide_time=Center</label>
+		  <visible>no</visible>
+		</control>		
+
+	</controls>
+</window>

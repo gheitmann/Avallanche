@@ -1,0 +1,218 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<window>
+  <id>5678</id>
+  <defaultcontrol>208</defaultcontrol>
+  <allowoverlay>yes</allowoverlay>
+  <disabletopbar>no</disabletopbar>
+  <define>#header.label:My Torrents</define>
+  <controls>
+    
+ 	<control Style="HeaderLabels">
+		<description>Page Title</description>
+		<type>label</type>
+		<id>1</id>
+            	<posX>185</posX>
+            	<posY>38</posY>
+            	<width>800</width>
+            	<font>font22</font>
+		<label>My Torrents</label>
+		<animation effect="fade" time="250">WindowOpen</animation>
+            	<animation effect="fade" time="250">WindowClose</animation>
+	</control>   
+    
+    
+    	<control>
+      		<description>BG</description>
+      		<type>image</type>
+      		<id>1</id>
+      		<width>1920</width>
+      		<height>1080</height>
+      		<texture>hover_mytorrents.png</texture>
+    	</control>
+
+	<control>
+		<description>background listview</description>
+		<type>image</type>
+		<id>0</id>
+		<posX>0</posX>
+        	<posY>0</posY>
+		<width>1920</width>
+		<height>1080</height>
+		<texture>overlay.png</texture>		
+	</control>
+
+	<control>
+		<description>background listview</description>
+		<type>image</type>
+		<id>0</id>
+		<posX>1</posX>
+		<posY>102</posY>
+		<width>1895</width>
+		<height>630</height>
+		<texture>viewport_thumbs.png</texture>		
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+		<animation effect="slide" time="250" start="-1890,0">WindowOpen</animation>
+		<animation effect="slide" time="250" end="-1890,0">WindowClose</animation>
+	</control>
+	<control>
+    		<description>RSS background</description>
+    		<type>image</type>
+    		<id>0</id>
+    		<posX>15</posX>
+		<posY>680</posY>
+		<width>1848</width>
+		<height>96</height>
+    		<texture>basichome_rss_bg.png</texture>    		
+    		<animation effect="fade" start="0" end="100" time="300" delay="350">WindowOpen</animation>
+    		<animation effect="fade" start="100" end="0" time="0" delay="0">WindowClose</animation>
+    	</control>
+	
+    <import>common.time.xml</import>
+   
+    
+    <control Style="BlueColor">
+      <id>1</id>
+      <type>label</type>
+      <posX>684</posX>
+      <posY>725</posY>
+      <align>left</align>
+       
+      <label>#MyTorrents.Count Torrents</label>
+      <animation effect="Fade" time="250">WindowOpen</animation>
+      <animation effect="Fade" time="250">WindowClose</animation>
+      <visible>string.equals(#MyTorrents.FolderBrowser.Visible,no)+string.equals(#MyTorrents.TorrentDetails.Visible,no)</visible>
+    </control>
+    
+    <control>
+      <description>Torrents List</description>
+      <type>listcontrol</type>
+      <id>208</id>
+      <scrollOffset>1</scrollOffset>
+      <posX>677</posX>
+      <posY>160</posY>
+      <height>800</height>
+      <width>1250</width>      
+      <dimColor>ffffffff</dimColor>
+      <textureFocus>listcontrol_item_selected_small.png</textureFocus>
+      <textureNoFocus>-</textureNoFocus>
+      <spinPosX>1828</spinPosX>
+      <spinPosY>1000</spinPosY>
+      <PinIconXOff>30</PinIconXOff>
+      <PinIconYOff>20</PinIconYOff>
+      <textXOff>50</textXOff>
+      <textXOff2>1160</textXOff2>
+      <onup>208</onup>
+      <ondown>208</ondown>
+      <onleft>202</onleft>
+      <onright>202</onright>
+      <visible>string.equals(#MyTorrents.FolderBrowser.Visible,no)+string.equals(#MyTorrents.TorrentDetails.Visible,no)</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="slide" time="250" start="-1890,0">WindowOpen</animation>
+      <animation effect="slide" time="250" end="-1890,0">WindowClose</animation>
+    </control>
+    <control Style="InfoLabel">
+        <description>text label</description>
+        <type>label</type>
+        <id>0</id>
+        <posX>684</posX>
+    	<posY>952</posY>
+        <label>Down</label>        
+        <visible>Control.IsVisible(208)</visible>
+        <animation effect="fade" time="250" delay="400">Visible</animation>
+     </control>
+<control Style="InfoValueSmall">
+        <description>speed down</description>
+        <type>label</type>
+        <id>0</id>
+        <posX>900</posX>
+    	<posY>952</posY>
+        <label>#MyTorrents.CombinedDownloadSpeed.</label>        
+        <visible>Control.IsVisible(208)</visible>
+        <animation effect="fade" time="250" delay="400">Visible</animation>
+      </control>
+    <control Style="InfoLabel">
+        <description>text label</description>
+        <type>label</type>
+        <id>0</id>
+        <posX>684</posX>
+    	<posY>990</posY>
+        <label>Up</label>        
+        <visible>Control.IsVisible(208)</visible>
+      <animation effect="fade" time="250" delay="400">Visible</animation>
+      </control>
+<control Style="InfoValueSmall">
+        <description>Speed Up</description>
+        <type>label</type>
+        <id>0</id>
+        <posX>900</posX>
+    	<posY>990</posY>
+        <label>#MyTorrents.CombinedUploadSpeed.</label>        
+        <visible>Control.IsVisible(208)</visible>
+      <animation effect="fade" time="250" delay="400">Visible</animation>
+      </control>
+    
+    <control Style="InfoLabel">
+        <description>text label</description>
+        <type>label</type>
+        <id>0</id>
+        <posX>684</posX>
+    	<posY>912</posY>
+        <label>Downloading</label>       
+      <visible>Control.IsVisible(208)</visible>
+      <animation effect="fade" time="250" delay="400">Visible</animation>
+      </control>
+<control Style="InfoValueSmall">
+        <description>count</description>
+        <type>label</type>
+        <id>0</id>
+        <posX>900</posX>
+    	<posY>912</posY>
+        <label>#MyTorrents.Downloads.Count</label>        
+      <visible>Control.IsVisible(208)</visible>
+      <animation effect="fade" time="250" delay="400">Visible</animation>
+      </control>
+
+<control Style="InfoLabel">
+        <description>text label</description>
+        <type>label</type>
+        <id>0</id>
+        <posX>684</posX>
+        <posY>872</posY>
+        <label>Seeding</label>        
+      <visible>Control.IsVisible(208)</visible>
+      <animation effect="fade" time="250" delay="400">Visible</animation>
+      </control>
+<control Style="InfoValueSmall">
+        <description>text label</description>
+        <type>label</type>
+        <id>0</id>
+        <posX>900</posX>
+        <posY>872</posY>
+        <label>#MyTorrents.Uploads.Count</label>        
+      	<visible>Control.IsVisible(208)</visible>
+      	<animation effect="fade" time="250" delay="400">Visible</animation>
+      </control>
+
+    <!--            :: Selected Item ::            -->
+
+    <control Style="smallTitle">
+      <description>Selected item Label</description>
+      <type>fadelabel</type>
+      <id>1</id>
+      <posX>684</posX>
+      <posY>810</posY>
+      <width>1500</width>
+      <label>#selecteditem</label>
+      <visible>Control.IsVisible(208)</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="fade" time="250" delay="400">Visible</animation>
+    </control>
+    <import>MP-MyTorrents_TorrentDetails.xml</import>
+    <import>MP-MyTorrents.HiddenMenu.xml</import>
+    <import>MP-MyTorrents.SeriesInfo.xml</import>
+    <import>MP-MyTorrents_FolderBrowser.xml</import>
+  </controls>
+</window>

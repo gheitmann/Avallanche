@@ -1,0 +1,121 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+    <controls>
+		
+		<control>
+			<description>dummy label for weather, visible if world weather</description>
+			<type>label</type>
+			<id>91918915</id>
+			<posX>-2000</posX>
+			<posY>80</posY>
+			<label>-</label>
+			<visible>plugin.isenabled(World Weather)</visible>
+		</control>			
+		
+		<control>
+			<description>dummy label for weather, visible if infoservice weather</description>
+			<type>label</type>
+			<id>91918916</id>
+			<posX>-2000</posX>
+			<posY>80</posY>
+			<label>-</label>
+			<visible>plugin.isenabled(InfoService) + !plugin.isenabled(World Weather)</visible>
+		</control>			
+
+		<control>
+			<description>dummy label for views</description>
+			<type>label</type>
+			<id>91918917</id>
+			<posX>-2000</posX>
+			<posY>80</posY>
+			<label>-</label>
+			<visible>[![facadeview.coverflow | facadeview.filmstrip]+[window.isvisible(96742) + !Control.IsVisible(6)]]|[![facadeview.coverflow | facadeview.filmstrip]+!window.isvisible(96742)]</visible>
+		</control>
+		
+		
+        <control>
+            <id>0</id>
+            <description>logo</description>
+            <type>image</type>
+            <posX>18</posX>
+            <posY>20</posY>
+            <texture>logo.png</texture>
+			<visible>[![facadeview.coverflow | facadeview.filmstrip]+[window.isvisible(96742) + !Control.IsVisible(6)]]|[![facadeview.coverflow | facadeview.filmstrip]+!window.isvisible(96742)]</visible>
+        </control>
+		
+        <control>
+            <id>0</id>
+            <description>top seperator</description>
+            <type>image</type>
+            <posX>160</posX>
+            <posY>33</posY>
+            <texture>top_separator.png</texture>
+			<visible>[![facadeview.coverflow | facadeview.filmstrip]+[window.isvisible(96742) + !Control.IsVisible(6)]]|[![facadeview.coverflow | facadeview.filmstrip]+!window.isvisible(96742)]</visible>
+        </control>
+		
+        <control>
+            <id>0</id>
+            <type>label</type>
+            <posX>1644</posX>
+            <posY>37</posY>
+            <width>555</width>
+            <font>font22</font>
+            <label>#time</label>
+			<align>right</align>
+			<visible>control.isvisible(91918917)</visible>
+        </control>
+		
+        <control>
+            <id>0</id>
+            <type>label</type>
+            <posX>1644</posX>
+            <posY>50</posY>
+            <width>555</width>
+            <font>font16</font>
+            <textcolor>ff7A7575</textcolor>	
+            <label>/#WorldWeather.TodayTemperature</label>
+			<align>left</align>
+			<visible>plugin.isenabled(World Weather) + (control.isvisible(91918915) + control.isvisible(91918917))</visible>
+        </control>
+		
+        <control>
+            <id>0</id>
+            <type>label</type>
+            <posX>1644</posX>
+            <posY>50</posY>
+            <width>555</width>
+            <font>font16</font>
+            <textcolor>ff7A7575</textcolor>	
+            <label>/#infoservice.weather.today.temp</label>
+			<align>left</align>
+			<visible>control.isvisible(91918916) + control.isvisible(91918917)</visible>
+        </control>		
+		
+<!--Weather-->
+
+		<control>
+			<description>Weather image</description>
+			<type>image</type>
+			<id>0</id>
+			<posX>1752</posX>
+			<posY>10</posY>
+			<height>100</height>
+			<width>100</width>
+			<texture>#WorldWeather.TodayIconImage</texture>
+			<visible>plugin.isenabled(World Weather) + (control.isvisible(91918915) + control.isvisible(91918917))</visible>
+		</control>
+		
+		<control>
+			<description>Weather image</description>
+			<type>image</type>
+			<id>0</id>
+			<posX>1752</posX>
+			<posY>10</posY>
+			<height>100</height>
+			<width>100</width>
+			<texture>Weather/128x128/#infoservice.weather.today.img.small.filenamewithext</texture>
+			<visible>control.isvisible(91918916) + control.isvisible(91918917)</visible>
+		</control>
+		
+    </controls>
+</window>

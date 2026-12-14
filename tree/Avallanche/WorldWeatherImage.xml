@@ -1,0 +1,565 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+    <allowoverlay>yes</allowoverlay>
+    <defaultcontrol>50</defaultcontrol>
+    <controls>
+        
+        <!--*** Image Overlay ***-->
+        <control>
+            <id>0</id>
+            <description>Overlay</description>
+            <type>image</type>
+            <visible>[control.hasfocus(10) | control.hasfocus(11) | control.hasfocus(12) | control.hasfocus(13) | control.hasfocus(14) | control.hasfocus(15) | control.hasfocus(16) | control.hasfocus(17) | control.hasfocus(18) | control.hasfocus(19) | control.hasfocus(20) | control.hasfocus(21)] + ![facadeview.filmstrip | facadeview.coverflow | facadeview.smallicons | facadeview.largeicons]</visible>
+            <width>1920</width>
+            <height>1080</height>
+            <texture>weather_bg_transparent.png</texture>
+            <animation effect="fade" time="700">visiblechange</animation>
+        </control>
+
+	<!--*** Image Overlay ***-->
+        <control>
+            <id>0</id>
+            <description>Overlay</description>
+            <type>image</type>
+            <visible>string.equals(#WorldWeather.View,Image) | !string.equals(#WorldWeather.ImageView,Flat + [facadeview.filmstrip | facadeview.coverflow | facadeview.smallicons | facadeview.largeicons]</visible>
+            <width>1920</width>
+            <height>1080</height>
+            <texture>weather_bg_transparent_facade.png</texture>
+            <animation effect="fade" time="700">visiblechange</animation>
+        </control>
+      
+       
+        
+        <!-- *** Image 0 *** -->
+        <control>
+            <id>0</id>
+            <description>Image 0</description>
+            <type>image</type>
+            <posX>822</posX>
+            <posY>120</posY>
+            <width>1044</width>
+	    <height>740</height>
+            <align>center</align>
+            <valign>bottom</valign>
+            <keepaspectratio>no</keepaspectratio>          
+	    <texture mask="poster_mask.png">#WorldWeather.ImageWeather0</texture>
+            <visible>string.equals(#WorldWeather.View,Image)+string.equals(#WorldWeather.ImageView,Flat)+[control.hasfocus(10)|control.hasfocus(2)|control.hasfocus(3)|control.hasfocus(4)|control.hasfocus(5)|control.hasfocus(9)]</visible>
+            <animation effect="fade" time="700">visiblechange</animation>
+        </control>
+        
+        <!--*** Image 0 label ***-->
+        <control>
+            <description>Header label</description>
+            <type>label</type>
+            <id>0</id>
+            <posX>1832</posX>
+            <posY>958</posY>
+            <width>1170</width>
+            <label>#WorldWeather.ImageWeather0Description</label>
+            <font>font16</font>
+            <align>right</align>
+            <visible>string.equals(#WorldWeather.View,Image)+control.hasfocus(10)+string.equals(#WorldWeather.ImageView,Flat)</visible>
+            <animation effect="fade" time="700">visiblechange</animation>
+        </control>
+        
+        <!-- *** Image 1 *** -->
+        <control>
+            <id>0</id>
+            <description>Image 1</description>
+            <type>image</type>            
+            <posX>822</posX>
+            <posY>120</posY>
+            <width>1044</width>
+	    <height>740</height>
+            <align>center</align>
+            <valign>bottom</valign>
+            <keepaspectratio>no</keepaspectratio>          
+	    <texture mask="poster_mask.png">#WorldWeather.ImageWeather1</texture>
+            <visible>string.equals(#WorldWeather.View,Image)+control.hasfocus(11)+string.equals(#WorldWeather.ImageView,Flat)</visible>
+            <animation effect="fade" time="700">visiblechange</animation>
+        </control>
+        
+        <!--*** Image 1 label ***-->
+        <control>
+            <description>Header label</description>
+            <type>label</type>
+            <id>0</id>
+            <posX>1832</posX>
+            <posY>958</posY>
+            <width>1170</width>
+            <label>#WorldWeather.ImageWeather1Description</label>
+            <font>font16</font>
+            <align>right</align>
+            <visible>string.equals(#WorldWeather.View,Image)+control.hasfocus(11)+string.equals(#WorldWeather.ImageView,Flat)</visible>
+            <animation effect="fade" time="700">visiblechange</animation>
+        </control>
+        
+        <!-- *** Image 2 *** -->
+        <control>
+            <id>0</id>
+            <description>Image 2</description>
+            <type>image</type>            
+            <posX>822</posX>
+            <posY>120</posY>
+            <width>1044</width>
+	    <height>740</height>
+            <align>center</align>
+            <valign>bottom</valign>
+            <keepaspectratio>no</keepaspectratio>          
+	    <texture mask="poster_mask.png">#WorldWeather.ImageWeather2</texture>
+            <visible>string.equals(#WorldWeather.View,Image)+control.hasfocus(12)+string.equals(#WorldWeather.ImageView,Flat)</visible>
+            <animation effect="fade" time="700">visiblechange</animation>
+        </control>
+        
+        <!--*** Image 2 label ***-->
+        <control>
+            <description>Header label</description>
+            <type>label</type>
+            <id>0</id>
+            <posX>1832</posX>
+            <posY>958</posY>
+            <width>1170</width>
+            <label>#WorldWeather.ImageWeather2Description</label>
+            <font>font16</font>
+            <align>right</align>
+            <visible>string.equals(#WorldWeather.View,Image)+control.hasfocus(12)+string.equals(#WorldWeather.ImageView,Flat)</visible>
+            <animation effect="fade" time="700">visiblechange</animation>
+        </control>
+        
+        <!-- *** Image 3 *** -->
+        <control>
+            <id>0</id>
+            <description>Image 3</description>
+            <type>image</type>            
+            <posX>822</posX>
+            <posY>120</posY>
+            <width>1044</width>
+	    <height>740</height>
+            <align>center</align>
+            <valign>bottom</valign>
+            <keepaspectratio>no</keepaspectratio>          
+	    <texture mask="poster_mask.png">#WorldWeather.ImageWeather3</texture>
+            <visible>string.equals(#WorldWeather.View,Image)+control.hasfocus(13)+string.equals(#WorldWeather.ImageView,Flat)</visible>
+            <animation effect="fade" time="700">visiblechange</animation>
+        </control>
+        
+        <!--*** Image 3 label ***-->
+        <control>
+            <description>Header label</description>
+            <type>label</type>
+            <id>0</id>
+            <posX>1832</posX>
+            <posY>958</posY>
+            <width>1170</width>
+            <label>#WorldWeather.ImageWeather3Description</label>
+            <font>font16</font>
+            <align>right</align>
+            <visible>string.equals(#WorldWeather.View,Image)+control.hasfocus(13)+string.equals(#WorldWeather.ImageView,Flat)</visible>
+            <animation effect="fade" time="700">visiblechange</animation>
+        </control>
+        
+        <!-- *** Image 4 *** -->
+        <control>
+            <id>0</id>
+            <description>Image 4</description>
+            <type>image</type>
+            <type>image</type>
+            <posX>822</posX>
+            <posY>120</posY>
+            <width>1044</width>
+	    <height>740</height>
+            <align>center</align>
+            <valign>bottom</valign>
+            <keepaspectratio>no</keepaspectratio>          
+	    <texture mask="poster_mask.png">#WorldWeather.ImageWeather4</texture>
+            <visible>string.equals(#WorldWeather.View,Image)+control.hasfocus(14)+string.equals(#WorldWeather.ImageView,Flat)</visible>
+            <animation effect="fade" time="700">visiblechange</animation>
+        </control>
+        
+        <!--*** Image 4 label ***-->
+        <control>
+            <description>Header label</description>
+            <type>label</type>
+            <id>0</id>
+            <posX>1832</posX>
+            <posY>958</posY>
+            <width>1170</width>
+            <label>#WorldWeather.ImageWeather4Description</label>
+            <font>font16</font>
+            <align>right</align>
+            <visible>string.equals(#WorldWeather.View,Image)+control.hasfocus(14)+string.equals(#WorldWeather.ImageView,Flat)</visible>
+            <animation effect="fade" time="700">visiblechange</animation>
+        </control>
+        
+        <!-- *** Image 5 *** -->
+        <control>
+            <id>0</id>
+            <description>Image 5</description>
+            <type>image</type>
+            <type>image</type>
+            <posX>822</posX>
+            <posY>120</posY>
+            <width>1044</width>
+	    <height>740</height>
+            <align>center</align>
+            <valign>bottom</valign>
+            <keepaspectratio>no</keepaspectratio>          
+	    <texture mask="poster_mask.png">#WorldWeather.ImageWeather5</texture>
+            <visible>string.equals(#WorldWeather.View,Image)+control.hasfocus(15)+string.equals(#WorldWeather.ImageView,Flat)</visible>
+            <animation effect="fade" time="700">visiblechange</animation>
+        </control>
+        
+        <!--*** Image 5 label ***-->
+        <control>
+            <description>Header label</description>
+            <type>label</type>
+            <id>0</id>
+            <posX>1832</posX>
+            <posY>958</posY>
+            <width>1170</width>
+            <label>#WorldWeather.ImageWeather5Description</label>
+            <font>font16</font>
+            <align>right</align>
+            <visible>string.equals(#WorldWeather.View,Image)+control.hasfocus(15)+string.equals(#WorldWeather.ImageView,Flat)</visible>
+            <animation effect="fade" time="700">visiblechange</animation>
+        </control>
+        
+        <!-- *** Image 6 *** -->
+        <control>
+            <id>0</id>
+            <description>Image 6</description>
+            <type>image</type>
+            <type>image</type>
+            <posX>822</posX>
+            <posY>120</posY>
+            <width>1044</width>
+	    <height>740</height>
+            <align>center</align>
+            <valign>bottom</valign>
+            <keepaspectratio>no</keepaspectratio>          
+	    <texture mask="poster_mask.png">#WorldWeather.ImageWeather6</texture>
+            <visible>string.equals(#WorldWeather.View,Image)+control.hasfocus(16)+string.equals(#WorldWeather.ImageView,Flat)</visible>
+            <animation effect="fade" time="700">visiblechange</animation>
+        </control>
+        
+        <!--*** Image 6 label ***-->
+        <control>
+            <description>Header label</description>
+            <type>label</type>
+            <id>0</id>
+            <posX>1832</posX>
+            <posY>958</posY>
+            <width>1170</width>
+            <label>#WorldWeather.ImageWeather6Description</label>
+            <font>font16</font>
+            <align>right</align>
+            <visible>string.equals(#WorldWeather.View,Image)+control.hasfocus(16)+string.equals(#WorldWeather.ImageView,Flat)</visible>
+            <animation effect="fade" time="700">visiblechange</animation>
+        </control>
+         
+        <!-- *** Image 7 *** -->
+        <control>
+            <id>0</id>
+            <description>Image 7</description>            
+            <type>image</type>
+            <posX>822</posX>
+            <posY>120</posY>
+            <width>1044</width>
+	    <height>740</height>
+            <align>center</align>
+            <valign>bottom</valign>
+            <keepaspectratio>no</keepaspectratio>          
+	    <texture mask="poster_mask.png">#WorldWeather.ImageWeather7</texture>
+            <visible>string.equals(#WorldWeather.View,Image)+control.hasfocus(17)+string.equals(#WorldWeather.ImageView,Flat)</visible>
+            <animation effect="fade" time="700">visiblechange</animation>
+        </control>
+        
+        <!--*** Image 7 label ***-->
+        <control>
+            <description>Header label</description>
+            <type>label</type>
+            <id>0</id>
+            <posX>1832</posX>
+            <posY>958</posY>
+            <width>1170</width>
+            <label>#WorldWeather.ImageWeather7Description</label>
+            <font>font16</font>
+            <align>right</align>
+            <visible>string.equals(#WorldWeather.View,Image)+control.hasfocus(17)+string.equals(#WorldWeather.ImageView,Flat)</visible>
+            <animation effect="fade" time="700">visiblechange</animation>
+        </control>
+        
+        <!-- *** Image 8 *** -->
+        <control>
+            <id>0</id>
+            <description>Image 8</description>
+            <type>image</type>            
+            <posX>822</posX>
+            <posY>120</posY>
+            <width>1044</width>
+	    <height>740</height>
+            <align>center</align>
+            <valign>bottom</valign>
+            <keepaspectratio>no</keepaspectratio>          
+	    <texture mask="poster_mask.png">#WorldWeather.ImageWeather8</texture>
+            <visible>string.equals(#WorldWeather.View,Image)+control.hasfocus(18)+string.equals(#WorldWeather.ImageView,Flat)</visible>
+            <animation effect="fade" time="700">visiblechange</animation>
+        </control>
+        
+        <!--*** Image 8 label ***-->
+        <control>
+            <description>Header label</description>
+            <type>label</type>
+            <id>0</id>
+            <posX>1832</posX>
+            <posY>958</posY>
+            <width>1170</width>
+            <label>#WorldWeather.ImageWeather8Description</label>
+            <font>font16</font>
+            <align>right</align>
+            <visible>string.equals(#WorldWeather.View,Image)+control.hasfocus(18)+string.equals(#WorldWeather.ImageView,Flat)</visible>
+            <animation effect="fade" time="700">visiblechange</animation>
+        </control>
+        
+        <!-- *** Image 9 *** -->
+        <control>
+            <id>0</id>
+            <description>Image 9</description>
+            <type>image</type>            
+            <posX>822</posX>
+            <posY>120</posY>
+            <width>1044</width>
+	    <height>740</height>
+            <align>center</align>
+            <valign>bottom</valign>
+            <keepaspectratio>no</keepaspectratio>          
+	    <texture mask="poster_mask.png">#WorldWeather.ImageWeather9</texture>
+            <visible>string.equals(#WorldWeather.View,Image)+control.hasfocus(19)+string.equals(#WorldWeather.ImageView,Flat)</visible>
+            <animation effect="fade" time="700">visiblechange</animation>
+        </control>
+        
+        <!--*** Image 9 label ***-->
+        <control>
+            <description>Header label</description>
+            <type>label</type>
+            <id>0</id>
+            <posX>1832</posX>
+            <posY>958</posY>
+            <width>1170</width>
+            <label>#WorldWeather.ImageWeather9Description</label>
+            <font>font16</font>
+            <align>right</align>
+            <visible>string.equals(#WorldWeather.View,Image)+control.hasfocus(19)+string.equals(#WorldWeather.ImageView,Flat)</visible>
+            <animation effect="fade" time="700">visiblechange</animation>
+        </control>
+        
+        <!-- *** Image 10 *** -->
+        <control>
+            <id>0</id>
+            <description>Image 10</description>
+            <type>image</type>
+            <posX>822</posX>
+            <posY>120</posY>
+            <width>1044</width>
+	    <height>740</height>
+            <align>center</align>
+            <valign>bottom</valign>
+            <keepaspectratio>no</keepaspectratio>          
+	    <texture mask="poster_mask.png">#WorldWeather.ImageWeather10</texture>
+            <visible>string.equals(#WorldWeather.View,Image)+control.hasfocus(20)+string.equals(#WorldWeather.ImageView,Flat)</visible>
+            <animation effect="fade" time="700">visiblechange</animation>
+        </control>
+        
+        <!--*** Image 10 label ***-->
+        <control>
+            <description>Header label</description>
+            <type>label</type>
+            <id>0</id>
+            <posX>1832</posX>
+            <posY>958</posY>
+            <width>1170</width>
+            <label>#WorldWeather.ImageWeather10Description</label>
+            <font>font16</font>
+            <align>right</align>
+            <visible>string.equals(#WorldWeather.View,Image)+control.hasfocus(20)+string.equals(#WorldWeather.ImageView,Flat)</visible>
+            <animation effect="fade" time="700">visiblechange</animation>
+        </control>
+                        
+       
+               <!-- *** Image Facade *** -->
+    <control>
+      <description>group element</description>
+      <type>group</type>
+      <visible>!control.HasFocus(50)</visible>
+      <control>
+        <description>Weather facade</description>
+        <type>facadeview</type>
+        <id>50</id>
+        <!-- *** Thumbnail *** -->
+        <control>
+          <description>Thumbnail Panel</description>
+          <type>thumbnailpanel</type>
+          <id>50</id>
+          <posX>150</posX>
+          <posY>200</posY>
+          <width>1800</width>
+          <height>805</height>
+          <itemWidthBig>430</itemWidthBig>
+          <itemHeightBig>320</itemHeightBig>
+          <thumbWidthBig>370</thumbWidthBig>
+          <thumbHeightBig>260</thumbHeightBig>
+          <thumbPosXBig>0</thumbPosXBig>
+          <thumbPosYBig>0</thumbPosYBig>
+          <textureWidthBig>370</textureWidthBig>
+          <textureHeightBig>260</textureHeightBig>
+          <textureMask>pictures_filmstrip_mask.png</textureMask>
+          <frameNoFocus>Picturethumbframe.png</frameNoFocus>
+          <frameFocus>Picturethumbframe.png</frameFocus>
+          <keepaspectratio>no</keepaspectratio>
+          <onleft>5</onleft>
+          <onright>5</onright>
+          <unfocusedAlpha>200</unfocusedAlpha>
+          <enableFocusZoom>yes</enableFocusZoom>
+          <zoomXPixels>100</zoomXPixels>
+          <zoomYPixels>100</zoomYPixels>
+          <hideUnfocusTexture>no</hideUnfocusTexture>          
+          <visible>string.equals(#WorldWeather.View,Image)+string.equals(#WorldWeather.ImageView,Thumbnail)+!string.equals(#WorldWeather.ImageSatellite, )</visible>
+        </control>
+
+
+	
+
+        <!-- *** Image filmstrip *** -->
+        <control>
+          <description>Filmstrip view</description>
+          <type>filmstrip</type>
+          <id>50</id>
+          <scrollOffset>3</scrollOffset>
+          <posX>180</posX>
+          <posY>338</posY>
+          <width>1700</width>
+          <height>720</height>
+          <onup>5</onup>
+          <onleft>5</onleft>
+          <itemWidth>400</itemWidth>
+          <itemHeight>328</itemHeight>
+          <textureWidth>372</textureWidth>
+          <textureHeight>310</textureHeight>
+          <thumbWidth>372</thumbWidth>
+          <thumbHeight>310</thumbHeight>
+          <thumbPosX>0</thumbPosX>
+          <thumbPosY>0</thumbPosY>          
+          <imageFolder>Picturethumbframe.png</imageFolder>
+          <imageFolderFocus>Picturethumbframe.png</imageFolderFocus>
+          <frame>Picturethumbframe.png</frame>
+          <frameFocus>Picturethumbframe.png</frameFocus>
+          <textureMask>pictures_filmstrip_mask.png</textureMask>
+          <thumbs mask="pictures_filmstrip_mask.png"></thumbs>          
+          <InfoImage></InfoImage>
+          <showFrame>yes</showFrame>
+          <showFolder>no</showFolder>
+          <showBackGround>no</showBackGround>
+          <showInfoImage>no</showInfoImage>
+	  <textYOff>-2000</textYOff>
+	  <scrollbarBackground>scrollbar_bg.png</scrollbarBackground>
+	  <scrollbarLeft>scrollbar_left_hor.png</scrollbarLeft>
+	  <scrollbarRight>scrollbar_right_hor.png</scrollbarRight>
+	  <scrollbarWidth>800</scrollbarWidth>
+	  <scrollbarHeight>4</scrollbarHeight>
+	  <scrollbarYOff>555</scrollbarYOff>				
+	  <spinPosX>-2000</spinPosX>
+          <keepaspectratio>no</keepaspectratio>
+          <dimColor>80ffffff</dimColor>                  
+          <showScrollbar>no</showScrollbar>
+          <thumbAnimation effect="zoom" tween="back" easing="out"  start="100,100" reversible="true" end="195,202" time="1200">focus</thumbAnimation>
+	  <thumbAnimation effect="zoom" start="195,202"  reversible="true" end="100,100" time="200">unfocus</thumbAnimation>
+          <visible>string.equals(#WorldWeather.View,Image)+string.equals(#WorldWeather.ImageView,Filmstrip)+!string.equals(#WorldWeather.ImageSatellite, )</visible>
+        </control>
+        <!-- *** Image coverflow *** -->
+        <control>
+          <description>Coverflow view</description>
+          <type>coverflow</type>
+          <id>50</id>
+          <posX>220</posX>
+          <posY>170</posY>
+          <width>1280</width>
+          <height>720</height>
+          <onleft>5</onleft>
+          <onright>5</onright>
+          <onup>5</onup>
+          <ondown>5</ondown>
+          <selectedCard>0</selectedCard>
+          <cardWidth>700</cardWidth>
+          <cardHeight>550</cardHeight>
+          <angle>65</angle>
+          <sideShift>500</sideShift>
+          <sideGap>100</sideGap>
+          <sideDepth>700</sideDepth>
+          <offsetY>0</offsetY>
+          <selectedOffsetY>-20</selectedOffsetY>
+          <speed>8</speed>          
+          <showFrame>yes</showFrame>
+          <frame>Picture_cover2.png</frame>
+          <frameFocus>Picture_cover2.png</frameFocus>
+          <frameWidth>700</frameWidth>
+          <frameHeight>550</frameHeight>
+          <spinSpeed>8</spinSpeed>
+          <unfocusedAlpha>FF</unfocusedAlpha>
+          <folderPrefix></folderPrefix>
+          <folderSuffix></folderSuffix>
+          <font1>font14</font1>
+          <font2>font10</font2>
+          <label1></label1>
+          <label2></label2>
+          <keepaspectratio>no</keepaspectratio>
+          <textColor>FFFFFFFF</textColor>
+          <remoteColor>FFFF0000</remoteColor>
+          <playedColor>FFA0D0FF</playedColor>
+          <downloadColor>FF00FF00</downloadColor>
+          <selectedColor>FFFFFFFF</selectedColor>
+          <shadowDistance>1</shadowDistance>
+          <label1YOff>-20</label1YOff>
+          <label2YOff>390</label2YOff>
+          <pageSize>100</pageSize>
+          <scrollbarBackground>scrollbar_bg.png</scrollbarBackground>
+          <scrollbarLeft>scrollbar_left_hor.png</scrollbarLeft>
+	  <scrollbarRight>scrollbar_right_hor.png</scrollbarRight>
+	  <scrollbarWidth>800</scrollbarWidth>
+	  <scrollbarHeight>4</scrollbarHeight>
+          <scrollbarYOff>630</scrollbarYOff>
+          <showScrollbar>yes</showScrollbar>
+          <cards mask="pictures_filmstrip_mask.png">pictures_filmstrip_mask.png</cards>
+          <visible>string.equals(#WorldWeather.View,Image)+string.equals(#WorldWeather.ImageView,Coverflow)+!string.equals(#WorldWeather.ImageSatellite, )</visible>
+        </control>
+      </control>
+    </control>
+        
+        <!--*** Facade Overlay ***-->
+        <control>
+            <id>0</id>
+            <description>Facade Overlay</description>
+            <type>image</type>
+            <visible>string.equals(#WorldWeather.ImageView,Filmstrip</visible>
+            <width>1920</width>
+            <height>1080</height>
+            <texture>weather_bg_transparent_facade.png</texture>
+            <animation effect="fade" time="700">visiblechange</animation>
+        </control>
+        
+        <!-- *** Facade View Label *** -->
+        <control>
+            <description>Label for filmstrip view</description>
+            <type>label</type>
+            <id>0</id>
+            <posX>1800</posX>
+            <posY>950</posY>
+            <width>400</width>
+            <align>right</align>
+            <font>font22</font>
+            <label>#selecteditem</label>
+            <visible>string.equals(#WorldWeather.View,Image)+control.hasfocus(50)</visible>
+            <animation effect="fade" time="700">visiblechange</animation>
+        </control>
+        
+    </controls>
+</window>

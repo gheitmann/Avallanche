@@ -1,0 +1,185 @@
+<?xml version="1.0" encoding="utf-8"?>
+<window>
+	<controls>
+
+		<control>
+			<description>GROUP: RecentlyAdded Movie</description>
+			<type>group</type>
+			<dimColor>0xffffffff</dimColor>
+			<visible>string.equals(#recentMedia,MyFilms) + ![control.isvisible(601) | control.isvisible(501)] +string.equals(#latestMediaHandler.myfilms.latest.enabled,true) + string.equals(#Avallanche.basichomeHide,no)</visible>
+			<animation effect="fade" start="100" end="0" time="200" reversible="false">Hidden</animation>
+			<animation effect="fade" start="0" end="100" delay="150" time="400" reversible="false">Visible</animation>
+			<animation effect="fade" start="0" end="100" time="300" delay="350">WindowOpen</animation>
+			<animation effect="fade" start="100" end="0" time="0" delay="0">WindowClose</animation>
+			<control Style="LatestLabel">		
+				<description>Header label</description>
+				<type>label</type>
+				<id>0</id>
+				<posX>1218</posX>
+				<posY>210</posY>
+				<width>590</width>
+				<label>Latest movies</label>
+				<font>font20</font>
+			</control>		
+
+			<control>
+				<description>Movie selected name</description>
+				<type>fadelabel</type>
+				<id>0</id>
+				<posX>1266</posX>
+				<posY>649</posY>
+				<width>500</width>
+				<label>#latestMediaHandler.myfilms.selected.title</label>
+				<font>font12</font>
+				<scrollStartDelaySec>10</scrollStartDelaySec>
+			</control>
+
+			<control Style="BlueColor">
+				<description>Movie selected runtime</description>
+				<type>fadelabel</type>
+				<id>0</id>
+				<posX>1266</posX>
+				<posY>690</posY>
+				<width>500</width>
+				<label>#latestMediaHandler.myfilms.selected.runtime min - #latestMediaHandler.myfilms.selected.year - #latestMediaHandler.myfilms.selected.genre</label>
+				<font>font12</font>
+				<scrollStartDelaySec>10</scrollStartDelaySec>
+			</control>
+
+			<control>
+				<type>imagelist</type>
+				<id>0</id>
+				<posX>1265</posX>
+				<posY>735</posY>
+				<width>185</width>
+				<height>29</height>
+				<textureWidth>28</textureWidth>
+				<textureHeight>27</textureHeight>
+				<subitems>
+					<subitem>starblue.png</subitem>
+					<subitem>starwhite.png</subitem>
+				</subitems>
+				<orientation>horizontal</orientation>
+				<align>left</align>
+				<imagesToDraw>5</imagesToDraw>
+				<percentage>#latestMediaHandler.myfilms.selected.roundedRating</percentage>
+			</control>  
+
+		</control>  
+
+		<control>
+			<description>GROUP: RecentlyAdded Movie</description>
+			<type>group</type>
+			<dimColor>0xffffffff</dimColor>
+			<visible>string.equals(#recentMedia,MyFilms) + ![control.isvisible(601) | control.isvisible(501)] +string.equals(#latestMediaHandler.myfilms.latest.enabled,true)+control.hasfocus(919199880) + string.equals(#Avallanche.basichomeHide,no)</visible>
+			<animation effect="fade" start="100" end="0" time="0" reversible="false">Hidden</animation>
+			<animation effect="fade" start="0" end="100" time="400" reversible="false">Visible</animation>
+			<animation effect="fade" start="0" end="100" time="300" delay="350">WindowOpen</animation>
+			<animation effect="fade" start="100" end="0" time="0" delay="0">WindowClose</animation>
+			<control>
+				<description>play</description>
+				<type>image</type>
+				<id>0</id>
+				<posX>1213</posX>
+				<posY>648</posY>
+				<width>36</width>
+				<height>37</height>
+				<shouldCache>true</shouldCache>
+				<texture>arrow_round_right_focus.png</texture>
+			</control>		
+		</control>		
+
+		<control>
+			<description>GROUP: RecentlyAdded Movie</description>
+			<type>group</type>
+			<dimColor>0xffffffff</dimColor>
+			<visible>string.equals(#recentMedia,MyFilms) + ![control.isvisible(601) | control.isvisible(501)] +string.equals(#latestMediaHandler.myfilms.latest.enabled,true)+!control.hasfocus(919199880) + string.equals(#Avallanche.basichomeHide,no)</visible>
+			<animation effect="fade" start="100" end="0" time="350" reversible="false">Hidden</animation>
+			<animation effect="fade" start="0" end="100" time="300" delay="350">WindowOpen</animation>
+			<animation effect="fade" start="100" end="0" time="0" delay="0">WindowClose</animation>
+			<control>
+				<description>play</description>
+				<type>image</type>
+				<id>0</id>
+				<posX>1213</posX>
+				<posY>648</posY>
+				<width>36</width>
+				<height>37</height>
+				<shouldCache>true</shouldCache>
+				<texture>arrow_round_right_nofocus.png</texture>		
+			</control>
+				
+		</control>			
+
+		<!--            :: RIGHT ::            -->
+		<control>
+			<description>Movie 1 name</description>
+			<type>fadelabel</type>
+			<id>0</id>
+			<posX>1620</posX>
+			<posY>622</posY>
+			<width>180</width>
+			<label>#latestMediaHandler.myfilms.latest1.title</label>
+			<font>font12</font>
+			<scrollStartDelaySec>10</scrollStartDelaySec>
+			<visible>string.equals(#recentMedia,MyFilms) + [control.isvisible(601) | control.isvisible(501)]+string.equals(#latestMediaHandler.myfilms.latest.enabled,true)+string.equals(#latestMediaHandler.myfilms.latest1.poster)</visible>			
+			<animation effect="slide" time="250" start="-350,0">Visible</animation>
+			<animation effect="fade" start="0" end="100" time="300" delay="350">WindowOpen</animation>
+			<animation effect="fade" start="100" end="0" time="0" delay="0">WindowClose</animation>
+		</control>
+
+		<control>
+			<description>Movie 1 thumb/fanart</description>
+			<type>image</type>
+			<id>445</id>
+			<posX>1620</posX>
+			<posY>290</posY>
+			<width>183</width>
+			<height>259</height>
+			<shouldCache>true</shouldCache>
+			<!--Markus-->
+			<texture flipY="true" diffuse="Thumb_Mask.png" mask="poster_mask.png">#latestMediaHandler.myfilms.latest1.poster</texture>
+			<visible>string.equals(#recentMedia,MyFilms) + [control.isvisible(601) | control.isvisible(501)]+string.equals(#latestMediaHandler.myfilms.latest.enabled,true)+string.equals(#latestMediaHandler.myfilms.latest1.poster)</visible>
+			<animation effect="slide" time="250" start="-350,0">Visible</animation>
+			<animation effect="fade" start="0" end="100" time="300" delay="350">WindowOpen</animation>
+			<animation effect="fade" start="100" end="0" time="0" delay="0">WindowClose</animation>
+		</control>
+
+		<control>
+			<!--Markus-->
+			<description>Movie 1 thumb/fanart frame</description>
+			<type>image</type>
+			<id>0</id>
+			<posX>1617</posX>
+			<posY>285</posY>
+			<width>190</width>
+			<height>270</height>
+			<shouldCache>true</shouldCache>
+			<texture>video_filmstrip_frame2.png</texture>
+			<visible>string.equals(#recentMedia,MyFilms) + [control.isvisible(601) | control.isvisible(501)]+string.equals(#latestMediaHandler.myfilms.latest.enabled,true)+string.equals(#latestMediaHandler.myfilms.latest1.poster)</visible>
+			<animation effect="slide" time="250" start="-350,0">Visible</animation>
+			<animation effect="fade" start="0" end="100" time="300" delay="350">WindowOpen</animation>
+			<animation effect="fade" start="100" end="0" time="0" delay="0">WindowClose</animation>		
+		</control>	
+
+		<control>
+			<description>Sub Separator</description>
+			<type>image</type>
+			<id>0</id>
+			<posX>1581</posX>
+			<posY>212</posY>
+			<width>10</width>
+			<height>468</height>
+			<shouldCache>true</shouldCache>
+			<!--Markus-->
+			<texture>basichome_sub_separator_latest.png</texture>
+			<visible>string.equals(#recentMedia,MyFilms) + control.hasthumb(445) + [control.isvisible(601) | control.isvisible(501)]+string.equals(#latestMediaHandler.myfilms.latest.enabled,true)+string.equals(#latestMediaHandler.myfilms.latest1.poster)</visible>
+			<animation effect="slide" time="250" start="-350,0">Visible</animation>
+			<animation effect="fade" start="0" end="100" time="300" delay="350">WindowOpen</animation>
+			<animation effect="fade" start="100" end="0" time="0" delay="0">WindowClose</animation>
+		</control>
+
+
+
+	</controls>
+</window>

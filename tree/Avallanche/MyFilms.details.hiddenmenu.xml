@@ -1,0 +1,318 @@
+<?xml version="1.0" encoding="utf-8"?>
+<window>
+	<controls>
+
+
+		<control>
+			<description>DUMMY CONTROLL FOR NAVIGATION CONDITION</description>
+			<type>label</type>
+			<id>93761264</id>
+			<posX>0</posX>
+			<posY>0</posY>
+			<width>2</width>
+			<visible>no</visible>
+		</control>
+
+		<control>
+			<description>DUMMY CONTROLL FOR NAVIGATION CONDITION</description>
+			<type>label</type>
+			<id>93761265</id>
+			<posX>0</posX>
+			<posY>0</posY>
+			<width>2</width>
+			<visible>no</visible>
+		</control>	
+
+		<control>
+			<type>actiongroup</type>
+			<description>action menu</description>
+			<defaultcontrol>66610</defaultcontrol>
+			<onexit>10000</onexit>
+			<dimColor>00ffffff</dimColor>
+			<buttonX>0</buttonX>
+			<buttonY>0</buttonY>
+			<buttonwidth>521</buttonwidth>
+			<buttonheight>1080</buttonheight>
+
+			<control>
+				<type>image</type>
+				<id>0</id>
+				<width>1920</width>
+				<height>1080</height>
+				<texture>semi_trans_back_hidden_menu.png</texture>
+				<animation effect="fade" time="450">visible</animation>
+				<animation effect="fade" time="400">hidden</animation>
+			</control>
+
+			<control>
+				<type>image</type>
+				<id>0</id>
+				<posY>15</posY>
+				<posX>0</posX>
+				<width>631</width>
+				<height>1044</height>
+				<texture>menu_bg.png</texture>
+				<animation effect="fade" start="100" end="0" time="0">WindowClose</animation>		
+				<animation effect="slide" start="-250,0" end="0,0" time="250" acceleration="-1.4" reversible="false">visible</animation>
+				<animation effect="slide" start="0,0" end="-250,0" time="200" acceleration="1.4" reversible="false">hidden</animation>
+			</control>
+
+			<control>
+				<type>image</type>
+				<id>0</id>
+				<posY>296</posY>
+				<posX>128</posX>
+				<width>376</width>
+				<height>1</height>
+				<texture>hiddenmenu_separator_black.png</texture>
+				<animation effect="fade" start="100" end="0" time="0">WindowClose</animation>		
+				<animation effect="slide" start="-250,0" end="0,0" time="250" acceleration="-1.4" reversible="false">visible</animation>
+				<animation effect="slide" start="0,0" end="-250,0" time="200" acceleration="1.4" reversible="false">hidden</animation>
+			</control>
+			<control>
+				<type>image</type>
+				<id>0</id>
+				<posY>488</posY>
+				<posX>128</posX>
+				<width>376</width>
+				<height>1</height>
+				<texture>hiddenmenu_separator_black.png</texture>
+				<animation effect="fade" start="100" end="0" time="0">WindowClose</animation>		
+				<animation effect="slide" start="-250,0" end="0,0" time="250" acceleration="-1.4" reversible="false">visible</animation>
+				<animation effect="slide" start="0,0" end="-250,0" time="200" acceleration="1.4" reversible="false">hidden</animation>
+			</control>
+			<control Style="HiddenMenuMenu">
+				<description>Menu label</description>
+				<type>label</type>
+				<id>1</id>
+				<posX>128</posX>
+				<posY>90</posY>	
+				<label>924</label>
+				<animation effect="fade" start="100" end="0" time="0">WindowClose</animation>		
+				<animation effect="slide" start="-250,0" end="0,0" time="250" acceleration="-1.4" reversible="false">visible</animation>
+				<animation effect="slide" start="0,0" end="-250,0" time="200" acceleration="1.4" reversible="false">hidden</animation>
+			</control>
+			<control Style="HiddenMenuSubmenu">
+				<description>Settings label</description>
+				<type>label</type>
+				<id>1</id>
+				<posX>128</posX>
+				<posY>310</posY>
+				<label>100004</label>
+				<animation effect="fade" start="100" end="0" time="0">WindowClose</animation>		
+				<animation effect="slide" start="-250,0" end="0,0" time="250" acceleration="-1.4" reversible="false">visible</animation>
+				<animation effect="slide" start="0,0" end="-250,0" time="200" acceleration="1.4" reversible="false">hidden</animation>
+			</control>
+			<control Style="HiddenMenuSubmenu">
+				<description>Jump to label</description>
+				<type>label</type>
+				<id>1</id>
+				<posX>128</posX>
+				<posY>496</posY>
+				<label>1065</label>
+				<animation effect="fade" start="100" end="0" time="0">WindowClose</animation>		
+				<animation effect="slide" start="-250,0" end="0,0" time="250" acceleration="-1.4" reversible="false">visible</animation>
+				<animation effect="slide" start="0,0" end="-250,0" time="200" acceleration="1.4" reversible="false">hidden</animation>
+			</control>
+			<control>
+				<type>group</type>
+				<description>group element</description>
+				<animation effect="fade" start="100" end="0" time="0">WindowClose</animation>		
+				<animation effect="slide" start="-250,0" end="0,0" time="250" acceleration="-1.4" reversible="false">visible</animation>
+				<animation effect="slide" start="0,0" end="-250,0" time="200" acceleration="1.4" reversible="false">hidden</animation>
+				<posX>69</posX>
+				<posY>155</posY>
+				<layout>StackLayout(0, Vertical, true)</layout>	
+
+				
+
+				<control Style="HiddenMenuItems">
+					<description>Video Settings</description>
+					<type>button</type>
+					<id>66610</id>
+					<textureFocus>hiddenmenu_item_selected.png</textureFocus>
+					<textureNoFocus>-</textureNoFocus>
+					<width>497</width>
+					<height>64</height>
+					<textXOff>58</textXOff>
+					<textYOff>14</textYOff>
+					<label>6022</label>
+					<hyperlink>703</hyperlink>
+					<onleft>10000</onleft>
+					<onright>10000</onright>
+					<onup>109</onup>
+					<ondown>66612</ondown>
+				</control>
+
+				<control Style="HiddenMenuItems">
+					<description>Skin Settings</description>
+					<type>button</type>
+					<id>66612</id>
+					<textureFocus>hiddenmenu_item_selected.png</textureFocus>
+					<textureNoFocus>-</textureNoFocus>
+					<width>497</width>
+					<height>64</height>
+					<textXOff>58</textXOff>
+					<textYOff>14</textYOff>
+					<label>SkinSettings</label>
+					<hyperlink>155112</hyperlink>
+					<onleft>10000</onleft>
+					<onright>10000</onright>
+					<onup>66610</onup>
+					<ondown>104</ondown>
+				</control>
+
+				<control>
+					<description>Empty button</description>
+					<type>button</type>
+					<id>0</id>
+					<textureFocus>-</textureFocus>
+					<textureNoFocus>-</textureNoFocus>
+					<width>497</width>
+					<height>64</height>
+					<label>-</label>
+					<visible>true</visible>
+				</control>
+
+				<control Style="HiddenMenuItems">
+					<type>button</type>
+					<description>Prior</description>
+					<id>104</id>
+					<textureFocus>hiddenmenu_item_selected.png</textureFocus>
+					<textureNoFocus>-</textureNoFocus>
+					<width>497</width>
+					<height>64</height>
+					<textXOff>58</textXOff>
+					<textYOff>14</textYOff>	
+					<onleft>10000</onleft>					
+					<onright>10000</onright>
+					<onup>66612</onup>
+					<ondown>103</ondown>
+					<label>210</label>				
+				</control>
+
+				<control Style="HiddenMenuItems">
+					<type>button</type>
+					<description>Next</description>
+					<id>103</id>
+					<textureFocus>hiddenmenu_item_selected.png</textureFocus>
+					<textureNoFocus>-</textureNoFocus>
+					<width>497</width>
+					<height>64</height>
+					<textXOff>58</textXOff>
+					<textYOff>14</textYOff>	
+					<onleft>10000</onleft>					
+					<onright>10000</onright>
+					<ondown>106</ondown>
+					<onup>104</onup>
+					<label>209</label>					
+				</control>
+
+				<control>
+					<description>Empty button</description>
+					<type>button</type>
+					<id>0</id>
+					<textureFocus>-</textureFocus>
+					<textureNoFocus>-</textureNoFocus>
+					<width>497</width>
+					<height>64</height>
+					<label>-</label>
+					<visible>true</visible>
+				</control>
+
+
+				<control Style="HiddenMenuItems">
+					<type>button</type>
+					<description>First</description>
+					<id>106</id>
+					<textureFocus>hiddenmenu_item_selected.png</textureFocus>
+					<textureNoFocus>-</textureNoFocus>
+					<width>497</width>
+					<height>64</height>
+					<textXOff>58</textXOff>
+					<textYOff>14</textYOff>	
+					<onleft>10000</onleft>					
+					<onright>10000</onright>
+					<ondown>105</ondown>
+					<onup>103</onup>				
+				</control>
+
+				<control Style="HiddenMenuItems">
+					<type>button</type>
+					<description>Last</description>
+					<id>105</id>
+					<textureFocus>hiddenmenu_item_selected.png</textureFocus>
+					<textureNoFocus>-</textureNoFocus>
+					<width>497</width>
+					<height>64</height>
+					<textXOff>58</textXOff>
+					<textYOff>14</textYOff>
+					<onleft>10000</onleft>					
+					<onright>10000</onright>
+					<ondown>66613</ondown>
+					<onup>106</onup>
+				</control> 
+
+          			<control Style="HiddenMenuItems">
+					<description>Trailers</description>
+					<id>66613</id>
+					<type>button</type>
+					<width>497</width>
+					<height>64</height>
+					<textXOff>58</textXOff>
+					<textYOff>14</textYOff>
+					<textureFocus>hiddenmenu_item_selected.png</textureFocus>
+					<textureNoFocus>-</textureNoFocus>
+					<label>#(L(5900))</label>
+					<hyperlink>4755</hyperlink>
+					<hyperlinkParameter>site:#Avallanche.TrailerSite|search:#myfilms.user.mastertitle.value|return:Locked</hyperlinkParameter>
+					<onleft>10000</onleft>					
+					<onright>10000</onright>
+					<onup>105</onup>
+					<ondown>9987781</ondown>    
+				</control>	
+				
+				<control Style="HiddenMenuItems">
+					<description>Now Playing Audio</description>
+					<type>button</type>
+					<id>9987781</id>
+					<width>497</width>
+					<height>64</height>
+					<textXOff>58</textXOff>
+					<textYOff>14</textYOff>
+					<hyperlink>510</hyperlink>
+					<textureFocus>hiddenmenu_item_selected.png</textureFocus>
+					<textureNoFocus>-</textureNoFocus>
+					<label>4540</label>
+					<onup>66613</onup>
+					<ondown>9987782</ondown>
+					<onleft>10000</onleft>					
+					<onright>10000</onright>
+					<visible>player.hasaudio+control.isvisible(3337)</visible>
+				</control>	
+
+				<control Style="HiddenMenuItems">
+					<description>Now Playing Video</description>
+					<type>button</type>
+					<id>9987782</id>
+					<width>497</width>
+					<height>64</height>
+					<textXOff>58</textXOff>
+					<textYOff>14</textYOff>
+					<action>18</action>
+					<textureFocus>hiddenmenu_item_selected.png</textureFocus>
+					<textureNoFocus>-</textureNoFocus>
+					<label>4540</label>
+					<onup>9987781</onup>
+					<ondown>109</ondown>
+					<onleft>10000</onleft>					
+					<onright>10000</onright>
+					<visible>player.hasvideo+!control.isvisible(3337)</visible>
+				</control>	
+
+			</control>
+
+			
+		</control>
+	</controls>
+</window>

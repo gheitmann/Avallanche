@@ -1,0 +1,243 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+	<id>30885</id>
+	<defaultcontrol>1</defaultcontrol>
+	<allowoverlay>no</allowoverlay>
+	<controls>
+
+		<!--            :: BACKGROUNDS ::           	 -->
+		
+		<control>
+			<description>BG</description>
+			<type>image</type>
+			<id>0</id>
+			<width>1920</width>
+			<height>1080</height>
+		</control>
+		<control>
+			<description>viewport list</description>
+			<type>image</type>
+			<id>0</id>
+			<posX>0</posX>
+			<posY>92</posY>
+			<width>1893</width>
+			<height>795</height>
+			<texture>viewport_settings.png</texture>
+		</control>
+		
+		<control Style="HeaderLabels">
+			<type>label</type>
+			<description>label</description>
+			<id>1</id>
+			<posX>185</posX>
+			<posY>38</posY>
+			<width>500</width>
+			<label>Search Music</label>
+			<font>font22</font>
+      		<animation effect="fade" time="250">WindowOpen</animation>
+    		<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+
+	<import>common.time.xml</import>
+
+		<control>
+			<description>group element</description>
+			<type>group</type>
+			<control>
+				<description>button group</description>
+				<type>group</type>
+				<posX>130</posX>
+				<posY>156</posY>
+				<layout>StackLayout(0, Vertical, true)</layout>
+        		<animation effect="fade" start="0" end="100" time="300" delay="350">WindowOpen</animation>
+        		<animation effect="fade" start="100" end="0" time="0" delay="0">WindowClose</animation>
+				<control>
+					<description>Searchphrase to use</description>
+					<type>button</type>
+					<id>2</id>
+					<label>Search Phrase</label>
+					<ondown>7</ondown>
+					<onup>9</onup>
+				</control>	  
+				<control>
+					<description>Last searches</description>
+					<type>button</type>
+					<id>7</id>
+					<label>Search History</label>
+					<onup>2</onup>
+					<ondown>6</ondown>
+				</control>
+								<control>
+					<description>Last searches</description>
+					<type>selectbutton</type>
+					<id>5</id>
+					<label>Search History</label>
+					<onup>2</onup>
+					<ondown>6</ondown>
+				</control>
+				<control>
+					<description>Search fields (Song, Album, Artist, etc.)</description>
+					<type>button</type>
+					<id>6</id>
+					<label>Search Fields</label>
+					<ondown>3</ondown>
+					<onup>7</onup>
+				</control>
+				<control>
+					<description>Case sensitivity</description>
+					<type>checkbutton</type>
+					<id>3</id>
+					<label>Case Sensitive</label>
+					<ondown>8</ondown>
+					<onup>6</onup>
+				</control>
+				<control>
+					<description>Jump to (my) music</description>
+					<type>button</type>
+					<id>8</id>
+					<label>2</label>
+					<onup>3</onup>
+					<ondown>9</ondown>
+				</control>
+				<control>
+					<description>Jump to playing now</description>
+					<type>button</type>
+					<id>9</id>
+					<label>4540</label>
+					<onup>8</onup>
+					<ondown>2</ondown>
+				</control>
+			</control>
+		</control>
+    	<!--            :: Count Background ::            -->
+    
+    	<control>
+    		<description>RSS background</description>
+    		<type>image</type>
+    		<id>0</id>
+    		<posX>15</posX>
+		<posY>829</posY>
+		<width>1848</width>
+		<height>96</height>
+    		<texture>basichome_rss_bg.png</texture>
+    		<animation effect="fade" start="100" end="0" time="0" delay="0">WindowClose</animation>
+    	</control>
+        <control>
+          <description>group element</description>
+          <type>group</type>
+    		<animation effect="fade" start="0" end="100" time="300" delay="350">WindowOpen</animation>
+    		<animation effect="fade" start="100" end="0" time="0" delay="0">WindowClose</animation>
+          <control>
+            <description>composite control consisting of a list control and a thumbnail panel</description>
+            <type>facadeview</type>
+            <id>50</id>
+    			<control>
+    				<description>listcontrol</description>
+    				<type>listcontrol</type>
+    				<id>50</id>
+    				<onleft>2</onleft>
+    				<onright>2</onright>
+    				<scrollOffset>1</scrollOffset>
+    				<posX>573</posX>
+        			<posY>153</posY>
+        			<height>750</height>
+        			<width>1152</width>
+    				<textXOff>50</textXOff>
+    				<textXOff2>1152</textXOff2>
+    				<textureHeight>55</textureHeight>
+    				<spinCanFocus>no</spinCanFocus>
+    				<textureFocus>listcontrol_item_selected_small.png</textureFocus>
+    				<dimColor>ffffffff</dimColor>
+    			</control>
+				<control>
+					<description>album view listcontrol</description>
+					<type>listcontrol</type>
+					<subtype>album</subtype>
+					<id>50</id>				
+    				<onleft>2</onleft>
+    				<onright>2</onright>					
+				</control>
+
+				<control>
+					<description>Thumbnail Panel</description>
+					<type>thumbnailpanel</type>
+					<id>50</id>				
+    				<onleft>2</onleft>
+    				<onright>2</onright>					
+				</control>
+
+				<control>
+					<description>Filmstrip view</description>
+					<type>filmstrip</type>
+					<dimColor>90ffffff</dimColor>
+					<id>50</id>
+					<onup>2</onup>
+					<onleft>50</onleft>
+				</control>
+
+				<control>
+					<description>Cover Flow view</description>
+					<type>coverflow</type>
+					<colordiffuse>90ffffff</colordiffuse>
+					<dimColor>90ffffff</dimColor>
+					<id>50</id>
+					<onup>2</onup>
+					<ondown>2</ondown>		  
+					<onleft>50</onleft>
+					<onright>50</onright>	
+					<posX>0</posX>
+					<posY>520</posY>
+					<width>1920</width>
+					<height>1080</height>
+					<selectedCard>0</selectedCard>
+					<cardWidth>340</cardWidth>
+					<cardHeight>339</cardHeight>
+					<angle>65</angle>
+					<sideShift>310</sideShift>
+					<sideGap>210</sideGap>
+					<sideDepth>280</sideDepth>
+					<offsetY>0</offsetY>
+					<selectedOffsetY>0</selectedOffsetY>
+					<speed>8</speed>
+					<showFrame>yes</showFrame>
+					<frame>basichome_music_frame.png</frame>
+					<!--Markus-->
+					<frameFocus>basichome_music_frame.png</frameFocus>
+					<!--Markus-->
+					<frameWidth>340</frameWidth>
+					<frameHeight>339</frameHeight>
+					<spinSpeed>8</spinSpeed>
+					<unfocusedAlpha>FF</unfocusedAlpha>
+					<folderPrefix/>
+					<folderSuffix/>
+					<font1>font13</font1>
+					<font2>font11</font2>
+					<label1>#selecteditem</label1>
+					<label2>#selecteditem2</label2>
+					<shadowAngle>45</shadowAngle>
+					<shadowDistance>0</shadowDistance>
+					<shadowColor>FF000000</shadowColor>
+					<label1YOff>2405</label1YOff>
+					<label2YOff>2430</label2YOff>
+					<pageSize>5</pageSize>
+					<scrollbarBackground>scrollbar_bg.png</scrollbarBackground>
+					<scrollbarLeft>scrollbar_left_hor.png</scrollbarLeft>
+					<scrollbarRight>scrollbar_right_hor.png</scrollbarRight>
+					<scrollbarWidth>689</scrollbarWidth>
+					<scrollbarHeight>4</scrollbarHeight>
+					<scrollbarYOff>538</scrollbarYOff>
+					<keepaspectratio>no</keepaspectratio>
+					<cards flipY="yes" diffuse="Thumb_Mask.png" mask="basichome_music_mask.png"/>	  
+				</control>
+
+				<control>
+					<description>playlist listcontrol</description>
+					<type>playlistcontrol</type>
+					<id>50</id>
+				</control>
+            </control>
+       </control>
+		<import>common.overlay.xml</import>
+		<!--<import>common.facade.music.xml</import>-->
+	</controls>
+</window>

@@ -1,0 +1,241 @@
+<?xml version="1.0" encoding="utf-8"?>
+<window>
+<controls>
+
+	<!--            :: LIST ::            -->
+	
+	<control Style="wideTitle">
+		<description>Selected item Label</description>
+		<type>fadelabel</type>
+		<id>1</id>
+		<posX>1832</posX>
+		<posY>956</posY>
+		<align>right</align>
+		<label>#MovingPictures.SelectedMovie.title</label>
+		<visible>[facadeview.list | facadeview.smallicons | facadeview.largeicons] + control.isvisible(50)+!Control.HasFocus(80)</visible>
+    	<animation effect="fade" start="0" end="100" time="300" delay="350">WindowOpen</animation>
+    	<animation effect="fade" start="100" end="0" time="0" delay="0">WindowClose</animation>
+    	<animation effect="fade" start="0" end="100" time="300" delay="350" reversible="false">visible</animation>
+	</control>
+	
+
+	<!--            :: Info Labels ::            -->
+	
+	<control Style="BlueColor">
+		<description>Year / Runtime / Genre</description>
+		<type>label</type>
+		<id>0</id>
+		<posX>1832</posX>
+		<posY>1006</posY>
+		<width>475</width>
+		<align>right</align>
+		<font>font12</font>
+		<label>#MovingPictures.SelectedMovie.year - #MovingPictures.SelectedMovie.runtime.totalminutes #Avallanche.Minutes - #MovingPictures.SelectedMovie.extra.genres.1</label>
+		<visible>[facadeview.list]+Control.IsVisible(50)+!Control.HasFocus(80)</visible>
+		<animation effect="fade" start="0" end="100" time="300" delay="350">WindowOpen</animation>
+		<animation effect="fade" start="100" end="0" time="0" delay="0">WindowClose</animation>
+		<animation effect="fade" start="0" end="100" time="300" delay="250" reversible="false">visible</animation>
+	</control>
+	
+	<control Style="BlueColor">
+		<description>Year / Runtime / Genre</description>
+		<type>label</type>
+		<id>0</id>
+		<posX>1832</posX>
+		<posY>1000</posY>
+		<width>475</width>
+		<align>right</align>
+		<font>font12</font>
+		<label>#MovingPictures.SelectedMovie.year - #MovingPictures.SelectedMovie.runtime.totalminutes #Avallanche.Minutes - #MovingPictures.SelectedMovie.extra.genres.1</label>
+		<visible>[facadeview.smallicons|facadeview.largeicons]+Control.IsVisible(50)+!Control.HasFocus(80)</visible>
+		<animation effect="fade" start="0" end="100" time="300" delay="350">WindowOpen</animation>
+		<animation effect="fade" start="100" end="0" time="0" delay="0">WindowClose</animation>
+		<animation effect="fade" start="0" end="100" time="300" delay="250" reversible="false">visible</animation>
+	</control>	
+	
+	<control Style="BlueColor">
+		<description>return to movie list</description>
+		<type>label</type>
+		<id>0</id>
+		<posX>1856</posX>
+		<posY>1006</posY>
+		<align>right</align>
+		<font>font12</font>
+		<label>Press left to return to movie list</label>
+		<visible>facadeview.list+Control.HasFocus(80)</visible>
+		<animation effect="fade" start="0" end="100" time="300" delay="350">WindowOpen</animation>
+		<animation effect="fade" start="100" end="0" time="0" delay="0">WindowClose</animation>
+		<animation effect="fade" start="0" end="100" time="300" delay="250" reversible="false">visible</animation>
+	</control>
+	
+	<control>
+		<type>imagelist</type>
+		<id>101</id>
+		<posX>850</posX>
+		<posY>789</posY>
+		<width>185</width>
+		<height>29</height>
+		<textureWidth>32</textureWidth>
+		<textureHeight>27</textureHeight>
+		<subitems>
+		<subitem>starblue.png</subitem>
+		<subitem>starwhite.png</subitem>
+		</subitems>
+		<orientation>horizontal</orientation>
+		<align>left</align>
+		<imagesToDraw>5</imagesToDraw>
+		<percentage>#MovingPictures.SelectedMovie.score.rounded</percentage>
+		<visible>facadeview.list+Control.IsVisible(50) + string.equals(#Avallanche.hidePoster,no)+!Control.HasFocus(80)</visible>
+		<animation effect="fade" start="0" end="100" time="300" delay="350">WindowOpen</animation>
+		<animation effect="fade" start="100" end="0" time="0" delay="0">WindowClose</animation>
+		<animation effect="fade" start="0" end="100" time="350" delay="1000" reversible="false">visible</animation>
+		<animation effect="fade" start="100" end="0" time="0" delay="0">hidden</animation>
+	</control>
+	
+    
+	
+	<!--            :: THUMBVIEW ::            -->
+	
+	<control>
+		<type>imagelist</type>
+		<id>101</id>
+		<posX>1675</posX>
+		<posY>1042</posY>
+		<width>185</width>
+		<height>29</height>
+		<textureWidth>32</textureWidth>
+		<textureHeight>27</textureHeight>
+		<subitems>
+		<subitem>starblue.png</subitem>
+		<subitem>starwhite.png</subitem>
+		</subitems>
+		<orientation>horizontal</orientation>
+		<align>left</align>
+		<imagesToDraw>5</imagesToDraw>
+		<percentage>#MovingPictures.SelectedMovie.score.rounded</percentage>
+		<visible>[facadeview.smallicons|facadeview.largeicons]+Control.IsVisible(50)</visible>
+		<animation effect="fade" start="0" end="100" time="300" delay="350">WindowOpen</animation>
+		<animation effect="fade" start="100" end="0" time="0" delay="0">WindowClose</animation>
+		<animation effect="fade" start="0" end="100" time="300" delay="350" reversible="false">visible</animation>
+	</control>
+	
+	
+	<!--            :: FILMSTRIP VIEW ::            -->
+	
+	<control Style="FacadeTitleColor">
+		<description>Selected item Label</description>
+		<type>fadelabel</type>
+		<id>1</id>
+		<posX>0</posX>
+		<posY>952</posY>
+		<width>1920</width>
+		<align>center</align>
+		<font>font16</font>	
+		<label>#MovingPictures.SelectedMovie.title</label>
+		<visible>[facadeview.filmstrip | facadeview.coverflow] + Control.IsVisible(50) + !control.hasthumb(987656) + !control.hasthumb(987654)</visible>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+		<animation effect="fade" time="450" reversible="false">visible</animation>
+	</control>
+	
+	<control Style="LatestLabel">
+		<description>Year / Runtime / Genre</description>
+		<type>fadelabel</type>
+		<id>0</id>
+		<posX>30</posX>
+		<posY>995</posY>
+		<width>1920</width>
+		<align>center</align>
+		<font>font12</font>
+		<label>#MovingPictures.SelectedMovie.year - #MovingPictures.SelectedMovie.runtime.totalminutes #Avallanche.Minutes - #MovingPictures.SelectedMovie.genres</label>
+		<visible>[facadeview.filmstrip | facadeview.coverflow] + Control.IsVisible(50)</visible>
+		<animation effect="fade" start="0" end="100" time="300" delay="350">WindowOpen</animation>
+		<animation effect="fade" start="100" end="0" time="0" delay="0">WindowClose</animation>
+		<animation effect="fade" start="0" end="100" time="300" delay="250" reversible="false">visible</animation>
+	</control>
+	
+	<control>
+		<type>imagelist</type>
+		<id>101</id>
+		<posX>895</posX>
+		<posY>1020</posY>
+		<width>185</width>
+		<height>29</height>
+		<textureWidth>32</textureWidth>
+		<textureHeight>27</textureHeight>
+		<subitems>
+		<subitem>starblue.png</subitem>
+		<subitem>starwhite.png</subitem>
+		</subitems>
+		<orientation>horizontal</orientation>
+		<align>left</align>
+		<imagesToDraw>5</imagesToDraw>
+		<percentage>#MovingPictures.SelectedMovie.score.rounded</percentage>
+		<visible>[facadeview.filmstrip | facadeview.coverflow] + Control.IsVisible(50)</visible>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+		<animation effect="fade" time="450" reversible="false">visible</animation>
+	</control>
+
+<!-- ClearArt MePoTools-->
+
+      		<control>
+        		<description>Clear Logo</description>        
+        		<type>image</type>
+        		<id>987654</id>
+        		<posX>825</posX>
+        		<posY>868</posY>
+        		<width>280</width>
+			<align>center</align>
+        		<keepaspectratio>yes</keepaspectratio>
+        		<texture>..\..\..\Thumbs\ClearLogo\Movies\#(string.trim(#MovingPictures.SelectedMovie.imdb_id)).png</texture>
+        		<visible>[facadeview.coverflow | facadeview.filmstrip] + Control.IsVisible(50)</visible> 
+        		<animation effect="fade" time="250" delay="0">VisibleChange</animation>
+     		</control>
+	 	<control>
+        		<description>Clear Logo</description>        
+        		<type>image</type>
+        		<id>987655</id>
+        		<posX>70</posX>
+			<posY>930</posY>
+			<width>280</width>
+			<align>center</align>
+        		<keepaspectratio>yes</keepaspectratio>
+        		<texture>..\..\..\Thumbs\ClearLogo\Movies\#(string.trim(#MovingPictures.SelectedMovie.imdb_id)).png</texture>
+        		<visible>[facadeview.list | facadeview.smallicons | facadeview.largeicons] + Control.IsVisible(50) +!Control.HasFocus(80)+!player.hasvideo+!player.hasaudio</visible>
+        		<animation effect="fade" time="250" delay="0">VisibleChange</animation>
+     		</control>
+
+	
+
+	<!-- ClearArt DVDArt-->
+
+      		<control>
+        		<description>Clear Logo</description>        
+        		<type>image</type>
+        		<id>987656</id>
+        		<posX>825</posX>
+        		<posY>868</posY>
+        		<width>280</width>
+			<align>center</align>
+        		<keepaspectratio>yes</keepaspectratio>
+        		<texture>..\..\..\thumbs\MovingPictures\ClearLogo\FullSize\#MovingPictures.SelectedMovie.imdb_id.png</texture>
+        		<visible>[facadeview.coverflow | facadeview.filmstrip] + Control.IsVisible(50) + !control.hasthumb(987654) + !control.hasthumb(987654)</visible> 
+        		<animation effect="fade" time="250" delay="0">VisibleChange</animation>
+     		</control>
+	 	<control>
+        		<description>Clear Logo</description>        
+        		<type>image</type>
+        		<id>987657</id>
+        		<posX>70</posX>
+			<posY>930</posY>
+			<width>280</width>
+			<align>center</align>
+        		<keepaspectratio>yes</keepaspectratio>
+        		<texture>..\..\..\thumbs\MovingPictures\ClearLogo\FullSize\#MovingPictures.SelectedMovie.imdb_id.png</texture>
+        		<visible>[facadeview.list | facadeview.smallicons | facadeview.largeicons] + Control.IsVisible(50) + !Control.HasFocus(80) + !control.hasthumb(987655)+!player.hasvideo+!player.hasaudio</visible>
+        		<animation effect="fade" time="250" delay="0">VisibleChange</animation>
+     		</control>
+	
+</controls>
+</window>

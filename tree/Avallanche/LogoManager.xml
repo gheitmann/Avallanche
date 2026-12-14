@@ -1,0 +1,140 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<window>
+  <id>757278</id>
+  <defaultcontrol>300</defaultcontrol>
+  <allowoverlay>yes</allowoverlay>
+  <disabletopbar>no</disabletopbar>  
+  <controls>
+    <control>
+      <description>default background</description>
+      <type>image</type>
+      <id>1</id>
+      <posX>0</posX>
+      <posY>0</posY>
+      <width>1920</width>
+      <height>1080</height>
+      <texture>background.png</texture>
+      <shouldCache>true</shouldCache>
+    </control>
+    <control Style="HeaderLabels">
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+		<type>label</type>
+		<id>1</id>
+		<posX>185</posX>
+		<posY>38</posY>
+		<width>1000</width>
+		<label>Logo Manager</label>
+		<font>font22</font>
+	</control>
+    
+    <control>
+      <description>Country</description>
+      <id>0</id>
+      <type>label</type>
+      <label>Country: #LogoManager.Country</label>
+      <posX>185</posX>
+      <font>font14</font>
+      <posY>104</posY>
+    </control>
+    <control>
+      <type>image</type>
+      <id>0</id>
+      <posX>10</posX>
+      <posY>252</posY>
+      <width>1903</width>
+      <height>790</height>
+      <texture>myfilms_details_bg.png</texture>
+    </control>    
+    <control>
+      <description>Local List</description>
+      <type>listcontrol</type>
+      <id>270</id>      
+      <posX>63</posX>
+      <posY>331</posY>
+      <height>800</height>
+      <width>1798</width>
+      <textureHeight>200</textureHeight>
+      <textXOff>0</textXOff>
+      <font>font14</font>
+      <textYOff>90</textYOff>
+      <textXOff2>1500</textXOff2>
+      <dimColor>ffffffff</dimColor>
+      <PinIconXOff>1500</PinIconXOff>
+      <PinIconHeight>200</PinIconHeight>
+      <PinIconWidth>200</PinIconWidth>
+      <keepaspectratio>true</keepaspectratio>
+      <IconXOff>1000</IconXOff>
+      <IconYOff>0</IconYOff>
+      <itemWidth>200</itemWidth>
+      <itemHeight>200</itemHeight>      
+      <spinPosX>1815</spinPosX>
+      <spinPosY>945</spinPosY>
+      <onright>290</onright>
+      <onleft>260</onleft>
+    </control>
+    <control>
+      <description>Channel Group</description>
+      <posX>600</posX>
+      <posY>180</posY>
+      <width>450</width>
+      <type>button</type>
+      <id>300</id>
+      <label>Channel Group: #LogoManager.Group</label>
+      <textureFocus>button_rounded-focus.png</textureFocus>
+      <textureNoFocus>button_rounded-focus.png</textureNoFocus>
+      <dimColor></dimColor>
+      <onright>280</onright>
+      <onleft>260</onleft>
+      <onup>270</onup>
+      <ondown>270</ondown>
+    </control>
+    <control>
+      <description>Design</description>
+      <posX>1100</posX>
+      <posY>180</posY>
+      <width>400</width>
+      <type>button</type>
+      <id>280</id>
+      <label>Design: #LogoManager.Design</label>
+     <textureFocus>button_rounded-focus.png</textureFocus>
+      <textureNoFocus>button_rounded-focus.png</textureNoFocus>
+      <onright>290</onright>
+      <onleft>300</onleft>
+      <onup>270</onup>
+      <ondown>270</ondown>
+    </control>
+    <control>
+      <description>Grab</description>
+      <posX>1550</posX>
+      <posY>180</posY>
+      <width>300</width>
+      <type>button</type>
+      <id>290</id>
+      <label>#LogoManager.State</label>
+      <textureFocus>button_rounded-focus.png</textureFocus>
+      <textureNoFocus>button_rounded-focus.png</textureNoFocus>
+      <onright>260</onright>
+      <onleft>280</onleft>
+      <onup>270</onup>
+      <ondown>270</ondown>
+    </control>
+      
+    <control>
+      <description>pack</description>
+      <type>button</type>
+      <id>260</id>
+      <posX>53</posX>
+      <posY>180</posY>
+      <width>499</width>
+      <label>Package: #LogoManager.Package</label>
+      <textureFocus>button_rounded-focus.png</textureFocus>
+      <textureNoFocus>button_rounded-focus.png</textureNoFocus>
+      <onright>300</onright>
+      <onleft>290</onleft>
+      <onup>270</onup>
+    </control>
+    <import>common.time.xml</import>
+    <import>common.overlay.xml</import>    
+  </controls>
+</window>

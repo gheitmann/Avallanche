@@ -1,0 +1,191 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+  <id>509</id>
+  <defaultcontrol>30</defaultcontrol>
+  <allowoverlay>no</allowoverlay>
+  <controls>
+    
+    <import>common.window.music.xml</import>    
+    <import>common.time.xml</import>
+
+	<control>
+			<description>background image</description>
+			<type>image</type>
+			<id>1</id>
+			<width>1920</width>
+			<height>1080</height>
+			<texture>semi_trans_back_general_menu.png</texture>
+			<animation effect="fade" time="200">windowopen</animation>
+			<animation effect="fade" time="100">windowclose</animation>
+		</control>
+
+		<control>
+			<description>listcontrol background</description>
+			<type>image</type>
+			<id>0</id>
+			<posX>367</posX>
+			<posY>80</posY>
+			<width>1286</width>
+			<height>939</height>
+			<texture>movingpictures_details_background.png</texture>			
+		</control>
+    
+    
+    <control>
+		<type>image</type>
+		<id>0</id>
+		<posX>688</posX>
+		<posY>582</posY>
+		<width>613</width>
+		<texture>osd_progress_bg_music.png</texture>
+	</control>
+
+	<control>
+		<type>image</type>
+		<id>0</id>
+		<posX>688</posX>
+		<posY>666</posY>
+		<width>613</width>
+		<texture>osd_progress_bg_music.png</texture>
+	</control>
+
+		<control>
+		<type>progress</type>
+		<description>Overall progress control</description>
+		<id>20</id>
+		<posX>678</posX>
+		<posY>584</posY>
+		<width>652</width>
+	</control>
+
+	<control>
+		<type>progress</type>
+		<description>Current cover progress control</description>
+		<id>21</id>
+		<posX>678</posX>
+		<posY>668</posY>
+		<width>652</width>
+	</control>
+
+
+	<control>
+		<type>fadelabel</type>
+		<description>Overall progress label</description>
+		<id>10</id>
+		<posX>500</posX>
+		<posY>530</posY>
+		<width>773</width>
+		<label>-</label>
+	</control>
+
+	<control>
+		<type>fadelabel</type>
+		<description>Current cover progress label</description>
+		<id>11</id>
+		<posX>500</posX>
+		<posY>630</posY>
+		<width>773</width>
+		<label>-</label>
+	</control>
+
+	<control>
+		<type>label</type>
+		<description>Folder value</description>
+		<id>12</id>
+		<posX>1000</posX>
+		<posY>200</posY>
+		<label></label>
+		<font>font18</font>
+		<align>center</align>
+	</control>
+
+	<control>
+		<type>fadelabel</type>
+		<description>Current album value</description>
+		<id>13</id>
+		<posX>800</posX>
+		<posY>730</posY>
+		<width>773</width>
+		<label>-</label>
+		<font>font13</font>
+	</control>
+
+	<control>
+		<type>fadelabel</type>
+		<description>search info label</description>
+		<id>14</id>
+		<posX>800</posX>
+		<posY>780</posY>
+		<width>773</width>
+		<label>-</label>
+		<font>-</font>
+	</control>
+
+	
+	<control>
+		<type>button</type>
+		<description>Start button</description>
+		<id>30</id>
+		<posX>500</posX>
+		<posY>720</posY>
+		<label>335</label>
+		<width>224</width>
+	</control>
+
+	<control>
+		<type>button</type>
+		<description>Cancel button</description>
+		<id>31</id>
+		<posX>500</posX>
+		<posY>800</posY>
+		<label>4517</label>
+		<width>224</width>
+	</control>
+
+	<control>
+      <type>checkmark</type>
+      <description>Skip existing checkmark</description>
+      <id>40</id>
+      <posX>500</posX>
+      <posY>350</posY>
+      <onleft>31</onleft>
+      <onright>31</onright>
+      <onup>40</onup>
+      <ondown>41</ondown>
+      <align>right</align>
+      <disabledcolor>BFFFFFFF</disabledcolor>      
+      <label>4500</label>
+    </control>
+
+	<control>
+		<type>checkmark</type>
+		<description>Save to album folder checkmark</description>
+		<id>41</id>
+		<posX>500</posX>
+		<posY>400</posY>
+		<onleft>31</onleft>
+		<onright>31</onright>
+		<onup>40</onup>
+		<ondown>42</ondown>
+		<align>right</align>
+		<disabledcolor>BFFFFFFF</disabledcolor>		
+		<label>4501</label>
+	</control>
+
+	<control>
+		<type>checkmark</type>
+		<description>Save to thumbs folder</description>
+		<id>42</id>
+		<posX>500</posX>
+		<posY>450</posY>
+		<onleft>31</onleft>
+		<onright>31</onright>
+		<onup>41</onup>
+		<ondown>30</ondown>
+		<align>left</align>
+		<disabledcolor>BFFFFFFF</disabledcolor>
+		
+		<label>4502</label>
+	</control>
+  </controls>
+</window>

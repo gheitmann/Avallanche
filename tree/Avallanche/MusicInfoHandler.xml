@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+<id>1599</id>
+<defaultcontrol>50</defaultcontrol>
+<allowoverlay>yes</allowoverlay>
+<define>#header.label:2</define>
+<define>#useSelectedFanart:Yes</define>
+<controls>
+
+	<import>common.window.music.genres.xml</import>
+	
+    <!--            :: HEADER ::            -->
+		<control Style="HeaderLabels">
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+			<type>label</type>
+			<id>1</id>
+			<posX>185</posX>
+			<posY>38</posY>
+			<width>500</width>
+			<label>2</label>			
+			<font>font22</font>
+		</control>
+	
+    <import>common.time.xml</import>
+	
+	<!--            :: LISTVIEW ::            -->
+	
+		
+
+	<control>
+		<id>0</id>
+		<type>image</type>
+		<posX>180</posX>
+		<posY>200</posY>
+		<width>556</width>
+		<height>556</height>
+		<visible>[facadeview.list | facadeview.album]+!control.hasthumb(500)+!string.contains(#selecteditem, ..)</visible>
+		<texture mask="poster_mask.png">defaultAudioBig.png</texture>
+ 		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+	
+	<control>
+		<id>0</id>
+		<type>image</type>
+		<posX>180</posX>
+		<posY>200</posY>
+		<width>556</width>
+		<height>556</height>
+		<texture mask="poster_mask.png">DefaultFolderBackBig.png</texture>
+		<visible>[facadeview.list | facadeview.album]+string.contains(#selecteditem, ..)]</visible>
+  		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+	
+	<control>
+		<description>Cover Art</description>
+		<type>image</type>
+		<id>500</id>
+		<posX>180</posX>
+		<posY>200</posY>
+		<width>556</width>
+		<height>556</height>
+		<texture mask="poster_mask.png">#selectedthumb</texture>
+		<visible>[facadeview.list | facadeview.album]+Control.IsVisible(50)</visible>
+  		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+    
+<import>common.facade.music.xml</import>	
+
+	
+</controls>
+</window>
+				

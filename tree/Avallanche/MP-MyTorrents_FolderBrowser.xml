@@ -1,0 +1,60 @@
+﻿<window>
+  <controls>
+    <control>
+      <description>VIEWPORT</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>10</posX>
+      <posY>252</posY>
+      <width>1903</width>
+      <height>790</height>
+      <texture>panel_thumbs_noinfo.png</texture>
+      <visible>string.equals(#MyTorrents.FolderBrowser.Visible,yes)</visible>
+    </control>
+    <control>
+      <description>VIEWPORT</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>500</posX>
+      <posY>190</posY>
+      <width>803</width>
+      <height>780</height>
+      <texture>info_bg.png</texture>
+      <visible>string.equals(#MyTorrents.FolderBrowser.Visible,yes)</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>text label</description>
+      <type>label</type>
+      <id>0</id>
+      <width>780</width>
+      <posX>355</posX>
+      <posY>350</posY>
+      <label>#selecteditem</label>
+      <font>font14</font>
+      <align>center</align>
+      <visible>string.equals(#MyTorrents.FolderBrowser.Visible,yes)</visible>
+    </control>
+	<control>	
+	<description>listcontrol</description>
+	<type>checklistcontrol</type>
+	<id>501</id>
+	<posX>500</posX>
+	<posY>400</posY>
+    <scrollOffset>1</scrollOffset>
+    <height>600</height>
+    <width>798</width>
+    <textXOff>50</textXOff>
+    <dimColor>ffffffff</dimColor>
+    <textureFocus>listcontrol_item_selected_small.png</textureFocus>
+    <textureNoFocus>-</textureNoFocus>
+    <spinPosX>1828</spinPosX>
+    <spinPosY>1000</spinPosY>
+    <onup>501</onup>
+    <ondown>501</ondown>
+    <onleft>202</onleft>
+    <onright>202</onright>
+	</control>
+  </controls>
+</window>

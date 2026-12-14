@@ -1,0 +1,196 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+  <id>87284</id>
+  <defaultcontrol>50</defaultcontrol>
+  <allowoverlay>yes</allowoverlay>
+  <define>#Fanart.1:#Trakt.RecentWatchedMovies.Fanart.1</define>
+  <define>#Fanart.2:#Trakt.RecentWatchedMovies.Fanart.2</define>
+  <controls>
+    	<control>
+      		<description>DEFAULT BACKGROUND</description>
+      		<type>image</type>
+      		<id>0</id>
+      		<posX>0</posX>
+      		<posY>0</posY>
+      		<width>1920</width>
+      		<height>1080</height>
+      		<texture>trakt_background.png</texture>
+      		<shouldCache>true</shouldCache>
+    	</control>
+    <import>Trakt.Common.Fanart.xml</import>
+    
+    <control Style="HeaderLabels">
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+		<type>label</type>
+		<id>1</id>
+		<posX>185</posX>
+		<posY>38</posY>
+		<width>1000</width>
+		<label>#Trakt.Translation.RecentWatchedMovies.Label | #Trakt.RecentWatched.CurrentUser</label>
+		<font>font22</font>
+	</control>
+    
+<!--            :: BACKGROUNDS ::           	 -->
+	<control>
+		<description>background listview</description>
+		<type>image</type>
+		<id>1</id>
+		<posX>0</posX>
+        	<posY>0</posY>
+		<width>1920</width>
+		<height>1080</height>
+		<texture>overlay.png</texture>
+		<visible>[facadeview.list | facadeview.smallicons | facadeview.largeicons]</visible>		
+	</control>
+	<control>
+		<description>background listview</description>
+		<type>image</type>
+		<id>0</id>
+		<posX>1</posX>
+		<posY>102</posY>
+		<width>1894</width>
+		<height>630</height>
+		<texture>viewport_thumbs.png</texture>
+		<visible>[facadeview.list | facadeview.smallicons | facadeview.largeicons]</visible>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+		<animation effect="slide" time="250" start="-1890,0">WindowOpen</animation>
+		<animation effect="slide" time="250" end="-1890,0">WindowClose</animation>
+	</control>
+	<control>
+			<description>filmstrip overlay</description>
+			<type>image</type>
+			<id>1</id>
+			<posX>0</posX>
+			<posY>0</posY>
+			<width>1920</width>
+			<height>1080</height>
+			<texture>filmstrip_fanart_overlay.png</texture>
+			<visible>facadeview.filmstrip</visible> 
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+			<animation effect="slide" time="250" start="-1890,0">WindowOpen</animation>
+			<animation effect="slide" time="250" end="-1890,0">WindowClose</animation>		
+		</control>
+
+    	<control>
+		<description>RSS background</description>
+		<type>image</type>
+		<id>0</id>
+		<posX>15</posX>
+		<posY>680</posY>
+		<width>1848</width>
+		<height>96</height>
+		<texture>basichome_rss_bg.png</texture>
+		<visible>[facadeview.list | facadeview.smallicons | facadeview.largeicons] + control.isvisible(50)</visible>
+	</control>
+	<control>
+		<description>RSS background</description>
+		<type>image</type>
+		<id>0</id>
+		<posX>0</posX>
+		<posY>710</posY>
+		<width>1950</width>
+		<height>64</height>
+		<texture>movies_count_bg_filmstrip.png</texture>
+		<visible>facadeview.filmstrip+Control.IsVisible(50)</visible>
+		<animation effect="fade" start="0" end="100" time="300" delay="350">WindowOpen</animation>
+		<animation effect="fade" start="100" end="0" time="0" delay="0">WindowClose</animation>
+	</control>     
+    <!-- Hidden Menu -->
+    <control>
+		<id>1</id>
+		<type>image</type>
+		<posX>0</posX>
+		<posY>440</posY>
+		<width>64</width>
+		<height>199</height>
+		<texture>hiddenmenu_tab.png</texture>
+		<visible>[facadeview.list | facadeview.smallicons | facadeview.largeicons]+Control.HasFocus(50) + !string.contains(#Avallanche.HiddenMenu, false)</visible>
+		<animation effect="slide" start="-60,0" end="0,0" tween="quadratic" easing="in" time="250" delay="400">WindowOpen</animation>
+		<animation effect="slide" start="0,0" end="-60,0" tween="quadratic" easing="in" time="250" delay="100">WindowClose</animation>
+	</control>
+	<control>
+			<id>1</id>
+			<type>image</type>
+			<posX>858</posX>
+			<posY>0</posY>
+			<texture>hiddenmenu_tab_up.png</texture>
+			<visible>facadeview.filmstrip + [Control.HasFocus(50)|Control.HasFocus(80)] + !string.contains(#Avallanche.HiddenMenu, false)</visible>
+			<animation effect="slide" start="0,-60" end="0,0" tween="quadratic" easing="in" time="250" delay="400">WindowOpen</animation>
+			<animation effect="slide" start="0,0" end="0,-60" tween="quadratic" easing="in" time="250" delay="100">WindowClose</animation>
+		</control>	
+    	
+	<control>
+		<type>actiongroup</type>
+		<description>action menu</description>
+		<defaultcontrol>3</defaultcontrol>
+		<onexit>50</onexit>
+		<dimColor>00ffffff</dimColor>
+		<buttonX>0</buttonX>
+		<buttonY>0</buttonY>
+		<buttonwidth>521</buttonwidth>
+		<buttonheight>1080</buttonheight>
+		
+		<control>
+			<type>image</type>
+			<id>0</id>
+			<width>1920</width>
+			<height>1080</height>
+			<texture>semi_trans_back_hidden_menu.png</texture>
+			<visible>!Control.HasFocus(50)+control.isvisible(50)</visible>
+			<animation effect="fade" time="450">visible</animation>
+			<animation effect="fade" time="400">hidden</animation>
+		</control>
+	
+		<control>
+			<type>image</type>
+			<id>0</id>
+			<posY>15</posY>
+			<posX>0</posX>
+			<width>631</width>
+			<height>1044</height>
+			<texture>menu_bg.png</texture>
+			<visible>!Control.HasFocus(50)+control.isvisible(50)</visible>
+    			<animation effect="fade" time="0">WindowClose</animation>
+    			<animation effect="slide" start="-150,0" time="100">visible</animation>
+    			<animation effect="fade" time="50">visible</animation>
+    			<animation effect="fade" time="0">hidden</animation>
+		</control>
+		
+      <control>
+            <type>group</type>
+            	<description>group element</description>
+ 		<visible>!Control.HasFocus(50)+control.isvisible(50)</visible>
+    		<animation effect="fade" time="0">WindowClose</animation>
+    		<animation effect="slide" start="-150,0" time="100">visible</animation>
+    		<animation effect="fade" time="50">visible</animation>
+    		<animation effect="fade" time="0">hidden</animation>
+            	<posX>69</posX>
+            	<posY>155</posY>
+            	<layout>StackLayout(0, Vertical, true)</layout>
+            
+			<control Style="HiddenMenuItems">
+				<description>Change Layout</description>
+   			    	<type>button</type>
+				<id>2</id>
+				<width>497</width>
+				<height>64</height>
+				<textXOff>58</textXOff>
+				<textYOff>14</textYOff>
+        			<textureFocus>hiddenmenu_item_selected.png</textureFocus>
+        			<textureNoFocus>-</textureNoFocus>
+				<label>-</label>
+				<onup>66612</onup>
+                		<ondown>66610</ondown>
+				<onright>50</onright>
+			</control>
+       
+      </control>
+    </control>
+    <import>Trakt.Common.Properties.Movies.xml</import>
+	<import>common.time.xml</import>
+<import>Trakt.Common.Facade.xml</import>
+  </controls>
+</window>

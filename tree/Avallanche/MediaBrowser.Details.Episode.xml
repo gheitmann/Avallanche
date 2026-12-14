@@ -1,0 +1,21 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+  <controls>
+
+    <control>     
+       	<id>50002</id>
+      	<type>image</type>
+      	<posX>280</posX>
+      	<posY>402</posY>
+      	<width>280</width>
+      	<height>180</height>    
+      	<texture flipY="true" diffuse="Thumb_Mask.png" mask="tvseries_thumb_mask.png">#MediaBrowser.Image.Default</texture>
+      	<visible>string.equals(#MediaBrowser.Details.Type,Episode) + !Control.HasFocus(10005)</visible>    			
+	<animation effect="fade" start="100" end="0" time="0" condition="control.IsVisible(50)">conditional</animation>
+	<animation effect="fade" start="100" end="0" time="0" condition="control.HasFocus(10003)">conditional</animation>
+	<animation effect="fade" start="100" end="0" time="0" >WindowClose</animation>
+    </control>
+
+		
+  </controls>
+</window>

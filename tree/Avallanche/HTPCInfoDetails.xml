@@ -1,0 +1,552 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<window>
+    
+	<allowoverlay>no</allowoverlay>
+    
+	<controls>
+
+		<!-- *** Graphic Devices *** -->
+		<control>
+			<description>Devices Image</description>
+			<type>image</type>
+			<id>1</id>
+			<posX>605</posX>
+			<posY>160</posY>
+			<width>64</width>
+			<height>64</height>
+			<keepaspectratio>yes</keepaspectratio>
+			<texture>htpcinfo_device.png</texture>
+			<visible>Control.IsVisible(51)</visible>
+			<animation effect="fade" start="0" end="100" time="300" delay="350">WindowOpen</animation>
+			<animation effect="fade" start="100" end="0" time="0" delay="0">WindowClose</animation>
+		</control>
+        
+		<control>
+			<description>Devices Label</description>
+			<type>label</type>
+			<id>1</id>
+			<posX>700</posX>
+			<posY>153</posY>
+			<label>#HTPCInfo.TranslationDevices</label>
+			<font>font11</font>
+            <textcolor>FF00537C</textcolor>
+			<visible>Control.IsVisible(51)</visible>
+			<animation effect="fade" start="0" end="100" time="300" delay="350">WindowOpen</animation>
+			<animation effect="fade" start="100" end="0" time="0" delay="0">WindowClose</animation>
+		</control>
+        
+		<control>
+			<description>Graphic Device Name</description>
+			<type>label</type>
+			<id>1</id>
+			<posX>700</posX>
+			<posY>188</posY>
+			<label>#HTPCInfo.TranslationDisplayDevice (#HTPCInfo.DisplayDeviceCount)</label>
+			<font>font11</font>
+           
+			<visible>Control.IsVisible(51)</visible>
+			<animation effect="fade" start="0" end="100" time="300" delay="350">WindowOpen</animation>
+			<animation effect="fade" start="100" end="0" time="0" delay="0">WindowClose</animation>
+		</control>
+        
+        <control Style="InfoValue">
+			<description>Graphic Device Value</description>
+			<type>label</type>
+			<id>1</id>
+			<posX>1000</posX>
+			<posY>188</posY>
+			<font>font11</font>
+			<width>820</width>
+			<label>#HTPCInfo.DisplayDevice1Description (#HTPCInfo.TranslationDriverVersion #HTPCInfo.DisplayDevice1DriverVersion)</label>
+			<visible>Control.IsVisible(51)  + string.contains(#HTPCInfo.DisplayDeviceCount,1)</visible>
+			<animation effect="fade" start="0" end="100" time="300" delay="350">WindowOpen</animation>
+			<animation effect="fade" start="100" end="0" time="0" delay="0">WindowClose</animation>
+		</control>
+        
+        <control Style="InfoValue">
+			<description>Graphic Device nonValue</description>
+			<type>label</type>
+			<id>1</id>
+			<posX>1000</posX>
+			<posY>188</posY>
+			<font>font11</font>
+			<width>820</width>
+			<label>#HTPCInfo.TranslationInactive</label>
+			<visible>Control.IsVisible(51) + string.contains(#HTPCInfo.DisplayDeviceCount,0)</visible>
+			<animation effect="fade" start="0" end="100" time="300" delay="350">WindowOpen</animation>
+			<animation effect="fade" start="100" end="0" time="0" delay="0">WindowClose</animation>
+		</control>			
+
+		<!-- *** TV Devices *** -->
+		<control>
+			<description>TV Device Name</description>
+			<type>label</type>
+			<id>1</id>
+			<posX>700</posX>
+			<posY>218</posY>
+			<label>#HTPCInfo.TranslationTVDevice (#HTPCInfo.TVDeviceCount)</label>
+			<font>font11</font>
+            
+			<visible>Control.IsVisible(51)</visible>
+			<animation effect="fade" start="0" end="100" time="300" delay="350">WindowOpen</animation>
+			<animation effect="fade" start="100" end="0" time="0" delay="0">WindowClose</animation>
+		</control>
+        
+        <control Style="InfoValue">
+			<description>TV device Value</description>
+			<type>fadelabel</type>
+			<id>1</id>
+			<posX>1000</posX>
+			<posY>218</posY>
+			<width>820</width>			
+			<font>font11</font>
+			<label>#HTPCInfo.TVDevice1Name - #HTPCInfo.TranslateTVDeviceType #HTPCInfo.TVDevice1Type - #HTPCInfo.TVDevice1Enabled - #HTPCInfo.TranslateTVDeviceSignalQuality #HTPCInfo.TVDevice1SignalQuality</label>
+			<visible>Control.IsVisible(51) + string.contains(#HTPCInfo.TVDeviceCount,1)</visible>
+			<animation effect="fade" start="0" end="100" time="300" delay="350">WindowOpen</animation>
+			<animation effect="fade" start="100" end="0" time="0" delay="0">WindowClose</animation>
+		</control>
+        
+        <control Style="InfoValue">
+			<description>TV device Value</description>
+			<type>fadelabel</type>
+			<id>1</id>
+			<posX>1000</posX>
+			<posY>218</posY>
+			<width>820</width>			
+			<font>font11</font>
+			<label>#HTPCInfo.TVDevice2Name - #HTPCInfo.TranslateTVDeviceType #HTPCInfo.TVDevice2Type -  #HTPCInfo.TVDevice2Enabled  - #HTPCInfo.TranslateTVDeviceSignalQuality #HTPCInfo.TVDevice2SignalQuality</label>
+			<visible>Control.IsVisible(51) + [string.contains(#HTPCInfo.TVDeviceCount,1)|string.contains(#HTPCInfo.TVDeviceCount,2)]</visible>
+			<animation effect="fade" start="0" end="100" time="300" delay="350">WindowOpen</animation>
+			<animation effect="fade" start="100" end="0" time="0" delay="0">WindowClose</animation>
+		</control>
+        
+        <control Style="InfoValue">
+			<description>TV device nonValue</description>
+			<type>label</type>
+			<id>1</id>
+			<posX>1000</posX>
+			<posY>218</posY>
+			<width>820</width>
+			<font>font11</font>
+			<label>#HTPCInfo.TranslationInactive</label>
+			<visible>Control.IsVisible(51) + string.contains(#HTPCInfo.TVDeviceCount,0)</visible>
+			<animation effect="fade" start="0" end="100" time="300" delay="350">WindowOpen</animation>
+			<animation effect="fade" start="100" end="0" time="0" delay="0">WindowClose</animation>
+		</control>				
+
+		<!-- *** Keyboard Devices *** -->
+		<control>
+			<description>Keyboard Device Name</description>
+			<type>label</type>
+			<id>1</id>
+			<posX>700</posX>
+			<posY>248</posY>
+			<label>#HTPCInfo.TranslationKeyboardDevice (#HTPCInfo.KeyboardDeviceCount)</label>
+			<font>font11</font>
+            
+			<visible>Control.IsVisible(51)</visible>
+			<animation effect="fade" start="0" end="100" time="300" delay="350">WindowOpen</animation>
+			<animation effect="fade" start="100" end="0" time="0" delay="0">WindowClose</animation>
+		</control>
+        
+        <control Style="InfoValue">
+			<description>Keyboard Device Value</description>
+			<type>label</type>
+			<id>1</id>
+			<posX>1000</posX>
+			<posY>248</posY>
+			<font>font11</font>
+			<width>820</width>
+			<label>#HTPCInfo.KeyboardDevice1Name</label>
+			<visible>Control.IsVisible(51)</visible>
+			<animation effect="fade" start="0" end="100" time="300" delay="350">WindowOpen</animation>
+			<animation effect="fade" start="100" end="0" time="0" delay="0">WindowClose</animation>
+		</control>
+
+		<!-- *** Pointing Devices *** -->
+		<control>
+			<description>Pointing Device Name</description>
+			<type>label</type>
+			<id>1</id>
+			<posX>700</posX>
+			<posY>278</posY>
+			<label>#HTPCInfo.TranslationPointingDevice (#HTPCInfo.PointingDeviceCount)</label>
+			<font>font11</font>
+            
+			<visible>Control.IsVisible(51)</visible>
+			<animation effect="fade" start="0" end="100" time="300" delay="350">WindowOpen</animation>
+			<animation effect="fade" start="100" end="0" time="0" delay="0">WindowClose</animation>
+		</control>
+        
+        <control Style="InfoValue">
+			<description>Pointing Device Value</description>
+			<type>label</type>
+			<id>1</id>
+			<posX>1000</posX>
+			<posY>278</posY>
+			<font>font11</font>
+			<width>820</width>
+			<label>#HTPCInfo.PointingDevice1Name (#HTPCInfo.PointingDevice1Manufacturer)</label>
+			<visible>Control.IsVisible(51)</visible>
+			<animation effect="fade" start="0" end="100" time="300" delay="350">WindowOpen</animation>
+			<animation effect="fade" start="100" end="0" time="0" delay="0">WindowClose</animation>
+		</control>
+        
+        <control Style="InfoValue">
+			<description>Pointing Device Value</description>
+			<type>label</type>
+			<id>1</id>
+			<posX>1000</posX>
+			<posY>308</posY>
+			<font>font11</font>
+			<label>#HTPCInfo.PointingDevice2Name (#HTPCInfo.PointingDevice2Manufacturer)</label>
+			<visible>Control.IsVisible(51)</visible>
+			<animation effect="fade" start="0" end="100" time="300" delay="350">WindowOpen</animation>
+			<animation effect="fade" start="100" end="0" time="0" delay="0">WindowClose</animation>
+		</control>
+
+		<!-- *** Sound Devices *** -->
+		<control>
+			<description>Sound Device Name</description>
+			<type>label</type>
+			<id>1</id>
+			<posX>700</posX>
+			<posY>338</posY>
+			<label>#HTPCInfo.TranslationSoundDevice (#HTPCInfo.SoundDeviceCount)</label>
+			<font>font11</font>
+            
+			<visible>Control.IsVisible(51)</visible>
+			<animation effect="fade" start="0" end="100" time="300" delay="350">WindowOpen</animation>
+			<animation effect="fade" start="100" end="0" time="0" delay="0">WindowClose</animation>
+		</control>
+        
+        <control Style="InfoValue">
+			<description>Sound Device Value</description>
+			<type>fadelabel</type>
+			<id>1</id>
+			<posX>1000</posX>
+			<posY>338</posY>
+			<font>font11</font>
+			<width>820</width>
+			<label>#HTPCInfo.SoundDevice1Name (#HTPCInfo.SoundDevice1Manufacturer) - #HTPCInfo.SoundDevice2Name (#HTPCInfo.SoundDevice2Manufacturer)</label>
+			<visible>Control.IsVisible(51)</visible>
+			<animation effect="fade" start="0" end="100" time="300" delay="350">WindowOpen</animation>
+			<animation effect="fade" start="100" end="0" time="0" delay="0">WindowClose</animation>
+		</control>
+        
+		<!-- *** Network Devices *** -->
+		<control>
+			<description>Network Device Name</description>
+			<type>label</type>
+			<id>1</id>
+			<posX>700</posX>
+			<posY>368</posY>
+			<label>#HTPCInfo.TranslationNetworkDevice (#HTPCInfo.NetworkDeviceCount)</label>
+			<font>font11</font>
+           
+			<visible>Control.IsVisible(51)</visible>
+			<animation effect="fade" start="0" end="100" time="300" delay="350">WindowOpen</animation>
+			<animation effect="fade" start="100" end="0" time="0" delay="0">WindowClose</animation>
+		</control>
+        
+        <control Style="InfoValue">
+			<description>Network Device Value</description>
+			<type>fadelabel</type>
+			<id>1</id>
+			<posX>1000</posX>
+			<width>820</width>
+			<posY>368</posY>
+			<font>font11</font>
+			<label>#HTPCInfo.NetworkDevice1Description (#HTPCInfo.NetworkDevice1Manufacturer) #HTPCInfo.NetworkDevice1Type - #HTPCInfo.NetworkDevice2Description (#HTPCInfo.NetworkDevice2Manufacturer) #HTPCInfo.NetworkDevice2Type - #HTPCInfo.NetworkDevice3Description (#HTPCInfo.NetworkDevice3Manufacturer) #HTPCInfo.NetworkDevice3Type</label>
+			<visible>Control.IsVisible(51)</visible>
+			<animation effect="fade" start="0" end="100" time="300" delay="350">WindowOpen</animation>
+			<animation effect="fade" start="100" end="0" time="0" delay="0">WindowClose</animation>
+		</control>
+
+		<!-- *** Shared Drive Devices *** -->
+		<control>
+			<description>Network Device Name</description>
+			<type>label</type>
+			<id>1</id>
+			<posX>700</posX>
+			<posY>398</posY>
+			<label>#HTPCInfo.TranslationNetwork#HTPCInfo.TranslationDrive</label>
+			<font>font11</font>
+            
+			<visible>Control.IsVisible(51)</visible>
+			<animation effect="fade" start="0" end="100" time="300" delay="350">WindowOpen</animation>
+			<animation effect="fade" start="100" end="0" time="0" delay="0">WindowClose</animation>
+		</control>
+        
+        <control Style="InfoValue">
+			<description>Network Drive Device Value</description>
+			<type>fadelabel</type>
+			<id>1</id>
+			<posX>1000</posX>
+			<posY>398</posY>
+			<width>820</width>
+			<font>font11</font>
+			<label>#HTPCInfo.SharedDrive1Name - #HTPCInfo.SharedDrive1UsedSpace/#HTPCInfo.SharedDrive1Size - #HTPCInfo.SharedDrive1PercentFreeSpace% #HTPCInfo.TranslationFree</label>
+			<visible>Control.IsVisible(51) + !string.equals(#HTPCInfo.SharedDrive1Name, )</visible>
+			<animation effect="fade" start="0" end="100" time="300" delay="350">WindowOpen</animation>
+			<animation effect="fade" start="100" end="0" time="0" delay="0">WindowClose</animation>
+		</control>
+        
+        <control Style="InfoValue">
+			<description>Network Drive 2 Device Value</description>
+			<type>fadelabel</type>
+			<id>1</id>
+			<posX>1000</posX>
+			<posY>428</posY>
+			<width>820</width>
+			<font>font11</font>
+			<label>#HTPCInfo.SharedDrive2Name - #HTPCInfo.SharedDrive2UsedSpace/#HTPCInfo.SharedDrive1Size - #HTPCInfo.SharedDrive2PercentFreeSpace% #HTPCInfo.TranslationFree</label>
+			<visible>Control.IsVisible(51) + !string.equals(#HTPCInfo.SharedDrive2Name, )</visible>
+			<animation effect="fade" start="0" end="100" time="300" delay="350">WindowOpen</animation>
+			<animation effect="fade" start="100" end="0" time="0" delay="0">WindowClose</animation>
+		</control>
+        
+        <control Style="InfoValue">
+			<description>NetworkDrive 3 Device Value</description>
+			<type>fadelabel</type>
+			<id>1</id>
+			<posX>1000</posX>
+			<posY>458</posY>
+			<width>800</width>
+			<font>font11</font>
+			<label>#HTPCInfo.SharedDrive3Name - #HTPCInfo.SharedDrive3UsedSpace/#HTPCInfo.SharedDrive3Size - #HTPCInfo.SharedDrive3PercentFreeSpace% #HTPCInfo.TranslationFree</label>
+			<visible>Control.IsVisible(51) + !string.equals(#HTPCInfo.SharedDrive3Name, )</visible>
+			<animation effect="fade" start="0" end="100" time="300" delay="350">WindowOpen</animation>
+			<animation effect="fade" start="100" end="0" time="0" delay="0">WindowClose</animation>
+		</control>
+        
+        <control Style="InfoValue">
+			<description>NetworkDrive 4 Device Value</description>
+			<type>fadelabel</type>
+			<id>1</id>
+			<posX>1000</posX>
+			<posY>488</posY>
+			<width>800</width>
+			<font>font11</font>
+			<label>#HTPCInfo.SharedDrive4Name - #HTPCInfo.SharedDrive4UsedSpace/#HTPCInfo.SharedDrive4Size - #HTPCInfo.SharedDrive4PercentFreeSpace% #HTPCInfo.TranslationFree</label>
+			<visible>Control.IsVisible(51) + !string.equals(#HTPCInfo.SharedDrive4Name, )</visible>
+			<animation effect="fade" start="0" end="100" time="300" delay="350">WindowOpen</animation>
+			<animation effect="fade" start="100" end="0" time="0" delay="0">WindowClose</animation>
+		</control>		
+
+		<!-- *** Optical Drive *** -->
+		<control>
+			<description>Optical Drive Name</description>
+			<type>label</type>
+			<id>1</id>
+			<posX>700</posX>
+			<posY>518</posY>
+			<label>#HTPCInfo.TranslationOpticalDriveDevice (#HTPCInfo.OpticalDriveCount)</label>
+			<font>font11</font>
+            
+			<visible>Control.IsVisible(51)</visible>
+			<animation effect="fade" start="0" end="100" time="300" delay="350">WindowOpen</animation>
+			<animation effect="fade" start="100" end="0" time="0" delay="0">WindowClose</animation>
+		</control>
+        
+        <control Style="InfoValue">
+			<description>Optical Device Value</description>
+			<type>fadelabel</type>
+			<id>1</id>
+			<posX>1000</posX>
+			<posY>518</posY>
+			<width>800</width>
+			<font>font11</font>
+			<label>#HTPCInfo.OpticalDrive1Description (#HTPCInfo.OpticalDrive1Type) - #HTPCInfo.OpticalDrive2Description (#HTPCInfo.OpticalDrive2Type)</label>
+			<visible>Control.IsVisible(51)</visible>
+			<animation effect="fade" start="0" end="100" time="300" delay="350">WindowOpen</animation>
+			<animation effect="fade" start="100" end="0" time="0" delay="0">WindowClose</animation>
+		</control>
+
+		<!-- *** Clients *** -->
+		<control>
+			<description>Clients Image</description>
+			<type>image</type>
+			<id>1</id>
+			<posX>605</posX>
+			<posY>570</posY>
+			<width>64</width>
+			<height>64</height>
+			<keepaspectratio>yes</keepaspectratio>
+			<texture>htpcinfo_client.png</texture>
+			<visible>Control.IsVisible(51)</visible>
+			<animation effect="fade" start="0" end="100" time="300" delay="350">WindowOpen</animation>
+			<animation effect="fade" start="100" end="0" time="0" delay="0">WindowClose</animation>
+		</control>
+        
+		<control>
+			<description>Clients label</description>
+			<type>label</type>
+			<id>1</id>
+			<posX>700</posX>
+			<posY>560</posY>
+			<label>#HTPCInfo.TranslationTVClient</label>
+			<font>font11</font>
+            <textcolor>FF00537C</textcolor>
+			<visible>Control.IsVisible(51)</visible>
+			<animation effect="fade" start="0" end="100" time="300" delay="350">WindowOpen</animation>
+			<animation effect="fade" start="100" end="0" time="0" delay="0">WindowClose</animation>
+		</control>
+        
+		<control>
+			<description>Client Name</description>
+			<type>label</type>
+			<id>1</id>
+			<posX>700</posX>
+			<posY>595</posY>
+			<label>#HTPCInfo.TranslationTVClient (#HTPCInfo.TVClientCount)</label>
+			<font>font11</font>
+            
+			<visible>Control.IsVisible(51)</visible>
+			<animation effect="fade" start="0" end="100" time="300" delay="350">WindowOpen</animation>
+			<animation effect="fade" start="100" end="0" time="0" delay="0">WindowClose</animation>
+		</control>
+        
+        <control Style="InfoValue">
+			<description>Client Value</description>
+			<type>fadelabel</type>
+			<id>1</id>
+			<posX>1000</posX>
+			<posY>595</posY>
+			<width>800</width>
+			<font>font11</font>
+			<label>#HTPCInfo.TVClient1Name (#HTPCInfo.TVClient1IPAddress), #HTPCInfo.TVClient1Stream (#HTPCInfo.TranslationActive #HTPCInfo.TVClient1Active) - #HTPCInfo.TVClient2Name (#HTPCInfo.TVClient2IPAddress), #HTPCInfo.TVClient2Stream (#HTPCInfo.TranslationActive #HTPCInfo.TVClient2Active) - #HTPCInfo.TVClient3Name (#HTPCInfo.TVClient3IPAddress), #HTPCInfo.TVClient3Stream (#HTPCInfo.TranslationActive #HTPCInfo.TVClient3Active)</label>
+			<visible>Control.IsVisible(51) + !string.contains(#HTPCInfo.TVClientCount,0)</visible>
+			<animation effect="fade" start="0" end="100" time="300" delay="350">WindowOpen</animation>
+			<animation effect="fade" start="100" end="0" time="0" delay="0">WindowClose</animation>
+		</control>
+        
+        <control Style="InfoValue">
+			<description>Client nonValue</description>
+			<type>label</type>
+			<id>1</id>
+			<posX>1000</posX>
+			<posY>595</posY>
+			<font>font11</font>
+			<label>#HTPCInfo.TranslationInactive</label>
+			<visible>Control.IsVisible(51) + string.contains(#HTPCInfo.TVClientCount,0)</visible>
+			<animation effect="fade" start="0" end="100" time="300" delay="350">WindowOpen</animation>
+			<animation effect="fade" start="100" end="0" time="0" delay="0">WindowClose</animation>
+		</control>
+		
+		<!-- *** Server *** -->
+		<control>
+			<description>Server</description>
+			<type>label</type>
+			<id>1</id>
+			<posX>700</posX>
+			<posY>637</posY>
+			<label>#HTPCInfo.TranslationTVServer</label>
+			<font>font11</font>
+            <textcolor>FF00537C</textcolor>
+			<visible>Control.IsVisible(51)</visible>
+			<animation effect="fade" start="0" end="100" time="300" delay="350">WindowOpen</animation>
+			<animation effect="fade" start="100" end="0" time="0" delay="0">WindowClose</animation>
+		</control>
+        
+		<control>
+			<description>Server Name</description>
+			<type>label</type>
+			<id>1</id>
+			<posX>700</posX>
+			<posY>672</posY>
+			<label>#HTPCInfo.TranslationTVServer (#HTPCInfo.TVDeviceCount)</label>
+			<font>font11</font>
+            
+			<visible>Control.IsVisible(51)</visible>
+			<animation effect="fade" start="0" end="100" time="300" delay="350">WindowOpen</animation>
+			<animation effect="fade" start="100" end="0" time="0" delay="0">WindowClose</animation>
+		</control>
+        
+        <control Style="InfoValue">
+			<description>Server Value</description>
+			<type>fadelabel</type>
+			<id>1</id>
+			<posX>1000</posX>
+			<posY>672</posY>
+			<width>800</width>
+			<font>font11</font>
+			<label>#HTPCInfo.TVServerDescription, #HTPCInfo.TranslationTVServerIPAdresse #HTPCInfo.TVServerIPAdresse</label>
+			<visible>Control.IsVisible(51) + !string.contains(#HTPCInfo.TVClientCount,0)</visible>
+			<animation effect="fade" start="0" end="100" time="300" delay="350">WindowOpen</animation>
+			<animation effect="fade" start="100" end="0" time="0" delay="0">WindowClose</animation>
+		</control>
+        
+        <control Style="InfoValue">
+			<description>Client nonValue</description>
+			<type>label</type>
+			<id>1</id>
+			<posX>1000</posX>
+			<posY>672</posY>
+			<font>font11</font>
+			<label>#HTPCInfo.TranslationInactive</label>
+			<visible>Control.IsVisible(51) + string.contains(#HTPCInfo.TVClientCount,0)</visible>
+			<animation effect="fade" start="0" end="100" time="300" delay="350">WindowOpen</animation>
+			<animation effect="fade" start="100" end="0" time="0" delay="0">WindowClose</animation>
+		</control>
+		
+		<!-- *** Codecs *** -->
+		<control>
+			<description>Codecs Image</description>
+			<type>image</type>
+			<id>1</id>
+			<posX>605</posX>
+			<posY>730</posY>
+			<width>64</width>
+			<height>64</height>
+			<keepaspectratio>yes</keepaspectratio>
+			<texture>htpcinfo_codec.png</texture>
+			<visible>Control.IsVisible(51)</visible>
+			<animation effect="fade" start="0" end="100" time="300" delay="350">WindowOpen</animation>
+			<animation effect="fade" start="100" end="0" time="0" delay="0">WindowClose</animation>
+		</control>
+        
+		<control>
+			<description>Codecs Label</description>
+			<type>label</type>
+			<id>1</id>
+			<posX>700</posX>
+			<posY>720</posY>
+			<label>Codecs</label>
+			<font>font11</font>
+            <textcolor>FF00537C</textcolor>
+			<visible>Control.IsVisible(51)</visible>
+			<animation effect="fade" start="0" end="100" time="300" delay="350">WindowOpen</animation>
+			<animation effect="fade" start="100" end="0" time="0" delay="0">WindowClose</animation>
+		</control>
+        
+		<control>
+			<description>Codec Name</description>
+			<type>label</type>
+			<id>1</id>
+			<posX>700</posX>
+			<posY>750</posY>
+			<label>Codecs (#HTPCInfo.CodecCount)</label>
+			<font>font11</font>
+            
+			<visible>Control.IsVisible(51)</visible>
+			<animation effect="fade" start="0" end="100" time="300" delay="350">WindowOpen</animation>
+			<animation effect="fade" start="100" end="0" time="0" delay="0">WindowClose</animation>
+		</control>
+        
+        <control Style="InfoValue">
+			<description>Codec Value</description>
+			<type>fadelabel</type>
+			<id>1</id>
+			<posX>1000</posX>
+			<width>800</width>
+			<posY>750</posY>
+			<font>font11</font>
+			<label>#HTPCInfo.Codec1Description #HTPCInfo.TranslationVersion #HTPCInfo.Codec1Version - #HTPCInfo.Codec2Description #HTPCInfo.TranslationVersion #HTPCInfo.Codec2Version - #HTPCInfo.Codec3Description #HTPCInfo.TranslationVersion #HTPCInfo.Codec3Version - #HTPCInfo.Codec4Description #HTPCInfo.TranslationVersion #HTPCInfo.Codec4Version - #HTPCInfo.Codec5Description #HTPCInfo.TranslationVersion #HTPCInfo.Codec5Version - #HTPCInfo.Codec6Description #HTPCInfo.TranslationVersion #HTPCInfo.Codec6Version - #HTPCInfo.Codec7Description #HTPCInfo.TranslationVersion #HTPCInfo.Codec7Version - #HTPCInfo.Codec8Description #HTPCInfo.TranslationVersion #HTPCInfo.Codec8Version - #HTPCInfo.Codec9Description #HTPCInfo.TranslationVersion #HTPCInfo.Codec9Version - #HTPCInfo.Codec10Description #HTPCInfo.TranslationVersion #HTPCInfo.Codec10Version</label>
+			<visible>Control.IsVisible(51)</visible>
+			<animation effect="fade" start="0" end="100" time="300" delay="350">WindowOpen</animation>
+			<animation effect="fade" start="100" end="0" time="0" delay="0">WindowClose</animation>
+		</control>
+        
+	</controls>
+</window>

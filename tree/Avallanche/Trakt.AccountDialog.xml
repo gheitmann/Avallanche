@@ -1,0 +1,154 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+	<!-- #Trakt.Settings.Account.Dialog.Visible is true when account controls are visible -->
+        <animation effect="fade" time="250">WindowClose</animation>
+	<controls>
+		<control>
+		<description>background listview</description>
+			<type>image</type>
+			<id>2020</id>
+			<posX>575</posX>
+			<posY>395</posY>
+			<width>768</width>
+			<height>651</height>
+			<texture>context_background.png</texture>			
+			<visible>string.equals(#Trakt.Settings.Account.Dialog.Visible,true)</visible>
+		</control>
+
+		     
+			
+		<control>
+			<description>Selected Index Label</description>
+			<type>label</type>
+			<id>10</id>
+     			<posX>680</posX>
+    			<posY>480</posY>
+			<width>1220</width>
+			<label></label>
+     			<textcolor>black</textcolor>
+    			<font>font18</font>
+			<visible>string.equals(#Trakt.Settings.Account.Dialog.Visible,true)</visible>
+		</control>
+
+		<control>
+			<description>buttons</description>
+			<type>group</type>
+			<posX>618</posX>
+			<posY>580</posY>			
+			<layout>StackLayout(0, Vertical, true)</layout>
+			<animation effect="fade" start="0" end="100" time="300" delay="350">WindowOpen</animation>
+			<animation effect="fade" start="100" end="0" time="0" delay="0">WindowClose</animation> 
+		
+		<control>
+			<description>Username Button</description>
+			<type>button</type>
+			<id>11</id>
+			<label></label>
+			<textXOff>200</textXOff>
+    			<textYOff>20</textYOff>
+			<width>682</width>    			
+			<ondown>12</ondown>
+			<onleft>11</onleft>			
+			<visible>string.equals(#Trakt.Settings.Account.Dialog.Visible,true)</visible>
+		</control>
+		
+		<control>
+			<description>Password Button</description>
+			<type>button</type>
+			<id>12</id>
+			<label></label>
+			<textXOff>200</textXOff>
+    			<textYOff>20</textYOff>
+			<width>682</width>
+			<onup>11</onup>    			
+			<onleft>12</onleft>
+			<visible>string.equals(#Trakt.Settings.Account.Dialog.Visible,true)</visible>
+		</control>
+
+<!-- Only Visible for Create New User -->
+
+		
+		<control>
+			<description>Email Button</description>
+			<type>button</type>
+			<id>13</id>
+			<label></label>
+			<textXOff>200</textXOff>
+    			<textYOff>20</textYOff>
+			<width>682</width>    			
+			<onleft>13</onleft>
+			<onup>12</onup> 
+			<visible>string.equals(#Trakt.Settings.Account.Dialog.Visible,true)+string.equals(#Trakt.Settings.Account.Dialog.NewUser,true)</visible>
+		</control>
+		</control>
+		<control>
+			<description>Create\Login Button</description>
+			<type>button</type>
+			<id>15</id>
+			<label></label>
+    			<posX>618</posX>
+    			<posY>850</posY>
+			<width>343</width>
+			<ondown>11</ondown>
+			<onup>11</onup>
+			<onleft>15</onleft>
+			<visible>string.equals(#Trakt.Settings.Account.Dialog.Visible,true)</visible>
+		</control>
+		
+		<control>
+			<description>Cancel Button</description>
+			<type>button</type>
+			<id>16</id>
+			<label>#Trakt.Translation.Cancel.Label</label>
+    			<posX>960</posX>
+    			<posY>850</posY>
+			<width>340</width>
+			<onup>11</onup>
+			<visible>string.equals(#Trakt.Settings.Account.Dialog.Visible,true)</visible>
+		</control>
+		<control>
+			<description>Test Connection</description>
+			<type>label</type>
+			<id>17</id>
+			<posX>640</posX>
+			<posY>780</posY>
+			<label></label>
+			<visible>string.equals(#Trakt.Settings.Account.Dialog.Visible,true)</visible>
+		</control>
+
+		<control>
+			<description>Username Label</description>
+			<type>label</type>
+			<id>1</id>    			
+			<posX>630</posX>
+			<posY>600</posY>
+			<textcolor>FF2F4F4F</textcolor>
+			<label>#Trakt.Translation.Username.Label : </label>
+			<visible>string.equals(#Trakt.Settings.Account.Dialog.Visible,true)+!control.hastext(11)</visible>
+		</control>
+
+		<control>
+			<description>Password Label</description>
+			<type>label</type>
+			<id>1</id>
+			<posX>630</posX>
+			<posY>660</posY>
+			<textcolor>FF2F4F4F</textcolor>    			
+			<label>#Trakt.Translation.Password.Label : </label>
+			<visible>string.equals(#Trakt.Settings.Account.Dialog.Visible,true)+!control.hastext(12)</visible>
+		</control>
+		
+		<control>
+			<description>Email Label</description>
+			<type>label</type>
+			<id>0</id>
+			<id>1</id>
+			<posX>630</posX>
+			<posY>720</posY>
+			<textcolor>FF2F4F4F</textcolor>      			
+			<label>#Trakt.Translation.Email.Label : </label>
+			<visible>string.equals(#Trakt.Settings.Account.Dialog.Visible,true)+string.equals(#Trakt.Settings.Account.Dialog.NewUser,true)+!control.hastext(13)</visible>
+		</control>
+		
+	</controls>
+</window>

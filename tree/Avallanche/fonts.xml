@@ -1,0 +1,245 @@
+<fonts>
+
+<font>
+	<name>font2</name>
+	<filename>Avallanche</filename>
+	<height>2</height>
+	<start>0</start>
+	<end>1536</end>
+	<bold>no</bold>
+</font>
+
+<font>
+	<name>font6</name>
+	<filename>Avallanche</filename>
+	<height>6</height>
+	<start>0</start>
+	<end>1536</end>
+	<bold>no</bold>
+</font>
+
+<font>
+	<name>font8</name>
+	<filename>Avallanche</filename>
+	<height>8</height>
+	<start>0</start>
+	<end>1536</end>
+	<bold>no</bold>
+</font>
+
+<font>
+	<name>font10</name>
+	<filename>Avallanche</filename>
+	<height>10</height>
+	<start>0</start>
+	<end>1536</end>
+	<bold>no</bold>
+</font>
+
+<font>
+	<name>font11</name>
+	<filename>Avallanche</filename>
+	<height>11</height>
+	<start>0</start>
+	<end>1536</end>
+	<bold>no</bold>
+</font>
+
+<font>
+	<name>font12</name>
+	<filename>Avallanche</filename>
+	<height>12</height>
+	<start>0</start>
+	<end>1536</end>
+	<bold>no</bold>
+</font>
+
+<font>
+	<name>font13</name>
+	<filename>Avallanche</filename>
+	<height>13</height>
+	<start>0</start>
+	<end>1536</end>
+	<bold>no</bold>
+</font>
+
+<font>
+	<name>font14</name>
+	<filename>Avallanche</filename>
+	<height>14</height>
+	<start>0</start>
+	<end>1536</end>
+	<bold>no</bold>
+</font>
+
+
+<font>
+	<name>font16</name>
+	<filename>Avallanche</filename>
+	<height>16</height>
+	<start>0</start>
+	<end>1536</end>
+	<bold>no</bold>
+</font>
+
+<font>
+	<name>font18</name>
+	<filename>Avallanche</filename>
+	<height>18</height>
+	<start>0</start>
+	<end>1536</end>
+	<bold>no</bold>
+</font>
+
+<font>
+	<name>font20</name>
+	<filename>Avallanche</filename>
+	<height>20</height>
+	<start>0</start>
+	<end>1536</end>
+	<bold>no</bold>
+</font>
+
+
+<font>
+	<name>font22</name>
+	<filename>Avallanche</filename>
+	<height>22</height>
+	<start>0</start>
+	<end>1536</end>
+	<bold>no</bold>
+</font>
+
+<font>
+	<name>font26</name>
+	<filename>Avallanche</filename>
+	<height>26</height>
+	<start>0</start>
+	<end>1536</end>
+	<bold>no</bold>
+</font>
+
+<font>
+	<name>font32</name>
+	<filename>Avallanche</filename>
+	<height>32</height>
+	<start>0</start>
+	<end>1536</end>
+	<bold>no</bold>
+</font>
+
+
+
+
+<font>
+	<name>mediastream10</name>
+	<filename>Avallanche</filename>
+	<height>10</height>
+	<start>0</start>
+	<end>1536</end>
+</font>
+
+<font>
+	<name>mediastream11c</name>
+	<filename>Avallanche</filename>
+	<height>11</height>
+	<start>0</start>
+	<end>1536</end>
+</font>
+
+<font>
+	<name>mediastream11tc</name>
+	<filename>Avallanche</filename>
+	<height>11</height>
+	<start>0</start>
+	<end>1536</end>
+</font>
+
+<font>
+	<name>mediastream13</name>
+	<filename>Avallanche</filename>
+	<height>13</height>
+	<start>0</start>
+	<end>1536</end>
+</font>
+
+<font>
+	<name>mediastream12tcb</name>
+	<filename>Avallanche</filename>
+	<height>12</height>
+	<start>0</start>
+	<end>1536</end>
+</font>
+
+<font>
+	<name>mediastream16tcb</name>
+	<filename>Avallanche</filename>
+	<height>16</height>
+	<start>0</start>
+	<end>1536</end>
+</font>
+
+<font>
+	<name>fontB16</name>
+	<filename>Avallanche</filename>
+	<height>16</height>
+	<start>0</start>
+	<end>1536</end>
+</font>
+
+<font>
+	<name>font13tvg</name>
+	<filename>Avallanche</filename>
+	<height>13</height>
+	<start>0</start>
+	<end>1536</end>
+</font>
+
+<font>
+	<name>Font8</name>
+	<filename>Avallanche</filename>
+	<height>8</height>
+	<start>0</start>
+	<end>1536</end>
+</font>
+
+<font>
+	<name>Font20</name>
+	<filename>Avallanche</filename>
+	<height>20</height>
+	<start>0</start>
+	<end>1536</end>
+</font>
+
+<font>
+	<name>font18bold</name>
+	<filename>Avallanche</filename>
+	<height>18</height>
+	<start>0</start>
+	<end>1536</end>
+</font>
+
+<font>
+	<name>menu</name>
+	<filename>Avallanche</filename>
+	<height>12</height>
+	<start>0</start>
+	<end>1536</end>
+</font>
+
+<font>
+	<name>-</name>
+	<filename>Avallanche</filename>
+	<height>12</height>
+	<start>0</start>
+	<end>1536</end>
+</font>
+
+<font>
+	<name>AvalonLight16</name>
+	<filename>Avallanche</filename>
+	<height>16</height>
+	<start>0</start>
+	<end>1536</end>
+</font>
+</fonts>

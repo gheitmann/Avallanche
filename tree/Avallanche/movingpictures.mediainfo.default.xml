@@ -1,0 +1,154 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+	<controls>
+
+	<!-- Watched -->
+
+	<control>
+		<description>Watched</description>
+		<animation effect="fade" start="0" end="100" time="300" delay="350">WindowOpen</animation>
+		<animation effect="fade" start="100" end="0" time="0" delay="0">WindowClose</animation>
+		<type>image</type>
+		<id>0</id>
+		<posX>1345</posX>
+		<posY>814</posY>
+		<width>67</width>
+		<height>46</height>
+		<keepaspectratio>yes</keepaspectratio>
+		<texture>watched_icon.png</texture>
+		<visible>facadeview.smallicons | facadeview.largeicons | facadeview.filmstrip | facadeview.coverflow] + Control.IsVisible(9)</visible>
+	</control> 
+
+	<!-- Unwatched -->
+
+	<control>
+		<description>Unwatched</description>
+		<animation effect="fade" start="0" end="100" time="300" delay="350">WindowOpen</animation>
+		<animation effect="fade" start="100" end="0" time="0" delay="0">WindowClose</animation>
+		<type>image</type>
+		<id>0</id>
+		<posX>1345</posX>
+		<posY>814</posY>
+		<width>67</width>
+		<height>46</height>
+		<keepaspectratio>yes</keepaspectratio>
+		<texture>unwatched_icon.png</texture>
+		<visible>facadeview.smallicons | facadeview.largeicons | facadeview.filmstrip | facadeview.coverflow] + !Control.IsVisible(9)</visible>
+	</control> 
+
+	<control>
+		<animation effect="fade" time="0">WindowClose</animation>		
+		<animation effect="fade" time="300">visible</animation>		
+		<description>certification logo</description>
+		<type>image</type>
+		<id>0</id>
+		<posX>1180</posX>
+		<posY>821</posY>
+		<height>30</height>
+		<keepaspectratio>yes</keepaspectratio>				
+		<texture>Logos\certification\#MovingPictures.SelectedMovie.certification.png</texture>
+		<visible>[facadeview.list | facadeview.smallicons | facadeview.largeicons | facadeview.filmstrip | facadeview.coverflow] + Control.IsVisible(50)</visible>
+	</control>
+
+
+	<!-- Video resolution -->
+    
+    	<control>
+		<description>Video resolution</description>
+		<animation effect="fade" start="0" end="100" time="300" delay="350">WindowOpen</animation>
+		<animation effect="fade" start="100" end="0" time="0" delay="0">WindowClose</animation>
+		<type>image</type>
+		<id>0</id>
+		<posX>1420</posX>
+		<posY>816</posY>		
+		<height>38</height>
+		<keepaspectratio>yes</keepaspectratio>
+		<texture>Logos\resolution\#MovingPictures.LocalMedia.videoresolution.png</texture>
+		<visible>[facadeview.list | facadeview.smallicons | facadeview.largeicons | facadeview.filmstrip | facadeview.coverflow] + Control.IsVisible(50)</visible>
+	</control> 
+
+	<!-- Videocodec -->
+    
+    	<control>
+		<description>Videocodec</description>
+		<animation effect="fade" start="0" end="100" time="300" delay="350">WindowOpen</animation>
+		<animation effect="fade" start="100" end="0" time="0" delay="0">WindowClose</animation>
+		<type>image</type>
+		<id>0</id>
+		<posX>1500</posX>
+		<posY>816</posY>		
+		<height>38</height>
+		<keepaspectratio>yes</keepaspectratio>
+		<texture>Logos\video\#MovingPictures.LocalMedia.videocodec.png</texture>
+		<visible>[facadeview.list | facadeview.smallicons | facadeview.largeicons | facadeview.filmstrip | facadeview.coverflow] + Control.IsVisible(50)</visible>
+	</control> 
+    
+	
+	<!-- Audiocodec -->
+    
+    
+	<control>
+		<description>Audiocodec</description>
+		<animation effect="fade" start="0" end="100" time="300" delay="350">WindowOpen</animation>
+		<animation effect="fade" start="100" end="0" time="0" delay="0">WindowClose</animation>
+		<type>image</type>
+		<id>0</id>
+		<posX>1580</posX>
+		<posY>816</posY>
+		<width>177</width>
+		<height>38</height>
+		<keepaspectratio>yes</keepaspectratio>
+		<texture>Logos\audio\#MovingPictures.LocalMedia.audiocodec.png</texture>
+		<visible>[facadeview.list | facadeview.smallicons | facadeview.largeicons | facadeview.filmstrip | facadeview.coverflow] + Control.IsVisible(50)</visible>
+	</control>
+
+	<!-- Audio channels -->
+    
+    
+	<control>
+		<description>Audio channels</description>
+		<animation effect="fade" start="0" end="100" time="300" delay="350">WindowOpen</animation>
+		<animation effect="fade" start="100" end="0" time="0" delay="0">WindowClose</animation>
+		<type>image</type>
+		<id>0</id>
+		<posX>1660</posX>
+		<posY>816</posY>		
+		<height>38</height>
+		<keepaspectratio>yes</keepaspectratio>
+		<texture>Logos\audio\#MovingPictures.LocalMedia.audiochannels.png</texture>
+		<visible>[facadeview.list | facadeview.smallicons | facadeview.largeicons | facadeview.filmstrip | facadeview.coverflow] + Control.IsVisible(50)</visible>
+	</control>
+	
+	<!-- Aspect ratio -->
+
+	<control>
+		<description>Aspect ratio</description>
+		<animation effect="fade" start="0" end="100" time="300" delay="350">WindowOpen</animation>
+		<animation effect="fade" start="100" end="0" time="0" delay="0">WindowClose</animation>
+		<type>image</type>
+		<id>0</id>
+		<posX>1730</posX>
+		<posY>816</posY>
+		<height>38</height>
+		<keepaspectratio>yes</keepaspectratio>
+		<texture>Logos\aspectratio\#MovingPictures.LocalMedia.videoaspectratio.png</texture>
+		<visible>[facadeview.list | facadeview.smallicons | facadeview.largeicons | facadeview.filmstrip | facadeview.coverflow] + Control.IsVisible(50) + [string.contains(#MovingPictures.LocalMedia.videoresolution,720p)|string.contains(#MovingPictures.LocalMedia.videoresolution,1080p)]</visible>
+	</control>	
+	
+	<!-- Subtitle -->
+
+	<control>
+		<description>Subtitle</description>
+		<animation effect="fade" start="0" end="100" time="300" delay="350">WindowOpen</animation>
+		<animation effect="fade" start="100" end="0" time="0" delay="0">WindowClose</animation>
+		<type>image</type>
+		<id>0</id>
+		<posX>1800</posX>
+		<posY>816</posY>		
+		<height>38</height>
+		<texture>Logos\subtitles\#MovingPictures.LocalMedia.Subtitles.png</texture>
+		<visible>[facadeview.list | facadeview.smallicons | facadeview.largeicons | facadeview.filmstrip | facadeview.coverflow] + Control.IsVisible(50)</visible> 		
+	</control>
+
+	</controls>
+</window>

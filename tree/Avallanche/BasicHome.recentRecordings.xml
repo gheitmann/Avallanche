@@ -1,0 +1,830 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<window>
+    
+	<controls>
+        
+		<!-- Dummy -->
+        
+		<!--<control>
+			<description>dummy (visible when nothing is playing)</description>
+			<type>label</type>
+			<id>384551</id>
+			<posX>2000</posX>
+			<posY>200</posY>
+			<label>x</label>
+			<visible>!Player.HasAudio+!Player.HasVideo</visible>
+		</control>
+        
+		<control>
+			<description>dummy (has text when active recordings)</description>
+			<type>label</type>
+			<id>384552</id>
+			<posX>2000</posX>
+			<posY>200</posY>
+			<label>#latestMediaHandler.tvrecordings.active1.title#latestMediaHandler.tvrecordings.active2.title#latestMediaHandler.tvrecordings.active3.title</label>
+		</control>
+        
+		<control>
+			<description>dummy (has text when scheduled recordings)</description>
+			<type>label</type>
+			<id>384553</id>
+			<posX>2000</posX>
+			<posY>200</posY>
+			<label>#latestMediaHandler.tvrecordings.scheduled1.title#latestMediaHandler.tvrecordings.scheduled2.title#latestMediaHandler.tvrecordings.scheduled3.title</label>
+		</control>-->
+        
+<!--******************** Active Recordings ********************-->
+
+		<control>
+			<id>1</id>
+			<type>image</type>
+                	<posX>45</posX>
+               		<posY>210</posY>
+			<height>45</height>
+			<width>516</width>
+                	<keepaspectratio>no</keepaspectratio>
+			<texture>recording.png</texture>
+			<visible>!string.equals(#latestMediaHandler.tvrecordings.active1.title,)+ !string.equals(#latestMediaHandler.tvrecordings.active2.title,)</visible>
+                	<animation effect="fade" time="250">WindowOpen</animation>
+                	<animation effect="fade" time="250">WindowClose</animation>
+                	<animation effect="slide" time="250" start="-1890,0">WindowOpen</animation>
+                	<animation effect="slide" time="250" end="-1890,0">WindowClose</animation>
+		</control>
+
+		<control>
+			<id>1</id>
+			<type>image</type>
+                	<posX>45</posX>
+               		<posY>210</posY>
+			<height>45</height>
+			<width>516</width>
+                	<keepaspectratio>no</keepaspectratio>
+			<texture>recording.png</texture>
+			<visible>!string.equals(#latestMediaHandler.tvrecordings.active1.title,)+ string.equals(#latestMediaHandler.tvrecordings.active2.title,)</visible>
+                	<animation effect="fade" time="250">WindowOpen</animation>
+                	<animation effect="fade" time="250">WindowClose</animation>
+                	<animation effect="slide" time="250" start="-1890,0">WindowOpen</animation>
+                	<animation effect="slide" time="250" end="-1890,0">WindowClose</animation>
+		</control>
+
+		<control>
+			<id>1</id>
+			<type>image</type>
+               		<posX>55</posX>
+               		<posY>224</posY>
+			<height>20</height>
+			<width>20</width>
+			<texture>tv_is_unavailable.png</texture>
+			<visible>!string.equals(#latestMediaHandler.tvrecordings.active1.title,)</visible>
+               		<animation effect="fade" time="250">WindowOpen</animation>
+               		<animation effect="fade" time="250">WindowClose</animation>
+               		<animation effect="slide" time="250" start="-1890,0">WindowOpen</animation>
+               		<animation effect="slide" time="250" end="-1890,0">WindowClose</animation>
+		</control>
+           
+		<control>
+			<id>1</id>
+			<type>image</type>
+               		<posX>85</posX>
+ 			<posY>211</posY>
+			<height>43</height>
+			<width>43</width>
+               		<keepaspectratio>no</keepaspectratio>
+			<texture>#latestMediaHandler.tvrecordings.active1.channelLogo</texture>
+			<visible>!string.equals(#latestMediaHandler.tvrecordings.active1.title,)</visible>
+               		<animation effect="fade" time="250">WindowOpen</animation>
+               		<animation effect="fade" time="250">WindowClose</animation>
+               		<animation effect="slide" time="250" start="-1890,0">WindowOpen</animation>
+               		<animation effect="slide" time="250" end="-1890,0">WindowClose</animation>
+		</control>
+	
+		<control>
+			<id>1</id>
+			<type>fadelabel</type>
+			<posX>230</posX>
+ 			<posY>217</posY>
+			<height>24</height>
+			<width>700</width>
+                	<font>font11</font>
+                	<textcolor>FFffffff</textcolor>
+			<label>#latestMediaHandler.tvrecordings.active1.title</label>
+			<wrapString> ... </wrapString>
+			<visible>!string.equals(#latestMediaHandler.tvrecordings.active1.title,)</visible>
+              		<animation effect="fade" time="250">WindowOpen</animation>
+               		<animation effect="fade" time="250">WindowClose</animation>
+               		<animation effect="slide" time="250" start="-1890,0">WindowOpen</animation>
+               		<animation effect="slide" time="250" end="-1890,0">WindowClose</animation>
+		</control>
+            
+		<control>
+			<id>1</id>
+			<type>fadelabel</type>
+			<posX>140</posX>
+ 			<posY>212</posY>
+			<height>24</height>
+			<width>150</width>
+                	<font>font6</font>
+                	<textcolor>FFffffff</textcolor>
+			<label>#latestMediaHandler.tvrecordings.active1.startTime - #latestMediaHandler.tvrecordings.active1.endTime</label>			
+			<wrapString> ... </wrapString>
+			<visible>!string.equals(#latestMediaHandler.tvrecordings.active1.title,)</visible>
+              		<animation effect="fade" time="250">WindowOpen</animation>
+               		<animation effect="fade" time="250">WindowClose</animation>
+               		<animation effect="slide" time="250" start="-1890,0">WindowOpen</animation>
+               		<animation effect="slide" time="250" end="-1890,0">WindowClose</animation>
+		</control>
+
+		<control>
+			<id>1</id>
+			<type>fadelabel</type>
+			<posX>140</posX>
+ 			<posY>230</posY>
+			<height>24</height>
+			<width>110</width>
+                	<font>font8</font>
+                	<textcolor>FFffffff</textcolor>
+			<label>#latestMediaHandler.tvrecordings.active1.genre</label>
+			<wrapString> ... </wrapString>
+			<visible>!string.equals(#latestMediaHandler.tvrecordings.active1.title,)</visible>
+              		<animation effect="fade" time="250">WindowOpen</animation>
+               		<animation effect="fade" time="250">WindowClose</animation>
+               		<animation effect="slide" time="250" start="-1890,0">WindowOpen</animation>
+               		<animation effect="slide" time="250" end="-1890,0">WindowClose</animation>
+		</control>
+  
+
+
+
+
+
+        			
+		<control>
+			<id>1</id>
+			<type>image</type>
+                	<posX>45</posX>
+               		<posY>260</posY>
+			<height>45</height>
+			<width>516</width>
+                	<keepaspectratio>no</keepaspectratio>
+			<texture>scheduled2.png</texture>
+			<visible>!string.equals(#latestMediaHandler.tvrecordings.active2.title,)</visible>
+                	<animation effect="fade" time="250">WindowOpen</animation>
+                	<animation effect="fade" time="250">WindowClose</animation>
+                	<animation effect="slide" time="250" start="-1890,0">WindowOpen</animation>
+                	<animation effect="slide" time="250" end="-1890,0">WindowClose</animation>
+		</control>
+		
+		<control>
+			<id>1</id>
+			<type>image</type>
+               		<posX>55</posX>
+               		<posY>274</posY>
+			<height>20</height>
+			<width>20</width>
+			<texture>tv_is_unavailable.png</texture>
+			<visible>!string.equals(#latestMediaHandler.tvrecordings.active2.title,)</visible>
+                	<animation effect="fade" time="250">WindowOpen</animation>
+                	<animation effect="fade" time="250">WindowClose</animation>
+                	<animation effect="slide" time="250" start="-1890,0">WindowOpen</animation>
+                	<animation effect="slide" time="250" end="-1890,0">WindowClose</animation>
+		</control>
+        
+		<control>
+			<id>1</id>
+			<type>image</type>
+               		<posX>85</posX>
+ 			<posY>261</posY>
+			<height>43</height>
+			<width>43</width>
+               		<keepaspectratio>no</keepaspectratio>
+			<texture>#latestMediaHandler.tvrecordings.active2.channelLogo</texture>
+			<visible>!string.equals(#latestMediaHandler.tvrecordings.active2.title,)</visible>
+               		<animation effect="fade" time="250">WindowOpen</animation>
+               		<animation effect="fade" time="250">WindowClose</animation>
+               		<animation effect="slide" time="250" start="-1890,0">WindowOpen</animation>
+               		<animation effect="slide" time="250" end="-1890,0">WindowClose</animation>
+		</control>
+
+		<control>
+			<id>1</id>
+			<type>fadelabel</type>
+			<posX>280</posX>
+ 			<posY>265</posY>
+			<height>24</height>
+			<width>900</width>
+                	<font>font12</font>
+                	<textcolor>FF00537C</textcolor>
+			<label>#latestMediaHandler.tvrecordings.active2.title</label>
+			<wrapString> ... </wrapString>
+			<visible>!string.equals(#latestMediaHandler.tvrecordings.active2.title,)</visible>
+			<animation effect="fade" time="250">WindowOpen</animation>
+               		<animation effect="fade" time="250">WindowClose</animation>
+               		<animation effect="slide" time="250" start="-1890,0">WindowOpen</animation>
+               		<animation effect="slide" time="250" end="-1890,0">WindowClose</animation>
+		</control>
+            
+		<control>
+			<id>1</id>
+			<type>fadelabel</type>
+			<posX>140</posX>
+ 			<posY>262</posY>
+			<height>24</height>
+			<width>150</width>
+                	<font>font8</font>
+                	<textcolor>FF666666</textcolor>
+			<label>#latestMediaHandler.tvrecordings.active2.startTime - #latestMediaHandler.tvrecordings.active2.endTime</label>
+			<wrapString> ... </wrapString>
+			<visible>!string.equals(#latestMediaHandler.tvrecordings.active2.title,)</visible>
+              		<animation effect="fade" time="250">WindowOpen</animation>
+               		<animation effect="fade" time="250">WindowClose</animation>
+               		<animation effect="slide" time="250" start="-1890,0">WindowOpen</animation>
+               		<animation effect="slide" time="250" end="-1890,0">WindowClose</animation>
+		</control>
+
+		<control>
+			<id>1</id>
+			<type>fadelabel</type>
+			<posX>140</posX>
+ 			<posY>280</posY>
+			<height>24</height>
+			<width>100</width>
+                	<font>font8</font>
+                	<textcolor>FF666666</textcolor>
+			<label>#latestMediaHandler.tvrecordings.active2.genre</label>
+			<wrapString> ... </wrapString>
+			<visible>!string.equals(#latestMediaHandler.tvrecordings.active2.title,)</visible>
+              		<animation effect="fade" time="250">WindowOpen</animation>
+               		<animation effect="fade" time="250">WindowClose</animation>
+               		<animation effect="slide" time="250" start="-1890,0">WindowOpen</animation>
+               		<animation effect="slide" time="250" end="-1890,0">WindowClose</animation>
+		</control>
+
+
+
+
+		<control>
+			<id>1</id>
+			<type>image</type>
+                	<posX>45</posX>
+               		<posY>310</posY>
+			<height>45</height>
+			<width>516</width>
+                	<keepaspectratio>no</keepaspectratio>
+			<texture>scheduled3.png</texture>
+			<visible>!string.equals(#latestMediaHandler.tvrecordings.active3.title,)</visible>
+                	<animation effect="fade" time="250">WindowOpen</animation>
+                	<animation effect="fade" time="250">WindowClose</animation>
+                	<animation effect="slide" time="250" start="-1890,0">WindowOpen</animation>
+                	<animation effect="slide" time="250" end="-1890,0">WindowClose</animation>
+		</control>
+		
+		<control>
+			<id>1</id>
+			<type>image</type>
+               		<posX>55</posX>
+               		<posY>324</posY>
+			<height>20</height>
+			<width>20</width>
+			<texture>tv_is_unavailable.png</texture>
+			<visible>!string.equals(#latestMediaHandler.tvrecordings.active3.title,)</visible>
+                	<animation effect="fade" time="250">WindowOpen</animation>
+                	<animation effect="fade" time="250">WindowClose</animation>
+                	<animation effect="slide" time="250" start="-1890,0">WindowOpen</animation>
+                	<animation effect="slide" time="250" end="-1890,0">WindowClose</animation>
+		</control>
+        
+		<control>
+			<id>1</id>
+			<type>image</type>
+               		<posX>85</posX>
+ 			<posY>311</posY>
+			<height>43</height>
+			<width>43</width>
+               		<keepaspectratio>no</keepaspectratio>
+			<texture>#latestMediaHandler.tvrecordings.active3.channelLogo</texture>
+			<visible>!string.equals(#latestMediaHandler.tvrecordings.active3.title,)</visible>
+               		<animation effect="fade" time="250">WindowOpen</animation>
+               		<animation effect="fade" time="250">WindowClose</animation>
+               		<animation effect="slide" time="250" start="-1890,0">WindowOpen</animation>
+               		<animation effect="slide" time="250" end="-1890,0">WindowClose</animation>
+		</control>
+
+		<control>
+			<id>1</id>
+			<type>fadelabel</type>
+			<posX>280</posX>
+ 			<posY>315</posY>
+			<height>24</height>
+			<width>900</width>
+                	<font>font12</font>
+                	<textcolor>FF00537C</textcolor>
+			<label>#latestMediaHandler.tvrecordings.active3.title</label>
+			<wrapString> ... </wrapString>
+			<visible>!string.equals(#latestMediaHandler.tvrecordings.active3.title,)</visible>
+			<animation effect="fade" time="250">WindowOpen</animation>
+               		<animation effect="fade" time="250">WindowClose</animation>
+               		<animation effect="slide" time="250" start="-1890,0">WindowOpen</animation>
+               		<animation effect="slide" time="250" end="-1890,0">WindowClose</animation>
+		</control>
+            
+		<control>
+			<id>1</id>
+			<type>fadelabel</type>
+			<posX>140</posX>
+ 			<posY>312</posY>
+			<height>24</height>
+			<width>150</width>
+                	<font>font8</font>
+                	<textcolor>FF666666</textcolor>
+			<label>#latestMediaHandler.tvrecordings.active3.startTime - #latestMediaHandler.tvrecordings.active3.endTime</label>
+			<wrapString> ... </wrapString>
+			<visible>!string.equals(#latestMediaHandler.tvrecordings.active3.title,)</visible>
+              		<animation effect="fade" time="250">WindowOpen</animation>
+               		<animation effect="fade" time="250">WindowClose</animation>
+               		<animation effect="slide" time="250" start="-1890,0">WindowOpen</animation>
+               		<animation effect="slide" time="250" end="-1890,0">WindowClose</animation>
+		</control>
+
+		<control>
+			<id>1</id>
+			<type>fadelabel</type>
+			<posX>140</posX>
+ 			<posY>330</posY>
+			<height>24</height>
+			<width>100</width>
+                	<font>font8</font>
+                	<textcolor>FF666666</textcolor>
+			<label>#latestMediaHandler.tvrecordings.active3.genre</label>
+			<wrapString> ... </wrapString>
+			<visible>!string.equals(#latestMediaHandler.tvrecordings.active3.title,)</visible>
+              		<animation effect="fade" time="250">WindowOpen</animation>
+               		<animation effect="fade" time="250">WindowClose</animation>
+               		<animation effect="slide" time="250" start="-1890,0">WindowOpen</animation>
+               		<animation effect="slide" time="250" end="-1890,0">WindowClose</animation>
+		</control>
+
+ 
+        
+<!--******************** Scheduled Recordings ********************-->
+			
+		
+		<control>
+			<id>1</id>
+			<type>image</type>
+                	<posX>650</posX>
+               		<posY>916</posY>
+			<height>45</height>
+			<width>516</width>
+                	<keepaspectratio>no</keepaspectratio>
+			<texture>scheduled1.png</texture>
+			<visible>!string.equals(#latestMediaHandler.tvrecordings.scheduled1.title,) + !string.equals(#latestMediaHandler.tvrecordings.scheduled2.title,)</visible>
+                	<animation effect="fade" time="250">WindowOpen</animation>
+                	<animation effect="fade" time="250">WindowClose</animation>
+                	<animation effect="slide" time="250" start="-1890,0">WindowOpen</animation>
+                	<animation effect="slide" time="250" end="-1890,0">WindowClose</animation>
+		</control>
+		
+		<control>
+			<id>1</id>
+			<type>image</type>
+                	<posX>650</posX>
+               		<posY>916</posY>
+			<height>45</height>
+			<width>516</width>
+                	<keepaspectratio>no</keepaspectratio>
+			<texture>scheduled1-1.png</texture>
+			<visible>!string.equals(#latestMediaHandler.tvrecordings.scheduled1.title,)+string.equals(#latestMediaHandler.tvrecordings.scheduled2.title,)</visible>
+                	<animation effect="fade" time="250">WindowOpen</animation>
+                	<animation effect="fade" time="250">WindowClose</animation>
+                	<animation effect="slide" time="250" start="-1890,0">WindowOpen</animation>
+                	<animation effect="slide" time="250" end="-1890,0">WindowClose</animation>
+		</control>
+
+		<control>
+			<id>1</id>
+			<type>image</type>
+                	<posX>665</posX>
+                	<posY>929</posY>
+			<width>20</width>
+			<height>20</height>
+			<keepaspectratio>yes</keepaspectratio>
+			<texture>tv_is_available.png</texture>
+			<visible>!string.equals(#latestMediaHandler.tvrecordings.scheduled1.title,)</visible>
+                	<animation effect="fade" time="250">WindowOpen</animation>
+                	<animation effect="fade" time="250">WindowClose</animation>
+                	<animation effect="slide" time="250" start="-1890,0">WindowOpen</animation>
+                	<animation effect="slide" time="250" end="-1890,0">WindowClose</animation>
+		</control>
+        			
+		<control>
+			<id>1</id>
+			<type>image</type>
+                	<posX>700</posX>
+               		<posY>917</posY>
+			<width>43</width>
+			<height>43</height>
+			<keepaspectratio>no</keepaspectratio>
+			<texture>#latestMediaHandler.tvrecordings.scheduled1.channelLogo</texture>
+			<visible>!string.equals(#latestMediaHandler.tvrecordings.scheduled1.title,)</visible>
+                	<animation effect="fade" time="250">WindowOpen</animation>
+                	<animation effect="fade" time="250">WindowClose</animation>
+                	<animation effect="slide" time="250" start="-1890,0">WindowOpen</animation>
+                	<animation effect="slide" time="250" end="-1890,0">WindowClose</animation>
+		</control>
+			
+		<control>
+			<id>1</id>
+			<type>fadelabel</type>
+			<posX>760</posX>
+               		<posY>920</posY>
+			<font>font6</font>
+                	<textcolor>FF666666</textcolor>
+			<label>(#latestMediaHandler.tvrecordings.scheduled1.startDate)</label>
+			<visible>!string.equals(#latestMediaHandler.tvrecordings.scheduled1.title,)</visible>
+			<animation effect="fade" time="250">WindowOpen</animation>
+	      		<animation effect="fade" time="250">WindowClose</animation>
+	      		<animation effect="slide" time="250" start="-1890,0">WindowOpen</animation>
+	      		<animation effect="slide" time="250" end="-1890,0">WindowClose</animation>
+		</control>
+			
+		<control>
+			<id>1</id>
+			<type>fadelabel</type>
+			<posX>760</posX>
+              		<posY>938</posY>
+			<font>font6</font>
+                	<textcolor>FF666666</textcolor>
+			<label>(#latestMediaHandler.tvrecordings.scheduled1.startTime - #latestMediaHandler.tvrecordings.scheduled1.endTime)</label>
+			<visible>!string.equals(#latestMediaHandler.tvrecordings.scheduled1.title,)</visible>
+			<animation effect="fade" time="250">WindowOpen</animation>
+	      		<animation effect="fade" time="250">WindowClose</animation>
+	      		<animation effect="slide" time="250" start="-1890,0">WindowOpen</animation>
+	      		<animation effect="slide" time="250" end="-1890,0">WindowClose</animation>
+		</control>
+		
+		<control Style="InfoValueDetails">
+			<id>1</id>
+			<type>fadelabel</type>
+			<posX>890</posX>
+               		<posY>923</posY>
+			<width>260</width>
+                	<font>font11</font>                	
+			<label>#latestMediaHandler.tvrecordings.scheduled1.title</label>
+			<wrapString> ... </wrapString>
+			<visible>!string.equals(#latestMediaHandler.tvrecordings.scheduled1.title,)</visible>
+			<animation effect="fade" time="250">WindowOpen</animation>
+	      		<animation effect="fade" time="250">WindowClose</animation>
+	      		<animation effect="slide" time="250" start="-1890,0">WindowOpen</animation>
+	      		<animation effect="slide" time="250" end="-1890,0">WindowClose</animation>
+		</control>
+
+		<control>
+			<id>1</id>
+			<type>image</type>
+                	<posX>650</posX>
+               		<posY>962</posY>
+			<height>45</height>
+			<width>516</width>
+			<keepaspectratio>no</keepaspectratio>
+			<texture>scheduled2.png</texture>
+			<visible>!string.equals(#latestMediaHandler.tvrecordings.scheduled2.title,) + !string.equals(#latestMediaHandler.tvrecordings.scheduled3.title,)</visible>
+                	<animation effect="fade" time="250">WindowOpen</animation>
+                	<animation effect="fade" time="250">WindowClose</animation>
+                	<animation effect="slide" time="250" start="-1890,0">WindowOpen</animation>
+                	<animation effect="slide" time="250" end="-1890,0">WindowClose</animation>
+		</control>
+
+		<control>
+			<id>1</id>
+			<type>image</type>
+                	<posX>650</posX>
+               		<posY>964</posY>
+			<height>45</height>
+			<width>516</width>
+			<keepaspectratio>no</keepaspectratio>
+			<texture>scheduled3.png</texture>
+			<visible>!string.equals(#latestMediaHandler.tvrecordings.scheduled1.title,)+!string.equals(#latestMediaHandler.tvrecordings.scheduled2.title,)+string.equals(#latestMediaHandler.tvrecordings.scheduled3.title,)</visible>
+                	<animation effect="fade" time="250">WindowOpen</animation>
+                	<animation effect="fade" time="250">WindowClose</animation>
+                	<animation effect="slide" time="250" start="-1890,0">WindowOpen</animation>
+                	<animation effect="slide" time="250" end="-1890,0">WindowClose</animation>
+			</control>
+
+		<control>
+			<id>1</id>
+			<type>image</type>
+                	<posX>665</posX>
+                	<posY>976</posY>
+			<height>20</height>
+			<width>20</width>
+			<keepaspectratio>yes</keepaspectratio>
+			<texture>tv_is_available.png</texture>
+			<visible>!string.equals(#latestMediaHandler.tvrecordings.scheduled2.title,)</visible>
+                	<animation effect="fade" time="250">WindowOpen</animation>
+                	<animation effect="fade" time="250">WindowClose</animation>
+                	<animation effect="slide" time="250" start="-1890,0">WindowOpen</animation>
+                	<animation effect="slide" time="250" end="-1890,0">WindowClose</animation>
+		</control>
+        
+		<control>
+			<id>1</id>
+			<type>image</type>
+                	<posX>700</posX>
+                	<posY>963</posY>
+			<height>43</height>
+			<width>43</width>
+			<keepaspectratio>no</keepaspectratio>
+			<texture>#latestMediaHandler.tvrecordings.scheduled2.channelLogo</texture>
+			<visible>!string.equals(#latestMediaHandler.tvrecordings.scheduled2.title,)</visible>
+                	<animation effect="fade" time="250">WindowOpen</animation>
+                	<animation effect="fade" time="250">WindowClose</animation>
+                	<animation effect="slide" time="250" start="-1890,0">WindowOpen</animation>
+                	<animation effect="slide" time="250" end="-1890,0">WindowClose</animation>
+		</control>
+        
+		<control>
+			<id>1</id>
+			<type>fadelabel</type>
+			<posX>760</posX>
+               		<posY>968</posY>
+			<font>font6</font>
+                	<textcolor>FF666666</textcolor>
+			<label>(#latestMediaHandler.tvrecordings.scheduled2.startDate)</label>
+			<visible>!string.equals(#latestMediaHandler.tvrecordings.scheduled2.title,)</visible>
+			<animation effect="fade" time="250">WindowOpen</animation>
+	      		<animation effect="fade" time="250">WindowClose</animation>
+	      		<animation effect="slide" time="250" start="-1890,0">WindowOpen</animation>
+	      		<animation effect="slide" time="250" end="-1890,0">WindowClose</animation>
+		</control>
+			
+		<control>
+			<id>1</id>
+			<type>fadelabel</type>
+			<posX>760</posX>
+               		<posY>986</posY>
+			<font>font6</font>
+                	<textcolor>FF666666</textcolor>
+			<label>(#latestMediaHandler.tvrecordings.scheduled2.startTime - #latestMediaHandler.tvrecordings.scheduled2.endTime)</label>
+			<visible>!string.equals(#latestMediaHandler.tvrecordings.scheduled2.title,)</visible>
+			<animation effect="fade" time="250">WindowOpen</animation>
+	      		<animation effect="fade" time="250">WindowClose</animation>
+	      		<animation effect="slide" time="250" start="-1890,0">WindowOpen</animation>
+	      		<animation effect="slide" time="250" end="-1890,0">WindowClose</animation>
+		</control>
+
+		<control Style="InfoValueDetails">
+			<id>1</id>
+			<type>fadelabel</type>
+			<posX>890</posX>
+               		<posY>970</posY>
+			<width>260</width>
+			<font>font11</font>                	
+			<label>#latestMediaHandler.tvrecordings.scheduled2.title</label>
+			<wrapString> ... </wrapString>
+			<visible>!string.equals(#latestMediaHandler.tvrecordings.scheduled2.title,)</visible>
+			<animation effect="fade" time="250">WindowOpen</animation>
+	      		<animation effect="fade" time="250">WindowClose</animation>
+	      		<animation effect="slide" time="250" start="-1890,0">WindowOpen</animation>
+	      		<animation effect="slide" time="250" end="-1890,0">WindowClose</animation>
+		</control>
+
+		<control>
+			<id>1</id>
+			<type>image</type>
+                	<posX>650</posX>
+               		<posY>1010</posY>
+			<height>45</height>
+			<width>516</width>
+                	<keepaspectratio>no</keepaspectratio>
+			<texture>scheduled3.png</texture>
+			<visible>!string.equals(#latestMediaHandler.tvrecordings.scheduled3.title,)</visible>
+                	<animation effect="fade" time="250">WindowOpen</animation>
+                	<animation effect="fade" time="250">WindowClose</animation>
+                	<animation effect="slide" time="250" start="-1890,0">WindowOpen</animation>
+                	<animation effect="slide" time="250" end="-1890,0">WindowClose</animation>
+		</control>
+
+		<control>
+			<id>1</id>
+			<type>image</type>
+                	<posX>665</posX>
+                	<posY>1020</posY>
+			<height>20</height>
+			<width>20</width>
+			<keepaspectratio>yes</keepaspectratio>
+			<texture>tv_is_available.png</texture>
+			<visible>!string.equals(#latestMediaHandler.tvrecordings.scheduled3.title,)</visible>
+                	<animation effect="fade" time="250">WindowOpen</animation>
+                	<animation effect="fade" time="250">WindowClose</animation>
+                	<animation effect="slide" time="250" start="-1890,0">WindowOpen</animation>
+                	<animation effect="slide" time="250" end="-1890,0">WindowClose</animation>
+		</control>			
+
+		<control>
+			<id>1</id>
+			<type>image</type>
+                	<posX>700</posX>
+                	<posY>1009</posY>
+			<height>43</height>
+			<width>43</width>
+			<keepaspectratio>no</keepaspectratio>
+			<texture>#latestMediaHandler.tvrecordings.scheduled3.channelLogo</texture>
+			<visible>!string.equals(#latestMediaHandler.tvrecordings.scheduled3.title,)</visible>
+	               	<animation effect="fade" time="250">WindowOpen</animation>
+                	<animation effect="fade" time="250">WindowClose</animation>
+                	<animation effect="slide" time="250" start="-1890,0">WindowOpen</animation>
+                	<animation effect="slide" time="250" end="-1890,0">WindowClose</animation>
+		</control>
+            
+		<control>
+			<id>1</id>
+			<type>fadelabel</type>
+			<posX>760</posX>
+               		<posY>1013</posY>
+			<font>font6</font>
+                	<textcolor>FF666666</textcolor>
+			<label>(#latestMediaHandler.tvrecordings.scheduled3.startDate)</label>
+			<visible>!string.equals(#latestMediaHandler.tvrecordings.scheduled3.title,)</visible>
+			<animation effect="fade" time="250">WindowOpen</animation>
+	      		<animation effect="fade" time="250">WindowClose</animation>
+	      		<animation effect="slide" time="250" start="-1890,0">WindowOpen</animation>
+	      		<animation effect="slide" time="250" end="-1890,0">WindowClose</animation>
+		</control>
+			
+		<control>
+			<id>1</id>
+			<type>fadelabel</type>
+			<posX>760</posX>
+               		<posY>1031</posY>
+			<font>font6</font>
+                	<textcolor>FF666666</textcolor>
+			<label>(#latestMediaHandler.tvrecordings.scheduled3.startTime - #latestMediaHandler.tvrecordings.scheduled3.endTime)</label>
+			<visible>!string.equals(#latestMediaHandler.tvrecordings.scheduled3.title,)</visible>
+			<animation effect="fade" time="250">WindowOpen</animation>
+	      		<animation effect="fade" time="250">WindowClose</animation>
+	      		<animation effect="slide" time="250" start="-1890,0">WindowOpen</animation>
+	      		<animation effect="slide" time="250" end="-1890,0">WindowClose</animation>
+		</control>
+
+		<control Style="InfoValueDetails">
+			<id>1</id>
+			<type>fadelabel</type>
+			<posX>890</posX>
+               		<posY>1017</posY>
+			<width>260</width>
+                	<font>font11</font>                	
+			<label>#latestMediaHandler.tvrecordings.scheduled3.title</label>
+			<wrapString> ... </wrapString>
+			<visible>!string.equals(#latestMediaHandler.tvrecordings.scheduled3.title,)</visible>
+			<animation effect="fade" time="250">WindowOpen</animation>
+	      		<animation effect="fade" time="250">WindowClose</animation>
+	      		<animation effect="slide" time="250" start="-1890,0">WindowOpen</animation>
+	      		<animation effect="slide" time="250" end="-1890,0">WindowClose</animation>
+			</control>
+
+
+        
+<!-- Scheduled Recordings (show only 2-# active recordings) -->
+        
+		<!--<control>
+			<id>1</id>
+			<type>image</type>
+			<height>24</height>
+			<width>24</width>
+			<texture>tv_is_available.png</texture>
+			<visible>!string.equals(#latestMediaHandler.tvrecordings.scheduled1.title,)+string.equals(#latestMediaHandler.tvrecordings.active3.title,)</visible>
+                	<animation effect="fade" time="250">WindowOpen</animation>
+                	<animation effect="fade" time="250">WindowClose</animation>
+                	<animation effect="slide" time="250" start="-1890,0">WindowOpen</animation>
+                	<animation effect="slide" time="250" end="-1890,0">WindowClose</animation>
+		</control>
+        
+		<control>
+			<id>1</id>
+			<type>image</type>
+			<height>43</height>
+			<width>43</width>
+			<texture>#latestMediaHandler.tvrecordings.scheduled1.channelLogo</texture>
+			<visible>!string.equals(#latestMediaHandler.tvrecordings.scheduled1.title,)+string.equals(#latestMediaHandler.tvrecordings.active3.title,)</visible>
+                	<animation effect="fade" time="250">WindowOpen</animation>
+                	<animation effect="fade" time="250">WindowClose</animation>
+                	<animation effect="slide" time="250" start="-1890,0">WindowOpen</animation>
+                	<animation effect="slide" time="250" end="-1890,0">WindowClose</animation>
+		</control>
+        
+		<control>
+			<id>1</id>
+			<type>image</type>
+			<height>24</height>
+			<width>24</width>
+			<texture>tv_is_available.png</texture>
+			<visible>!string.equals(#latestMediaHandler.tvrecordings.scheduled2.title,)+string.equals(#latestMediaHandler.tvrecordings.active2.title,)</visible>
+                	<animation effect="fade" time="250">WindowOpen</animation>
+                	<animation effect="fade" time="250">WindowClose</animation>
+                	<animation effect="slide" time="250" start="-1890,0">WindowOpen</animation>
+                	<animation effect="slide" time="250" end="-1890,0">WindowClose</animation>
+		</control>
+        
+		<control>
+			<id>1</id>
+			<type>image</type>
+			<height>46</height>
+			<width>46</width>
+			<texture>#latestMediaHandler.tvrecordings.scheduled2.channelLogo</texture>
+			<visible>!string.equals(#latestMediaHandler.tvrecordings.scheduled2.title,)+string.equals(#latestMediaHandler.tvrecordings.active2.title,)</visible>
+                	<animation effect="fade" time="250">WindowOpen</animation>
+                	<animation effect="fade" time="250">WindowClose</animation>
+                	<animation effect="slide" time="250" start="-1890,0">WindowOpen</animation>
+                	<animation effect="slide" time="250" end="-1890,0">WindowClose</animation>
+		</control>
+            
+		<control>
+			<description>group scheduled recordings 2</description>
+			<id>384556</id>
+			<type>group</type>
+			<posX>190</posX>
+			<posY>265</posY>
+			<layout>StackLayout(22, Vertical, true)</layout>
+            
+			<control>
+				<id>1</id>
+				<type>fadelabel</type>
+				<height>24</height>
+				<width>900</width>
+				<label>#latestMediaHandler.tvrecordings.scheduled1.title (#latestMediaHandler.tvrecordings.scheduled1.startDate #latestMediaHandler.tvrecordings.scheduled1.startTime - #latestMediaHandler.tvrecordings.scheduled1.endTime)</label>
+				<wrapString> ... </wrapString>
+				<visible>!string.equals(#latestMediaHandler.tvrecordings.scheduled1.title,)+string.equals(#latestMediaHandler.tvrecordings.active3.title,)</visible>
+			</control>
+            
+			<control>
+				<id>1</id>
+				<type>fadelabel</type>
+				<height>24</height>
+				<width>900</width>
+				<label>#latestMediaHandler.tvrecordings.scheduled2.title (#latestMediaHandler.tvrecordings.scheduled2.startDate #latestMediaHandler.tvrecordings.scheduled2.startTime - #latestMediaHandler.tvrecordings.scheduled2.endTime)</label>
+				<wrapString> ... </wrapString>
+				<visible>!string.equals(#latestMediaHandler.tvrecordings.scheduled2.title,)+string.equals(#latestMediaHandler.tvrecordings.active2.title,)</visible>
+			</control>
+            
+		      		<animation effect="fade" time="250">WindowOpen</animation>
+		      		<animation effect="fade" time="250">WindowClose</animation>
+		      		<animation effect="slide" time="250" start="-1890,0">WindowOpen</animation>
+		      		<animation effect="slide" time="250" end="-1890,0">WindowClose</animation>
+         	  	        <visible>!string.equals(#latestMediaHandler.tvrecordings.active1.title,)+string.equals(#latestMediaHandler.tvrecordings.active2.title,)+!string.equals(#latestMediaHandler.tvrecordings.scheduled1.title#latestMediaHandler.tvrecordings.scheduled2.title#latestMediaHandler.tvrecordings.scheduled3.title,)</visible>
+		</control>-->
+        
+            <!-- Scheduled Recordings (show only 1-# active recordings) -->
+        
+		<!--<control>
+			<id>1</id>
+			<type>image</type>
+			<height>24</height>
+			<width>24</width>
+			<texture>tv_is_available.png</texture>
+			<visible>!string.equals(#latestMediaHandler.tvrecordings.scheduled1.title,)+string.equals(#latestMediaHandler.tvrecordings.active3.title,)</visible>
+                	<animation effect="fade" time="250">WindowOpen</animation>
+                	<animation effect="fade" time="250">WindowClose</animation>
+                	<animation effect="slide" time="250" start="-1890,0">WindowOpen</animation>
+                	<animation effect="slide" time="250" end="-1890,0">WindowClose</animation>
+		</control>
+        
+		<control>
+			<id>1</id>
+			<type>image</type>
+			<height>43</height>
+			<width>43</width>
+			<texture>#latestMediaHandler.tvrecordings.scheduled1.channelLogo</texture>
+			<visible>!string.equals(#latestMediaHandler.tvrecordings.scheduled1.title,)+string.equals(#latestMediaHandler.tvrecordings.active3.title,)</visible>
+                	<animation effect="fade" time="250">WindowOpen</animation>
+                	<animation effect="fade" time="250">WindowClose</animation>
+                	<animation effect="slide" time="250" start="-1890,0">WindowOpen</animation>
+                	<animation effect="slide" time="250" end="-1890,0">WindowClose</animation>
+			</control>
+            
+		<control>
+			<description>group scheduled recordings 1</description>
+			<id>384556</id>
+			<type>group</type>
+			<posX>190</posX>
+			<posY>310</posY>
+			<layout>StackLayout(22, Vertical, true)</layout>
+            
+			<control>
+				<id>1</id>
+				<type>fadelabel</type>
+				<height>24</height>
+				<width>900</width>
+				<label>#latestMediaHandler.tvrecordings.scheduled1.title (#latestMediaHandler.tvrecordings.scheduled1.startDate #latestMediaHandler.tvrecordings.scheduled1.startTime - #latestMediaHandler.tvrecordings.scheduled1.endTime)</label>
+				<wrapString> ... </wrapString>
+				<visible>!string.equals(#latestMediaHandler.tvrecordings.scheduled1.title,)+string.equals(#latestMediaHandler.tvrecordings.active3.title,)</visible>
+			</control>
+            
+		      		<animation effect="fade" time="250">WindowOpen</animation>
+		      		<animation effect="fade" time="250">WindowClose</animation>
+		      		<animation effect="slide" time="250" start="-1890,0">WindowOpen</animation>
+		      		<animation effect="slide" time="250" end="-1890,0">WindowClose</animation>
+         	  	        <visible>!string.equals(#latestMediaHandler.tvrecordings.active2.title,)+string.equals(#latestMediaHandler.tvrecordings.active3.title,)+!string.equals(#latestMediaHandler.tvrecordings.scheduled1.title#latestMediaHandler.tvrecordings.scheduled2.title#latestMediaHandler.tvrecordings.scheduled3.title,)</visible>
+		</control>-->
+        
+	</controls>
+</window>

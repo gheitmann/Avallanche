@@ -1,0 +1,221 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+
+<window>
+	<id>614</id>	
+	<define>#useSelectedFanart:Yes</define>
+	<defaultcontrol>3</defaultcontrol>
+	<allowoverlay>yes</allowoverlay>
+	<controls>
+
+		<!--            :: MAIN DETAILS ::            -->
+		<control>
+      <description>DEFAULT BACKGROUND</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>0</posX>
+      <posY>0</posY>
+      <width>1920</width>
+      <height>1080</height>
+      <texture>background.png</texture>
+      <shouldCache>true</shouldCache>
+    </control>
+	<import>common.fanart.selected.xml</import>
+
+ 
+		<control>
+			<description>Vignette background</description>
+			<type>image</type>
+			<id>0</id>
+			<posX>202</posX>
+			<posY>179</posY>
+			<width>1518</width>
+			<height>872</height>
+			<texture>myfilms_details_bg.png</texture>
+			<animation effect="fade" time="250">WindowOpen</animation>
+	  		<animation effect="fade" time="250">WindowClose</animation>			
+		</control>
+
+		<control>
+			<description>Vignette Panel</description>
+			<type>image</type>
+			<id>0</id>
+			<posX>950</posX>
+			<posY>225</posY>
+			<width>282</width>
+			<height>755</height>
+			<texture>myvideos_panel.png</texture>
+			<animation effect="fade" time="250">WindowOpen</animation>
+	  		<animation effect="fade" time="250">WindowClose</animation>			
+		</control>
+	<control>
+  		<description>Actor Name</description>
+    		<type>fadelabel</type>
+    		<label>#Actor.Name</label>
+    		<id>0</id>
+		<posX>295</posX>
+		<posY>290</posY>
+		<width>690</width>
+		<font>font18</font>    
+	  	<animation effect="fade" time="250">WindowOpen</animation>
+	  	<animation effect="fade" time="250">WindowClose</animation>
+  	</control>
+
+	<control Style="InfoLabelDetails">
+  		<description>Actor Date of Birth</description>
+    		<type>label</type>
+		<label>#(string.rtrim(L(686),':'))</label>
+    		<id>0</id>
+	  	<posX>295</posX>
+    		<posY>369</posY>
+	  	<animation effect="fade" time="250">WindowOpen</animation>
+	  	<animation effect="fade" time="250">WindowClose</animation>
+  	</control>
+
+  	<control Style="InfoValueSmall">
+  		<description>Actor Date of Birth value</description>
+    		<type>label</type>
+    		<label>#Actor.DateOfBirth</label>
+    		<id>0</id>
+		<posX>390</posX>
+    		<posY>369</posY>
+		<width>440</width>
+	  	<animation effect="fade" time="250">WindowOpen</animation>
+	  	<animation effect="fade" time="250">WindowClose</animation>
+  	</control>
+
+  <control Style="InfoValueSmall">
+  	   <description>Actor Place of Birth value</description>
+           <type>fadelabel</type>
+           <label>#Actor.PlaceOfBirth</label>
+    	   <id>0</id>
+	   <posX>295</posX>
+           <posY>401</posY>
+           <width>440</width>
+	   <animation effect="fade" time="250">WindowOpen</animation>
+	   <animation effect="fade" time="250">WindowClose</animation>
+  </control>
+
+
+	<control>
+		<type>group</type>
+		<layout>StackLayout(7, Vertical, true)</layout>
+		<description>group element</description>		
+		<posX>640</posX>
+		<posY>810</posY>
+		
+			<control>
+				<description>Biography</description>
+				<type>checkbutton</type>
+				<id>3</id>
+				<label>1011</label>
+				<onleft>3</onleft>
+				<onright>3</onright>
+				<onup>4</onup>
+				<ondown>4</ondown>
+				<width>280</width>
+    				<height>50</height>
+				<textureFocus>button_rounded-focus.png</textureFocus>
+  				<textureNoFocus>button_rounded-nofocus.png</textureNoFocus>				
+				<textalign>left</textalign>
+				<animation effect="fade" time="250">WindowOpen</animation>
+	  			<animation effect="fade" time="0">WindowClose</animation>							   		
+			</control>
+		
+			<control>
+				<description>Movies</description>
+				<type>checkbutton</type>
+				<id>4</id>
+				<label>342</label>
+				<onleft>24</onleft>
+				<onright>24</onright>
+				<onup>3</onup>
+				<ondown>5</ondown>
+				<textalign>left</textalign>
+				<width>280</width>
+    				<height>50</height>
+		   		<textureFocus>button_rounded-focus.png</textureFocus>
+  				<textureNoFocus>button_rounded-nofocus.png</textureNoFocus>
+				<animation effect="fade" time="250">WindowOpen</animation>
+	  			<animation effect="fade" time="0">WindowClose</animation>					
+			</control>
+	
+		</control>
+
+	<control>
+		<description>Biography value</description>
+		<type>textboxscrollup</type>
+		<id>20</id>
+		<posX>1000</posX>
+		<posY>308</posY>
+		<width>670</width>
+		<height>600</height>
+		<label>#Actor.Biography</label>				
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+	
+	<control>
+		<description>Poster shadow</description>
+		<type>image</type>
+		<id>1</id>
+		<posX>285</posX>
+		<posY>460</posY>
+		<width>380</width>
+		<height>513</height>
+		<texture>list_poster_glow.png</texture>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+	  
+  	<control>
+		<type>image</type>
+		<description>movie poster</description>
+		<id>21</id>
+		<posX>285</posX>
+		<posY>460</posY>
+		<width>330</width>
+		<height>463</height>
+		<texture mask="poster_mask.png">#thumb</texture>
+    		<animation effect="fade" time="250">WindowOpen</animation>
+    		<animation effect="fade" time="250">WindowClose</animation>
+  	</control>
+
+  <control>
+  		<description>Actor Movie Image</description>
+    		<type>image</type>
+    		<id>25</id>
+		<posX>640</posX>
+		<posY>464</posY>
+    		<width>258</width>
+    		<height>335</height>
+    		<keepaspectratio>yes</keepaspectratio>
+    		<texture>#Actor.MovieImage</texture>
+    		<visible>control.isvisible(24)</visible>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+  	</control>
+
+  	
+
+	<control>
+		<description>listcontrol</description>
+		<type>listcontrol</type>
+		<id>24</id>
+		<onleft>4</onleft>
+		<onright>4</onright>
+		<scrollOffset>1</scrollOffset>
+		<posX>972</posX>
+		<posY>331</posY>
+		<width>650</width>
+		<height>700</height>		
+    		<unfocusedAlpha>255</unfocusedAlpha>
+    		<spinPosX>1828</spinPosX>
+    		<spinPosY>1000</spinPosY>
+	  	<animation effect="fade" time="250">WindowOpen</animation>
+	  	<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+	
+
+
+</controls>
+</window>

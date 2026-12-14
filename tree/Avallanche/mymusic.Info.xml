@@ -1,0 +1,920 @@
+<window>
+	<controls>
+
+
+		<control>
+			<type>actiongroup</type>
+			<description>action menu</description>
+			<defaultcontrol>80</defaultcontrol>
+			<onexit>50</onexit>
+			<buttonX>0</buttonX>
+			<buttonY>0</buttonY>
+			<buttonwidth>0</buttonwidth>
+			<buttonheight>0</buttonheight>
+			<textureFocus/>
+			<textureNoFocus/>
+			<width>1920</width>
+			<height>1080</height>
+			<dimColor>00ffffff</dimColor>
+			<control>
+				<type>image</type>
+				<posX>680</posX>
+				<posY>117</posY>
+				<width>1186</width>
+				<height>742</height>
+				<texture>info_bg.png</texture>
+				<visible>Control.HasFocus(80)+!string.equals(#selecteditem,..)</visible>
+				<animation effect="fade" time="250">WindowOpen</animation>
+				<animation effect="fade" time="250">WindowClose</animation>
+				<animation effect="zoom" start="20,100" end="100,100" time="250" reversible="false">WindowOpen</animation>
+				<animation effect="zoom" start="100,100" end="20,100" time="250" reversible="false">WindowClose</animation>
+				<animation effect="zoom" start="20,100" end="100,100" time="450" delay="0" reversible="false">visible</animation>
+				<animation effect="zoom" start="100,100" end="20,100" time="450" delay="0" reversible="false">hidden</animation>				
+				<animation effect="fade" time="300" delay="150">visible</animation>
+				<animation effect="fade" time="250">hidden</animation>	
+			</control>
+
+			<control>
+				<description>default button</description>
+				<type>button</type>
+				<id>80</id>
+				<posX>1200</posX>
+				<posY>335</posY>
+				<width>38</width>
+				<height>39</height>
+				<onright>50</onright>
+				<onleft>50</onleft>
+				<onup>50</onup>
+				<ondown>50</ondown>
+				<textureFocus/>
+				<textureNoFocus/>
+				<font>font12</font>
+			</control>
+
+			<control>
+				<animation effect="fade" time="0">WindowClose</animation>
+				<animation effect="slide" time="450" start="1200,0">visible</animation>
+				<animation effect="fade" time="300">visible</animation>
+				<animation effect="slide" time="0" end="1500,0">hidden</animation>
+				<description>info gfx</description>
+				<type>image</type>
+				<id>0</id>
+				<posX>741</posX>
+				<posY>151</posY>
+				<width>58</width>
+				<height>59</height>
+				<texture>info.png</texture>
+				<visible>Control.HasFocus(80)+!string.equals(#selecteditem,..)</visible>
+			</control>
+
+
+			<control>
+				<description>Header - Artist</description>
+				<type>fadelabel</type>
+				<id>1</id>
+				<posX>835</posX>
+				<posY>154</posY>
+				<width>950</width>
+				<label>#music.albumArtist</label>
+				<font>font20</font>
+				<visible>Control.HasFocus(80)+!string.equals(#selecteditem,..)</visible>
+				<animation effect="fade" time="0">WindowClose</animation>
+				<animation effect="slide" time="450" start="1200,0">visible</animation>
+				<animation effect="fade" time="300">visible</animation>
+				<animation effect="slide" time="0" end="1500,0">hidden</animation>
+			</control>
+			<control>
+            			<id>0</id>
+            			<description>born label</description>
+            			<type>label</type>
+				<visible>Control.HasFocus(80)+!string.equals(#selecteditem,..)</visible>
+				<posX>835</posX>
+				<posY>210</posY>
+				<label>Born:</label>
+				<align>left</align>
+				<font>font12</font>
+				<animation effect="fade" time="0">WindowClose</animation>
+				<animation effect="slide" time="450" start="1200,0">visible</animation>
+				<animation effect="fade" time="300">visible</animation>
+				<animation effect="slide" time="0" end="1500,0">hidden</animation>
+        		</control>
+
+			<control>
+				<description>Header - Album</description>
+				<type>fadelabel</type>
+				<id>1</id>
+				<posX>1000</posX>
+				<posY>210</posY>
+				<width>1500</width>
+				<label>#ArtistInfo.Born</label>
+				<font>font12</font>
+				<visible>Control.HasFocus(80)+!string.equals(#selecteditem,..)</visible>
+				<animation effect="fade" time="0">WindowClose</animation>
+				<animation effect="slide" time="450" start="1200,0">visible</animation>
+				<animation effect="fade" time="300">visible</animation>
+				<animation effect="slide" time="0" end="1500,0">hidden</animation>
+			</control>
+
+					
+			<control>
+            			<id>0</id>
+            			<description>Album Artist label</description>
+            			<type>textboxscrollup</type>
+				<visible>Control.HasFocus(80)+!string.equals(#selecteditem,..)</visible>
+				<posX>835</posX>
+				<posY>260</posY>
+				<width>790</width>
+				<height>538</height>
+				<font>font12</font>
+				<label>#ArtistInfo.Bio</label>
+				<lineSpacing>0.95</lineSpacing>
+				<animation effect="fade" time="0">WindowClose</animation>
+				<animation effect="slide" time="450" start="1200,0">visible</animation>
+				<animation effect="fade" time="300">visible</animation>
+				<animation effect="slide" time="0" end="1500,0">hidden</animation>
+        		</control>
+
+			<control>
+				<description>Cover Art</description>
+				<type>image</type>
+				<id>0</id>
+				<posX>1630</posX>
+				<posY>180</posY>
+				<width>200</width>
+				<height>200</height>
+				<texture flipY="true" diffuse="Thumb_Mask.png" mask="basichome_music_mask.png">#selectedthumb</texture>
+				<visible>Control.HasFocus(80)+!string.equals(#selecteditem,..)</visible>
+				<animation effect="fade" time="0">WindowClose</animation>
+				<animation effect="slide" time="450" start="1200,0">visible</animation>
+				<animation effect="fade" time="300">visible</animation>
+				<animation effect="slide" time="0" end="1500,0">hidden</animation>
+			</control>
+
+			<control>
+				<description>Cover Art</description>
+				<type>image</type>
+				<id>0</id>
+				<posX>1630</posX>
+				<posY>180</posY>
+				<width>200</width>
+				<height>200</height>
+				<texture flipY="true" diffuse="Thumb_Mask.png" mask="basichome_music_mask.png">basichome_music_frame.png</texture>	
+				<visible>Control.HasFocus(80)+!string.equals(#selecteditem,..)+string.equals(#selectedthumb)</visible>
+				<animation effect="fade" time="0">WindowClose</animation>
+				<animation effect="slide" time="450" start="1200,0">visible</animation>
+				<animation effect="fade" time="300">visible</animation>
+				<animation effect="slide" time="0" end="1500,0">hidden</animation>
+			</control>				
+
+			<control Style="InfoLabelDetails">
+				<animation effect="fade" time="0">WindowClose</animation>
+				<animation effect="slide" time="450" start="1200,0">visible</animation>
+				<animation effect="fade" time="300">visible</animation>
+				<animation effect="slide" time="0" end="1500,0">hidden</animation>
+				<description>Artist Year Label</description>
+				<type>label</type>
+				<label>Born</label>
+				<id>0</id>
+				<posX>744</posX>
+				<posY>240</posY>
+				<width>240</width>
+				<align>left</align>
+				<visible>Control.HasFocus(80)+[string.equals(#itemtype,#(L(528)))|string.equals(#itemtype,#(L(133)))]+!string.equals(#selecteditem,..)</visible>
+			</control>
+
+			<control Style="InfoValueDetails">
+				<animation effect="fade" time="0">WindowClose</animation>
+				<animation effect="slide" time="450" start="1200,0">visible</animation>
+				<animation effect="fade" time="300">visible</animation>
+				<animation effect="slide" time="0" end="1500,0">hidden</animation>
+				<description>Artist Year Value</description>
+				<type>label</type>
+				<label>#(iif(eq(#ArtistInfo.Born, ''), '-', '#ArtistInfo.Born'))</label>
+				<id>0</id>
+				<posX>968</posX>
+				<posY>238</posY>
+				<width>540</width>
+				<align>left</align>
+				<font>font14</font>
+				<visible>Control.HasFocus(80)+[string.equals(#itemtype,#(L(528)))|string.equals(#itemtype,#(L(133)))]+!string.equals(#selecteditem,..)</visible>
+			</control>
+
+			<control Style="InfoLabelDetails">
+				<animation effect="fade" time="0">WindowClose</animation>
+				<animation effect="slide" time="450" start="1200,0">visible</animation>
+				<animation effect="fade" time="300">visible</animation>
+				<animation effect="slide" time="0" end="1500,0">hidden</animation>
+				<description>Album Year Label</description>
+				<type>label</type>
+				<label>Release date</label>
+				<id>0</id>
+				<posX>744</posX>
+				<posY>240</posY>
+				<width>240</width>
+				<align>left</align>
+				<visible>Control.HasFocus(80)+string.equals(#itemtype,#(L(132)))+!string.equals(#selecteditem,..)</visible>
+			</control>
+
+			<control Style="InfoValueDetails">
+				<animation effect="fade" time="0">WindowClose</animation>
+				<animation effect="slide" time="450" start="1200,0">visible</animation>
+				<animation effect="fade" time="300">visible</animation>
+				<animation effect="slide" time="0" end="1500,0">hidden</animation>
+				<description>Album Year Value</description>
+				<type>label</type>
+				<label>#(iif(eq(#AlbumInfo.Year, ''), '-', '#AlbumInfo.Year'))</label>
+				<id>0</id>
+				<posX>968</posX>
+				<posY>238</posY>
+				<width>540</width>
+				<align>left</align>
+				<font>font14</font>
+				<visible>Control.HasFocus(80)+string.equals(#itemtype,#(L(132)))+!string.equals(#selecteditem,..)</visible>
+			</control>	
+
+			<control Style="InfoLabelDetails">
+				<animation effect="fade" time="0">WindowClose</animation>
+				<animation effect="slide" time="450" start="1200,0">visible</animation>
+				<animation effect="fade" time="300">visible</animation>
+				<animation effect="slide" time="0" end="1500,0">hidden</animation>
+				<description>Music Year Label</description>
+				<type>label</type>
+				<label>Release date</label>
+				<id>0</id>
+				<posX>744</posX>
+				<posY>240</posY>
+				<width>240</width>
+				<align>left</align>
+				<visible>Control.HasFocus(80)+string.equals(#itemtype,#(L(1052)))+!string.equals(#selecteditem,..)</visible>
+			</control>
+
+			<control Style="InfoValueDetails">
+				<animation effect="fade" time="0">WindowClose</animation>
+				<animation effect="slide" time="450" start="1200,0">visible</animation>
+				<animation effect="fade" time="300">visible</animation>
+				<animation effect="slide" time="0" end="1500,0">hidden</animation>
+				<description>Music Year Value</description>
+				<type>label</type>
+				<label>#(iif(eq(#music.year, ''), '-', '#music.year'))</label>
+				<id>0</id>
+				<posX>968</posX>
+				<posY>238</posY>
+				<width>540</width>
+				<align>left</align>
+				<font>font14</font>
+				<visible>Control.HasFocus(80)+string.equals(#itemtype,#(L(1052)))+!string.equals(#selecteditem,..)</visible>
+			</control>			
+
+			<control Style="InfoLabelDetails">
+				<animation effect="fade" time="0">WindowClose</animation>
+				<animation effect="slide" time="450" start="1200,0">visible</animation>
+				<animation effect="fade" time="300">visible</animation>
+				<animation effect="slide" time="0" end="1500,0">hidden</animation>
+				<description>Artist Genre Label</description>
+				<type>label</type>
+				<label>Genre</label>
+				<id>0</id>
+				<posX>744</posX>
+				<posY>280</posY>
+				<width>240</width>
+				<align>left</align>
+				<visible>Control.HasFocus(80)+[string.equals(#itemtype,#(L(528)))|string.equals(#itemtype,#(L(133)))]+!string.equals(#selecteditem,..)</visible>
+			</control>
+
+			<control Style="InfoValueDetails">
+				<animation effect="fade" time="0">WindowClose</animation>
+				<animation effect="slide" time="450" start="1200,0">visible</animation>
+				<animation effect="fade" time="300">visible</animation>
+				<animation effect="slide" time="0" end="1500,0">hidden</animation>
+				<description>Artist Genre Value</description>
+				<type>label</type>
+				<label>#(iif(eq(#ArtistInfo.Genres, ''), '-', '#ArtistInfo.Genres'))</label>
+				<id>0</id>
+				<posX>968</posX>
+				<posY>278</posY>
+				<width>540</width>
+				<align>left</align>
+				<font>font14</font>
+				<visible>Control.HasFocus(80)+[string.equals(#itemtype,#(L(528)))|string.equals(#itemtype,#(L(133)))]+!string.equals(#selecteditem,..)</visible>
+			</control>
+
+			<control Style="InfoLabelDetails">
+				<animation effect="fade" time="0">WindowClose</animation>
+				<animation effect="slide" time="450" start="1200,0">visible</animation>
+				<animation effect="fade" time="300">visible</animation>
+				<animation effect="slide" time="0" end="1500,0">hidden</animation>
+				<description>Album Genre Label</description>
+				<type>label</type>
+				<label>Genre</label>
+				<id>0</id>
+				<posX>744</posX>
+				<posY>280</posY>
+				<width>240</width>
+				<align>left</align>
+				<visible>Control.HasFocus(80)+string.equals(#itemtype,#(L(132)))+!string.equals(#selecteditem,..)</visible>
+			</control>
+
+			<control Style="InfoValueDetails">
+				<animation effect="fade" time="0">WindowClose</animation>
+				<animation effect="slide" time="450" start="1200,0">visible</animation>
+				<animation effect="fade" time="300">visible</animation>
+				<animation effect="slide" time="0" end="1500,0">hidden</animation>
+				<description>Album Genre Value</description>
+				<type>label</type>
+				<label>#(iif(eq(#AlbumInfo.Genre, ''), '-', '#AlbumInfo.Genre'))</label>
+				<id>0</id>
+				<posX>968</posX>
+				<posY>278</posY>
+				<width>540</width>
+				<align>left</align>
+				<font>font14</font>
+				<visible>Control.HasFocus(80)+string.equals(#itemtype,#(L(132)))+!string.equals(#selecteditem,..)+string.equals(#AlbumInfo.Genre)</visible>
+			</control>			
+			
+			<control Style="InfoValueDetails">
+				<animation effect="fade" time="0">WindowClose</animation>
+				<animation effect="slide" time="450" start="1200,0">visible</animation>
+				<animation effect="fade" time="300">visible</animation>
+				<animation effect="slide" time="0" end="1500,0">hidden</animation>
+				<description>Album Genre Value</description>
+				<type>label</type>
+				<label>#(iif(eq(#ArtistInfo.Genres, ''), '-', '#ArtistInfo.Genres'))</label>
+				<id>0</id>
+				<posX>968</posX>
+				<posY>278</posY>
+				<width>540</width>
+				<align>left</align>
+				<font>font14</font>
+				<visible>Control.HasFocus(80)+string.equals(#itemtype,#(L(132)))+!string.equals(#selecteditem,..)+!string.equals(#AlbumInfo.Genre)</visible>
+			</control>					
+
+			<control Style="InfoLabelDetails">
+				<animation effect="fade" time="0">WindowClose</animation>
+				<animation effect="slide" time="450" start="1200,0">visible</animation>
+				<animation effect="fade" time="300">visible</animation>
+				<animation effect="slide" time="0" end="1500,0">hidden</animation>
+				<description>Album Genre Label</description>
+				<type>label</type>
+				<label>Genre</label>
+				<id>0</id>
+				<posX>744</posX>
+				<posY>280</posY>
+				<width>240</width>
+				<align>left</align>
+				<visible>Control.HasFocus(80)+string.equals(#itemtype,#(L(1052)))+!string.equals(#selecteditem,..)</visible>
+			</control>
+
+			<control Style="InfoValueDetails">
+				<animation effect="fade" time="0">WindowClose</animation>
+				<animation effect="slide" time="450" start="1200,0">visible</animation>
+				<animation effect="fade" time="300">visible</animation>
+				<animation effect="slide" time="0" end="1500,0">hidden</animation>
+				<description>Album Genre Value</description>
+				<type>label</type>
+				<label>#(iif(eq(#music.genre, ''), '-', '#music.genre'))</label>
+				<id>0</id>
+				<posX>968</posX>
+				<posY>278</posY>
+				<width>540</width>
+				<align>left</align>
+				<font>font14</font>
+				<visible>Control.HasFocus(80)+string.equals(#itemtype,#(L(1052)))+!string.equals(#selecteditem,..)+!string.equals(#selecteditem,..)</visible>
+			</control>				
+
+			<control Style="InfoLabelDetails">
+				<animation effect="fade" time="0">WindowClose</animation>
+				<animation effect="slide" time="450" start="1200,0">visible</animation>
+				<animation effect="fade" time="300">visible</animation>
+				<animation effect="slide" time="0" end="1500,0">hidden</animation>
+				<description>Artist Style Label</description>
+				<type>label</type>
+				<label>Style</label>
+				<id>0</id>
+				<posX>744</posX>
+				<posY>320</posY>
+				<width>240</width>
+				<align>left</align>
+				<visible>Control.HasFocus(80)+[string.equals(#itemtype,#(L(528)))|string.equals(#itemtype,#(L(133)))]+!string.equals(#selecteditem,..)</visible>
+			</control>
+
+			<control Style="InfoValueDetails">
+				<animation effect="fade" time="0">WindowClose</animation>
+				<animation effect="slide" time="450" start="1200,0">visible</animation>
+				<animation effect="fade" time="300">visible</animation>
+				<animation effect="slide" time="0" end="1500,0">hidden</animation>
+				<description>Artist Style Value</description>
+				<type>fadelabel</type>
+				<label>#(iif(eq(#ArtistInfo.Styles, ''), '-', '#ArtistInfo.Styles'))</label>
+				<id>0</id>
+				<posX>968</posX>
+				<posY>318</posY>
+				<width>540</width>
+				<align>left</align>
+				<font>font14</font>
+				<visible>Control.HasFocus(80)+[string.equals(#itemtype,#(L(528)))|string.equals(#itemtype,#(L(133)))]+!string.equals(#selecteditem,..)</visible>
+			</control>
+
+			<control Style="InfoLabelDetails">
+				<animation effect="fade" time="0">WindowClose</animation>
+				<animation effect="slide" time="450" start="1200,0">visible</animation>
+				<animation effect="fade" time="300">visible</animation>
+				<animation effect="slide" time="0" end="1500,0">hidden</animation>
+				<description>Album Style Label</description>
+				<type>label</type>
+				<label>Style</label>
+				<id>0</id>
+				<posX>744</posX>
+				<posY>320</posY>
+				<width>240</width>
+				<align>left</align>
+				<visible>Control.HasFocus(80)+string.equals(#itemtype,#(L(132)))+!string.equals(#selecteditem,..)</visible>
+			</control>
+
+			<control Style="InfoValueDetails">
+				<animation effect="fade" time="0">WindowClose</animation>
+				<animation effect="slide" time="450" start="1200,0">visible</animation>
+				<animation effect="fade" time="300">visible</animation>
+				<animation effect="slide" time="0" end="1500,0">hidden</animation>
+				<description>Album Style Value</description>
+				<type>fadelabel</type>
+				<label>#(iif(eq(#AlbumInfo.Styles, ''), '-', '#AlbumInfo.Styles'))</label>
+				<id>0</id>
+				<posX>968</posX>
+				<posY>318</posY>
+				<width>540</width>
+				<align>left</align>
+				<font>font14</font>
+				<visible>Control.HasFocus(80)+string.equals(#itemtype,#(L(132)))+!string.equals(#selecteditem,..)</visible>
+			</control>			
+
+			<control Style="InfoLabelDetails">
+				<animation effect="fade" time="0">WindowClose</animation>
+				<animation effect="slide" time="450" start="1200,0">visible</animation>
+				<animation effect="fade" time="300">visible</animation>
+				<animation effect="slide" time="0" end="1500,0">hidden</animation>
+				<description>Song Duration Label</description>
+				<type>label</type>
+				<label>Duration</label>
+				<id>0</id>
+				<posX>744</posX>
+				<posY>320</posY>
+				<width>240</width>
+				<align>left</align>
+				<visible>Control.HasFocus(80)+string.equals(#itemtype,#(L(1052)))+!string.equals(#selecteditem,..)</visible>
+			</control>
+
+			<control Style="InfoValueDetails">
+				<animation effect="fade" time="0">WindowClose</animation>
+				<animation effect="slide" time="450" start="1200,0">visible</animation>
+				<animation effect="fade" time="300">visible</animation>
+				<animation effect="slide" time="0" end="1500,0">hidden</animation>
+				<description>Song Style Value</description>
+				<type>fadelabel</type>
+				<label>#(iif(eq(#music.duration, ''), '-', '#music.duration'))</label>
+				<id>0</id>
+				<posX>968</posX>
+				<posY>318</posY>
+				<width>540</width>
+				<align>left</align>
+				<font>font14</font>
+				<visible>Control.HasFocus(80)+string.equals(#itemtype,#(L(1052)))+!string.equals(#selecteditem,..)</visible>
+			</control>		
+
+			<control Style="InfoLabelDetails">
+				<animation effect="fade" time="0">WindowClose</animation>
+				<animation effect="slide" time="450" start="1200,0">visible</animation>
+				<animation effect="fade" time="300">visible</animation>
+				<animation effect="slide" time="0" end="1500,0">hidden</animation>
+				<description>Artist Tones Label</description>
+				<type>label</type>
+				<label>Tone</label>
+				<id>0</id>
+				<posX>744</posX>
+				<posY>360</posY>
+				<width>240</width>
+				<align>left</align>
+				<visible>Control.HasFocus(80)+[string.equals(#itemtype,#(L(528)))|string.equals(#itemtype,#(L(133)))]+!string.equals(#selecteditem,..)</visible>
+			</control>
+
+			<control Style="InfoValueDetails">
+				<animation effect="fade" time="0">WindowClose</animation>
+				<animation effect="slide" time="450" start="1200,0">visible</animation>
+				<animation effect="fade" time="300">visible</animation>
+				<animation effect="slide" time="0" end="1500,0">hidden</animation>
+				<description>Artist Tones Value</description>
+				<type>fadelabel</type>
+				<label>#(iif(eq(#ArtistInfo.Tones, ''), '-', '#ArtistInfo.Tones'))</label>
+				<id>0</id>
+				<posX>968</posX>
+				<posY>358</posY>
+				<width>540</width>
+				<align>left</align>
+				<font>font14</font>
+				<visible>Control.HasFocus(80)+[string.equals(#itemtype,#(L(528)))|string.equals(#itemtype,#(L(133)))]+!string.equals(#selecteditem,..)</visible>
+			</control>
+
+			<control Style="InfoLabelDetails">
+				<animation effect="fade" time="0">WindowClose</animation>
+				<animation effect="slide" time="450" start="1200,0">visible</animation>
+				<animation effect="fade" time="300">visible</animation>
+				<animation effect="slide" time="0" end="1500,0">hidden</animation>
+				<description>Album Tones Label</description>
+				<type>label</type>
+				<label>Tone</label>
+				<id>0</id>
+				<posX>744</posX>
+				<posY>360</posY>
+				<width>240</width>
+				<align>left</align>
+				<visible>Control.HasFocus(80)+string.equals(#itemtype,#(L(132)))+!string.equals(#selecteditem,..)</visible>
+			</control>
+
+			<control Style="InfoValueDetails">
+				<animation effect="fade" time="0">WindowClose</animation>
+				<animation effect="slide" time="450" start="1200,0">visible</animation>
+				<animation effect="fade" time="300">visible</animation>
+				<animation effect="slide" time="0" end="1500,0">hidden</animation>
+				<description>Album Tones Value</description>
+				<type>fadelabel</type>
+				<label>#(iif(eq(#AlbumInfo.Tones, ''), '-', '#AlbumInfo.Tones'))</label>
+				<id>0</id>
+				<posX>968</posX>
+				<posY>358</posY>
+				<width>540</width>
+				<align>left</align>
+				<font>font14</font>
+				<visible>Control.HasFocus(80)+string.equals(#itemtype,#(L(132)))+!string.equals(#selecteditem,..)</visible>
+			</control>		
+
+			<control Style="InfoLabelDetails">
+				<animation effect="fade" time="0">WindowClose</animation>
+				<animation effect="slide" time="450" start="1200,0">visible</animation>
+				<animation effect="fade" time="300">visible</animation>
+				<animation effect="slide" time="0" end="1500,0">hidden</animation>
+				<description>Song Composer Label</description>
+				<type>label</type>
+				<label>Composer</label>
+				<id>0</id>
+				<posX>744</posX>
+				<posY>360</posY>
+				<width>240</width>
+				<align>left</align>
+				<visible>Control.HasFocus(80)+string.equals(#itemtype,#(L(1052)))+!string.equals(#selecteditem,..)</visible>
+			</control>
+
+			<control Style="InfoValueDetails">
+				<animation effect="fade" time="0">WindowClose</animation>
+				<animation effect="slide" time="450" start="1200,0">visible</animation>
+				<animation effect="fade" time="300">visible</animation>
+				<animation effect="slide" time="0" end="1500,0">hidden</animation>
+				<description>Song Composer Value</description>
+				<type>fadelabel</type>
+				<label>#(iif(eq(#music.composer, ''), '-', '#music.composer'))</label>
+				<id>0</id>
+				<posX>968</posX>
+				<posY>358</posY>
+				<width>540</width>
+				<align>left</align>
+				<font>font14</font>
+				<visible>Control.HasFocus(80)+string.equals(#itemtype,#(L(1052)))+!string.equals(#selecteditem,..)</visible>
+			</control>			
+
+			<control Style="InfoLabelDetails">
+				<animation effect="fade" time="0">WindowClose</animation>
+				<animation effect="slide" time="450" start="1200,0">visible</animation>
+				<animation effect="fade" time="300">visible</animation>
+				<animation effect="slide" time="0" end="1500,0">hidden</animation>
+				<description>Song Conductor Label</description>
+				<type>label</type>
+				<label>Conductor</label>
+				<id>0</id>
+				<posX>744</posX>
+				<posY>400</posY>
+				<width>240</width>
+				<align>left</align>
+				<visible>Control.HasFocus(80)+string.equals(#itemtype,#(L(1052)))+!string.equals(#selecteditem,..)</visible>
+			</control>
+
+			<control Style="InfoValueDetails">
+				<animation effect="fade" time="0">WindowClose</animation>
+				<animation effect="slide" time="450" start="1200,0">visible</animation>
+				<animation effect="fade" time="300">visible</animation>
+				<animation effect="slide" time="0" end="1500,0">hidden</animation>
+				<description>Song Conductor Value</description>
+				<type>fadelabel</type>
+				<label>#(iif(eq(#music.conductor, ''), '-', '#music.conductor'))</label>
+				<id>0</id>
+				<posX>968</posX>
+				<posY>398</posY>
+				<width>540</width>
+				<align>left</align>
+				<font>font14</font>
+				<visible>Control.HasFocus(80)+string.equals(#itemtype,#(L(1052)))+!string.equals(#selecteditem,..)</visible>
+			</control>	
+
+
+
+			<control Style="InfoValueDetails">
+				<animation effect="fade" time="0">WindowClose</animation>
+				<animation effect="slide" time="450" start="1200,0">visible</animation>
+				<animation effect="fade" time="300">visible</animation>
+				<animation effect="slide" time="0" end="1500,0">hidden</animation>
+				<type>textboxscrollup</type>
+				<description>Artist Summary (list)</description>
+				<id>1025</id>
+				<posX>744</posX>
+				<posY>462</posY>
+				<width>1060</width>
+				<height>340</height>
+				<font>font12</font>
+				<label>#ArtistInfo.Bio</label>
+				<seperator>---------------------------------------------------------------------------------------------------------</seperator>
+				<onleft>1026</onleft>
+				<onright>1026</onright>
+				<onup>1026</onup>
+				<ondown>1026</ondown>
+				<visible>Control.HasFocus(80)+[string.equals(#itemtype,#(L(528)))|string.equals(#itemtype,#(L(133)))]+!string.equals(#selecteditem,..)</visible>
+			</control>
+
+			<control Style="InfoValueDetails">
+				<animation effect="fade" time="0">WindowClose</animation>
+				<animation effect="slide" time="450" start="1200,0">visible</animation>
+				<animation effect="fade" time="300">visible</animation>
+				<animation effect="slide" time="0" end="1500,0">hidden</animation>
+				<type>textboxscrollup</type>
+				<description>Album Summary (list) - Album Comment Exists</description>
+				<id>0</id>
+				<posX>744</posX>
+				<posY>462</posY>
+				<width>1060</width>
+				<height>240</height>
+				<font>font12</font>
+				<label>#AlbumInfo.Review</label>
+				<seperator>---------------------------------------------------------------------------------------------------------</seperator>
+				<onleft>1026</onleft>
+				<onright>1026</onright>
+				<onup>1026</onup>
+				<ondown>1026</ondown>
+				<visible>Control.HasFocus(80)+string.equals(#itemtype,#(L(132)))+!string.equals(#selecteditem,..)+string.equals(#AlbumInfo.Review)</visible>
+			</control>
+
+			<control Style="InfoValueDetails">
+				<animation effect="fade" time="0">WindowClose</animation>
+				<animation effect="slide" time="450" start="1200,0">visible</animation>
+				<animation effect="fade" time="300">visible</animation>
+				<animation effect="slide" time="0" end="1500,0">hidden</animation>
+				<type>textboxscrollup</type>
+				<description>Album Summary (list) - No Album Comment Exists, Use Artist Comment</description>
+				<id>0</id>
+				<posX>744</posX>
+				<posY>462</posY>
+				<width>1060</width>
+				<height>240</height>
+				<font>font12</font>
+				<label>#ArtistInfo.Bio</label>
+				<seperator>---------------------------------------------------------------------------------------------------------</seperator>
+				<onleft>1026</onleft>
+				<onright>1026</onright>
+				<onup>1026</onup>
+				<ondown>1026</ondown>
+				<visible>Control.HasFocus(80)+string.equals(#itemtype,#(L(132)))+!string.equals(#selecteditem,..)+!string.equals(#AlbumInfo.Review)</visible>
+			</control>			
+
+			<control Style="InfoValueDetails">
+				<animation effect="fade" time="0">WindowClose</animation>
+				<animation effect="slide" time="450" start="1200,0">visible</animation>
+				<animation effect="fade" time="300">visible</animation>
+				<animation effect="slide" time="0" end="1500,0">hidden</animation>
+				<type>textboxscrollup</type>
+				<description>Song Summary (list) - Song Comment Exists</description>
+				<id>0</id>
+				<posX>744</posX>
+				<posY>462</posY>
+				<width>1060</width>
+				<height>240</height>
+				<font>font12</font>
+				<label>#music.comment</label>
+				<seperator>---------------------------------------------------------------------------------------------------------</seperator>
+				<onleft>1026</onleft>
+				<onright>1026</onright>
+				<onup>1026</onup>
+				<ondown>1026</ondown>
+				<visible>Control.HasFocus(80)+string.equals(#itemtype,#(L(1052)))+!string.equals(#selecteditem,..)+string.equals(#music.comment)</visible>
+			</control>	
+
+			<control Style="InfoValueDetails">
+				<animation effect="fade" time="0">WindowClose</animation>
+				<animation effect="slide" time="450" start="1200,0">visible</animation>
+				<animation effect="fade" time="300">visible</animation>
+				<animation effect="slide" time="0" end="1500,0">hidden</animation>
+				<type>textboxscrollup</type>
+				<description>Song Summary (list) - No Song Comment Exists, Album Comment Exixts</description>
+				<id>0</id>
+				<posX>744</posX>
+				<posY>462</posY>
+				<width>1060</width>
+				<height>240</height>
+				<font>font12</font>
+				<label>#AlbumInfo.Review</label>
+				<seperator>---------------------------------------------------------------------------------------------------------</seperator>
+				<onleft>1026</onleft>
+				<onright>1026</onright>
+				<onup>1026</onup>
+				<ondown>1026</ondown>
+				<visible>Control.HasFocus(80)+string.equals(#itemtype,#(L(1052)))+!string.equals(#selecteditem,..)+!string.equals(#music.comment)+string.equals(#AlbumInfo.Review)</visible>
+			</control>	
+
+			<control Style="InfoValueDetails">
+				<animation effect="fade" time="0">WindowClose</animation>
+				<animation effect="slide" time="450" start="1200,0">visible</animation>
+				<animation effect="fade" time="300">visible</animation>
+				<animation effect="slide" time="0" end="1500,0">hidden</animation>
+				<type>textboxscrollup</type>
+				<description>Song Summary (list) - No Song Comment Exists, No Album Comment Exixts, Use Artist Comment</description>
+				<id>0</id>
+				<posX>744</posX>
+				<posY>462</posY>
+				<width>1060</width>
+				<height>240</height>
+				<font>font12</font>
+				<label>#ArtistInfo.Bio</label>
+				<seperator>---------------------------------------------------------------------------------------------------------</seperator>
+				<onleft>1026</onleft>
+				<onright>1026</onright>
+				<onup>1026</onup>
+				<ondown>1026</ondown>
+				<visible>Control.HasFocus(80)+string.equals(#itemtype,#(L(1052)))+!string.equals(#selecteditem,..)+!string.equals(#music.comment)+!string.equals(#AlbumInfo.Review)</visible>
+			</control>			
+
+
+
+			<control>
+				<animation effect="fade" time="0">WindowClose</animation>
+				<animation effect="slide" time="450" start="1200,0">visible</animation>
+				<animation effect="fade" time="300">visible</animation>
+				<animation effect="slide" time="0" end="1500,0">hidden</animation>
+				<description>frame</description>
+				<type>image</type>
+				<id>0</id>
+				<posX>743</posX>
+				<posY>748</posY>
+				<width>1041</width>
+				<height>73</height>
+				<texture>movie_detail_frame.png</texture>
+				<visible>Control.HasFocus(80)+[string.equals(#itemtype,#(L(132)))|string.equals(#itemtype,#(L(1052)))]+!string.equals(#selecteditem,..)</visible>
+			</control>
+
+			<control>
+				<type>imagelist</type>
+				<id>0</id>
+				<posX>842</posX>
+				<posY>769</posY>
+				<width>315</width>
+				<height>27</height>
+				<textureWidth>32</textureWidth>
+				<textureHeight>27</textureHeight>
+				<subitems>
+					<subitem>starblue.png</subitem>
+					<subitem>starwhite.png</subitem>
+				</subitems>
+				<orientation>horizontal</orientation>
+				<align>left</align>
+				<imagesToDraw>10</imagesToDraw>
+				<percentage>#AlbumInfo.Rating</percentage>
+				<visible>Control.HasFocus(80)+string.equals(#itemtype,#(L(132)))+!string.equals(#selecteditem,..)</visible>
+				<animation effect="fade" time="0">WindowClose</animation>
+				<animation effect="slide" time="450" start="1200,0">visible</animation>
+				<animation effect="fade" time="300">visible</animation>
+				<animation effect="slide" time="0" end="1500,0">hidden</animation>
+			</control>		
+
+			<control>
+				<description>Score</description>
+				<type>label</type>
+				<label>#AlbumInfo.Rating</label>
+				<id>0</id>
+				<posX>1222</posX>
+				<posY>764</posY>
+				<width>185</width>
+				<align>right</align>
+				<font>font14</font>
+				<visible>Control.HasFocus(80)+string.equals(#itemtype,#(L(132)))+!string.equals(#selecteditem,..)</visible>
+				<animation effect="fade" time="0">WindowClose</animation>
+				<animation effect="slide" time="450" start="1200,0">visible</animation>
+				<animation effect="fade" time="300">visible</animation>
+				<animation effect="slide" time="0" end="1500,0">hidden</animation>
+			</control>	
+
+			<control>
+				<type>imagelist</type>
+				<id>0</id>
+				<posX>842</posX>
+				<posY>769</posY>
+				<width>315</width>
+				<height>27</height>
+				<textureWidth>32</textureWidth>
+				<textureHeight>27</textureHeight>
+				<subitems>
+					<subitem>starblue.png</subitem>
+					<subitem>starwhite.png</subitem>
+				</subitems>
+				<orientation>horizontal</orientation>
+				<align>left</align>
+				<imagesToDraw>10</imagesToDraw>
+				<percentage>#music.rating</percentage>
+				<visible>Control.HasFocus(80)+string.equals(#itemtype,#(L(1052)))+!string.equals(#selecteditem,..)</visible>
+				<animation effect="fade" time="0">WindowClose</animation>
+				<animation effect="slide" time="450" start="1200,0">visible</animation>
+				<animation effect="fade" time="300">visible</animation>
+				<animation effect="slide" time="0" end="1500,0">hidden</animation>
+			</control>			
+
+			<control>
+				<description>Score</description>
+				<type>label</type>
+				<label>#music.rating</label>
+				<id>0</id>
+				<posX>1222</posX>
+				<posY>764</posY>
+				<width>185</width>
+				<align>right</align>
+				<font>font14</font>
+				<visible>Control.HasFocus(80)+string.equals(#itemtype,#(L(1052)))+!string.equals(#selecteditem,..)</visible>
+				<animation effect="fade" time="0">WindowClose</animation>
+				<animation effect="slide" time="450" start="1200,0">visible</animation>
+				<animation effect="fade" time="300">visible</animation>
+				<animation effect="slide" time="0" end="1500,0">hidden</animation>
+			</control>
+
+			<!--            :: MEDIAINFO ::            -->
+			<control>
+				<description>File Type</description>
+				<type>label</type>
+				<label>#music.filetype</label> 
+				<align>left</align>
+				<posX>1270</posX>
+				<posY>765</posY>
+				<width>100</width>
+				<font>font14</font> 
+				<visible>Control.HasFocus(80)+string.contains(#music.filetype)+string.equals(#itemtype,#(L(1052)))+!string.equals(#selecteditem,..)</visible>              
+				<animation effect="fade" time="0">WindowClose</animation>
+				<animation effect="slide" time="450" start="1200,0">visible</animation>
+				<animation effect="fade" time="300">visible</animation>
+				<animation effect="slide" time="0" end="1500,0">hidden</animation>
+			</control> 
+
+			<control>
+				<description>Channels</description>
+				<type>label</type>
+				<label>#music.channels.0</label> 
+				<align>left</align>
+				<posX>1390</posX>
+				<posY>765</posY>
+				<width>80</width>
+				<font>font14</font> 
+				<visible>Control.HasFocus(80)+string.contains(#music.channels)+string.equals(#itemtype,#(L(1052)))+!string.equals(#selecteditem,..)</visible>              
+				<animation effect="fade" time="0">WindowClose</animation>
+				<animation effect="slide" time="450" start="1200,0">visible</animation>
+				<animation effect="fade" time="300">visible</animation>
+				<animation effect="slide" time="0" end="1500,0">hidden</animation>
+			</control>		
+
+			<control>
+				<description>Bitrate</description>
+				<id>1005</id>
+				<type>label</type>
+				<label>#music.bitRate kbps</label> 
+				<align>left</align>
+				<posX>1490</posX>
+				<posY>765</posY>
+				<width>150</width>
+				<font>font14</font> 
+				<visible>Control.HasFocus(80)+string.contains(#music.bitRate)+string.equals(#itemtype,#(L(1052)))+!string.equals(#selecteditem,..)</visible>              
+				<animation effect="fade" time="0">WindowClose</animation>
+				<animation effect="slide" time="450" start="1200,0">visible</animation>
+				<animation effect="fade" time="300">visible</animation>
+				<animation effect="slide" time="0" end="1500,0">hidden</animation>
+			</control> 
+
+			<control>
+				<description>Sample Rate</description>
+				<id>0</id>
+				<type>label</type>
+				<label>#(string.format('{0:#,.0}', cint(#music.samplerate))) kHz</label>
+				<align>left</align>
+				<posX>1660</posX>
+				<posY>765</posY>
+				<width>130</width>
+				<font>font14</font> 
+				<visible>Control.HasFocus(80)+string.contains(#music.samplerate)+string.equals(#itemtype,#(L(1052)))+!string.equals(#selecteditem,..)</visible> 
+				<animation effect="fade" time="0">WindowClose</animation>
+				<animation effect="slide" time="450" start="1200,0">visible</animation>
+				<animation effect="fade" time="300">visible</animation>
+				<animation effect="slide" time="0" end="1500,0">hidden</animation>
+			</control> 			
+
+		</control>
+
+	</controls>
+
+</window>

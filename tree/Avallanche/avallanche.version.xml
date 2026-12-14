@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+	<!--
+Avallanche Version 0.1.0.0
+-->
+	<controls>
+		<control>
+			<type>label</type>
+			<posX>1832</posX>
+			<posY>880</posY>
+			<align>right</align>
+			<font>font12</font>
+			<label>Avallanche v1.6.0.9</label>
+			<animation effect="fade" start="0" end="100" time="300" delay="350">WindowOpen</animation>
+			<animation effect="fade" start="100" end="0" time="0" delay="0">WindowClose</animation>
+			<animation effect="fade" start="0" end="100" time="300" delay="250" reversible="false">visible</animation>
+		</control>
+	</controls>
+</window>

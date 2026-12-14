@@ -1,0 +1,165 @@
+<?xml version="1.0" encoding="utf-8"?>
+<window>
+	<controls>
+
+		<control>
+			<description>GROUP: RecentlyAdded Movie</description>
+			<type>group</type>
+			<dimColor>0xffffffff</dimColor>
+			<visible>string.equals(#recentMedia,Recordings)+![control.isvisible(601) | control.isvisible(501)]+string.equals(#latestMediaHandler.tvrecordings.latest.enabled,true) + string.equals(#Avallanche.basichomeHide,no)</visible>
+			<animation effect="fade" start="100" end="0" time="200" reversible="false">Hidden</animation>
+			<animation effect="fade" start="0" end="100" delay="150" time="400" reversible="false">Visible</animation>
+			<animation effect="fade" start="0" end="100" time="300" delay="350">WindowOpen</animation>
+			<animation effect="fade" start="100" end="0" time="0" delay="0">WindowClose</animation>
+			
+			<control Style="LatestLabel">		
+				<description>Header label</description>
+				<type>label</type>
+				<id>0</id>
+				<posX>1218</posX>
+				<posY>210</posY>
+				<width>590</width>
+				<label>Latest recordings</label>
+				<font>font20</font>
+			</control>		
+
+			<control>
+				<description>Recordings 1 thumb</description>
+				<type>image</type>
+				<id>0</id>
+				<posX>1218</posX>
+				<posY>525</posY>
+				<width>300</width>
+				<height>179</height>
+				<shouldCache>true</shouldCache>
+				<texture flipY="true" diffuse="Thumb_Mask.png" mask="recordings_thumb_mask.png">#latestMediaHandler.tvrecordings.selected.thumb</texture>
+			</control>
+
+			<control>
+				<description>Recordings 1 thumb frame</description>
+				<type>image</type>
+				<id>0</id>
+				<posX>1218</posX>
+				<posY>525</posY>
+				<width>300</width>
+				<height>179</height>
+				<shouldCache>true</shouldCache>			
+				<texture flipY="true" diffuse="Thumb_Mask.png" mask="recordings_thumb_mask.png">recordings_thumb_frame.png</texture>
+			</control>	
+			
+			<control>
+				<description>Title</description>
+				<type>label</type>
+				<id>0</id>
+				<posX>1555</posX>
+				<posY>520</posY>
+				<font>font12</font>
+				<width>280</width>
+				<label>#latestMediaHandler.tvrecordings.selected.title</label>				
+			</control>
+			
+			<control Style="BlueColor">
+				<description>Start Time</description>
+				<type>label</type>
+				<id>0</id>
+				<posX>1555</posX>
+				<posY>555</posY>
+				<font>font10</font>
+				<width>280</width>
+				<label>#latestMediaHandler.tvrecordings.selected.startTime</label>				
+			</control>			
+			
+			<control Style="BlueColor">
+				<description>End Time</description>
+				<type>label</type>
+				<id>0</id>
+				<posX>1555</posX>
+				<posY>580</posY>
+				<width>280</width>
+				<font>font10</font>
+				<label>#latestMediaHandler.tvrecordings.selected.endTime</label>				
+			</control>			
+
+			<control>
+				<description>Summary</description>
+				<type>textboxscrollup</type>
+				<id>0</id>
+				<posX>1555</posX>
+				<posY>615</posY>
+				<width>300</width>
+				<height>130</height>		
+				<seperator>---------------------------------------------------------------------------------------------------------</seperator>							
+				<font>font10</font>
+				<label>#latestMediaHandler.tvrecordings.selected.summary</label>				
+			</control>					
+
+		</control>	
+
+		<!--            :: RIGHT ::            -->
+		<control>
+			<description>Recording name</description>
+			<type>fadelabel</type>
+			<id>0</id>
+			<posX>1620</posX>
+			<posY>622</posY>
+			<width>180</width>
+			<label>#latestMediaHandler.tvrecordings.latest1.title</label>
+			<font>font12</font>
+			<scrollStartDelaySec>10</scrollStartDelaySec>
+			<visible>string.equals(#recentMedia,Recordings) + [control.isvisible(601) | control.isvisible(501)]+string.equals(#latestMediaHandler.tvrecordings.latest.enabled,true)+string.equals(#latestMediaHandler.tvrecordings.latest1.thumb)</visible>
+			<animation effect="slide" time="250" start="-350,0">Visible</animation>
+			<animation effect="fade" start="0" end="100" time="300" delay="350">WindowOpen</animation>
+			<animation effect="fade" start="100" end="0" time="0" delay="0">WindowClose</animation>
+		</control>
+
+		<control>
+			<description>Movie 1 thumb/fanart</description>
+			<type>image</type>
+			<id>0</id>
+			<posX>1620</posX>
+			<posY>420</posY>
+			<width>205</width>
+			<height>130</height>
+			<shouldCache>true</shouldCache>
+			<texture flipY="true" diffuse="Thumb_Mask.png" mask="recordings_thumb_mask.png">#latestMediaHandler.tvrecordings.selected.thumb</texture>				
+			<visible>string.equals(#recentMedia,Recordings) + [control.isvisible(601) | control.isvisible(501)]+string.equals(#latestMediaHandler.tvrecordings.latest.enabled,true)+string.equals(#latestMediaHandler.tvrecordings.latest1.thumb)</visible>
+			<animation effect="slide" time="250" start="-350,0">Visible</animation>
+			<animation effect="fade" start="0" end="100" time="300" delay="350">WindowOpen</animation>
+			<animation effect="fade" start="100" end="0" time="0" delay="0">WindowClose</animation>
+		</control>
+
+		<control>
+			<description>Movie 1 thumb/fanart frame</description>
+			<type>image</type>
+			<id>0</id>
+			<posX>1620</posX>
+			<posY>420</posY>
+			<width>205</width>
+			<height>130</height>
+			<shouldCache>true</shouldCache>			
+			<texture flipY="true" diffuse="Thumb_Mask.png" mask="recordings_thumb_mask.png">recordings_thumb_frame.png</texture>
+			<visible>string.equals(#recentMedia,Recordings) + [control.isvisible(601) | control.isvisible(501)]+string.equals(#latestMediaHandler.tvrecordings.latest.enabled,true)+string.equals(#latestMediaHandler.tvrecordings.latest1.thumb)</visible>
+			<animation effect="slide" time="250" start="-350,0">Visible</animation>
+			<animation effect="fade" start="0" end="100" time="300" delay="350">WindowOpen</animation>
+			<animation effect="fade" start="100" end="0" time="0" delay="0">WindowClose</animation>		
+		</control>	
+
+		<control>
+			<description>Sub Separator</description>
+			<type>image</type>
+			<id>0</id>
+			<posX>1581</posX>
+			<posY>212</posY>
+			<width>10</width>
+			<height>468</height>
+			<shouldCache>true</shouldCache>
+			<texture>basichome_sub_separator_latest.png</texture>
+			<visible>string.equals(#recentMedia,Recordings) + [control.isvisible(601) | control.isvisible(501)]+string.equals(#latestMediaHandler.tvrecordings.latest.enabled,true)+string.equals(#latestMediaHandler.tvrecordings.latest1.thumb)</visible>
+			<animation effect="slide" time="250" start="-350,0">Visible</animation>
+			<animation effect="fade" start="0" end="100" time="300" delay="350">WindowOpen</animation>
+			<animation effect="fade" start="100" end="0" time="0" delay="0">WindowClose</animation>
+		</control>			
+
+
+	</controls>
+</window>

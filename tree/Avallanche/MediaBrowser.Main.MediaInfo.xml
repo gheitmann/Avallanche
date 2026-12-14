@@ -1,0 +1,79 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<window>
+  <controls>
+
+    
+
+    <control>
+      <description>Video resolution</description>
+      <type>image</type>
+      <id>21</id>
+      <posX>1428</posX>
+      <posY>816</posY>      
+      <height>42</height>
+      <texture>Logos\resolution\#MediaBrowser.Selected.MediaStreams.Video.0.Heightp.png</texture>
+      <keepaspectratio>yes</keepaspectratio>
+      <visible>[facadeview.list | facadeview.smallicons | facadeview.largeicons | facadeview.filmstrip | facadeview.coverflow]+string.equals(#MediaBrowser.Selected.IsVideo,True)</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+
+    <control>
+      <description>Video codec</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>1528</posX>
+      <posY>816</posY>		
+      <height>42</height>
+      <texture>Logos\video\#MediaBrowser.Selected.MediaStreams.Video.0.Codec.png</texture>
+      <keepaspectratio>yes</keepaspectratio>
+      <visible>Control.IsVisible(21)</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+
+    <control>
+      <description>Audio codec</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>1628</posX>
+      <posY>816</posY>      
+      <height>42</height>
+      <texture>Logos\audio\#MediaBrowser.Selected.MediaStreams.Audio.0.Codec.png</texture>
+      <keepaspectratio>yes</keepaspectratio>
+      <visible>Control.IsVisible(21)</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+
+    <control>
+      <description>Audio channels</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>1728</posX>
+      <posY>816</posY>      
+      <height>42</height>
+      <texture>Logos\audio\#MediaBrowser.Selected.MediaStreams.Audio.0.Channels.png</texture>
+      <keepaspectratio>yes</keepaspectratio>
+      <visible>Control.IsVisible(21)</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+
+    <control>
+      <description>Aspect ratio</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>1828</posX>
+      <posY>816</posY>      
+      <height>42</height>
+      <texture>Logos\aspectratio\#MediaBrowser.Selected.MediaStreams.Video.0.AspectRatio.png</texture>
+      <keepaspectratio>yes</keepaspectratio>
+      <visible>Control.IsVisible(21)</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+
+    
+  </controls>
+</window>

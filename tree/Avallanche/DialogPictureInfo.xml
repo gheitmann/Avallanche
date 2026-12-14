@@ -1,0 +1,387 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+	<id>2014</id>
+	<defaultcontrol>6</defaultcontrol>
+	<allowoverlay>no</allowoverlay>
+	<controls>
+		<control>
+			<description>background image</description>
+			<type>image</type>
+			<id>1</id>
+			<width>1920</width>
+			<height>1080</height>
+			<texture>semi_trans_back_general_menu.png</texture>
+			<animation effect="fade" time="200">windowopen</animation>
+			<animation effect="fade" time="100">windowclose</animation>
+		</control>
+
+		<control>
+			<description>listcontrol background</description>
+			<type>image</type>
+			<id>0</id>
+			<posX>367</posX>
+			<posY>80</posY>
+			<width>1286</width>
+			<height>939</height>
+			<texture>movingpictures_details_background.png</texture>
+		</control>
+
+		<control>
+			<animation effect="fade" time="0">WindowClose</animation>
+			<animation effect="slide" time="450" start="1200,0">visible</animation>
+			<animation effect="fade" time="300">visible</animation>
+			<animation effect="slide" time="0" end="1500,0">hidden</animation>
+			<description>info gfx</description>
+			<type>image</type>
+			<id>0</id>
+			<posX>471</posX>
+			<posY>161</posY>
+			<width>58</width>
+			<height>59</height>
+			<texture>info.png</texture>
+		</control>		
+
+		<control>
+			<id>20</id>
+			<description>Image Title value</description>
+			<type>label</type>
+			<posX>565</posX>
+			<posY>164</posY>
+			<width>950</width>
+			<label>-</label>
+			<font>font20</font>
+			<animation effect="fade" time="0">WindowClose</animation>
+			<animation effect="slide" time="450" start="1200,0">visible</animation>
+			<animation effect="fade" time="300">visible</animation>
+			<animation effect="slide" time="0" end="1500,0">hidden</animation>
+		</control>
+
+		<control Style="BlueColor">
+			<id>1</id>
+			<description>Dimensions txt</description>
+			<type>label</type>
+			<posX>474</posX>
+			<posY>250</posY>
+			<width>240</width>
+			<align>left</align>
+			<font>font12</font>
+			<label>9000</label>
+			<animation effect="Fade" time="250">WindowOpen</animation>
+			<animation effect="Fade" time="250">WindowClose</animation>
+		</control>
+
+		<control Style="BlueColor">
+			<id>1</id>
+			<description>Resolution txt</description>
+			<type>label</type>
+			<posX>474</posX>
+			<posY>290</posY>
+			<width>240</width>
+			<align>left</align>
+			<font>font12</font>
+			<label>9001</label>
+			<animation effect="Fade" time="250">WindowOpen</animation>
+			<animation effect="Fade" time="250">WindowClose</animation>
+		</control>
+		<control Style="BlueColor">
+			<id>1</id>
+			<description>Flash txt</description>
+			<type>label</type>
+			<posX>474</posX>
+			<posY>330</posY>
+			<width>240</width>
+			<align>left</align>
+			<font>font12</font>
+			<label>9002</label>
+			<animation effect="Fade" time="250">WindowOpen</animation>
+			<animation effect="Fade" time="250">WindowClose</animation>
+		</control>
+		<control Style="BlueColor">
+			<id>1</id>
+			<description>Metering mode txt</description>
+			<type>label</type>
+			<posX>474</posX>
+			<posY>370</posY>
+			<width>240</width>
+			<align>left</align>
+			<font>font12</font>
+			<label>9003</label>
+			<animation effect="Fade" time="250">WindowOpen</animation>
+			<animation effect="Fade" time="250">WindowClose</animation>
+		</control>
+		<control Style="BlueColor">
+			<id>1</id>
+			<description>Exposure Compensation txt</description>
+			<type>label</type>
+			<posX>474</posX>
+			<posY>410</posY>
+			<width>240</width>
+			<align>left</align>
+			<font>font12</font>
+			<label>9004</label>
+			<animation effect="Fade" time="250">WindowOpen</animation>
+			<animation effect="Fade" time="250">WindowClose</animation>
+		</control>
+		<control Style="BlueColor">
+			<id>1</id>
+			<description>Shutterspeed txt</description>
+			<type>label</type>
+			<posX>474</posX>
+			<posY>450</posY>
+			<width>240</width>
+			<align>left</align>
+			<font>font12</font>
+			<label>9005</label>
+			<animation effect="Fade" time="250">WindowOpen</animation>
+			<animation effect="Fade" time="250">WindowClose</animation>
+		</control>
+		<control Style="BlueColor">
+			<id>1</id>
+			<description>Date Taken txt</description>
+			<type>label</type>
+			<posX>474</posX>
+			<posY>490</posY>
+			<width>240</width>
+			<align>left</align>
+			<font>font12</font>
+			<label>9006</label>
+			<animation effect="Fade" time="250">WindowOpen</animation>
+			<animation effect="Fade" time="250">WindowClose</animation>
+		</control>
+		<control Style="BlueColor">
+			<id>1</id>
+			<description>Fstop txt</description>
+			<type>label</type>
+			<posX>474</posX>
+			<posY>530</posY>
+			<width>240</width>
+			<align>left</align>
+			<font>font12</font>
+			<label>9007</label>
+			<animation effect="Fade" time="250">WindowOpen</animation>
+			<animation effect="Fade" time="250">WindowClose</animation>
+		</control>
+		<control Style="BlueColor">
+			<id>1</id>
+			<description>Exposure Time txt</description>
+			<type>label</type>
+			<posX>474</posX>
+			<posY>570</posY>
+			<width>240</width>
+			<align>left</align>
+			<font>font12</font>
+			<label>9008</label>
+			<animation effect="Fade" time="250">WindowOpen</animation>
+			<animation effect="Fade" time="250">WindowClose</animation>
+		</control>
+		<control Style="BlueColor">
+			<id>1</id>
+			<description>Camera Model txt</description>
+			<type>label</type>
+			<posX>474</posX>
+			<posY>610</posY>
+			<width>240</width>
+			<align>left</align>
+			<font>font12</font>
+			<label>9009</label>
+			<animation effect="Fade" time="250">WindowOpen</animation>
+			<animation effect="Fade" time="250">WindowClose</animation>
+		</control>
+		<control Style="BlueColor">
+			<id>1</id>
+			<description>Equipment make txt</description>
+			<type>label</type>
+			<posX>474</posX>
+			<posY>650</posY>
+			<width>240</width>
+			<align>left</align>
+			<font>font12</font>
+			<label>9010</label>
+			<animation effect="Fade" time="250">WindowOpen</animation>
+			<animation effect="Fade" time="250">WindowClose</animation>
+		</control>
+		<control Style="BlueColor">
+			<id>1</id>
+			<description>View Comment txt</description>
+			<type>label</type>
+			<posX>474</posX>
+			<posY>690</posY>
+			<width>240</width>
+			<align>left</align>
+			<font>font12</font>
+			<label>9011</label>
+			<animation effect="Fade" time="250">WindowOpen</animation>
+			<animation effect="Fade" time="250">WindowClose</animation>
+		</control>
+		<control>
+			<id>21</id>
+			<description>Image Dimensions value</description>
+			<type>label</type>
+			<posX>698</posX>
+			<posY>248</posY>
+			<width>540</width>
+			<align>left</align>
+			<font>font14</font>
+			<label>-</label>
+			<animation effect="Fade" time="250">WindowOpen</animation>
+			<animation effect="Fade" time="250">WindowClose</animation>
+		</control>
+		<control>
+			<id>22</id>
+			<description>Resolutions value</description>
+			<type>label</type>
+			<posX>698</posX>
+			<posY>288</posY>
+			<width>540</width>
+			<align>left</align>
+			<font>font14</font>
+			<label>-</label>
+			<animation effect="Fade" time="250">WindowOpen</animation>
+			<animation effect="Fade" time="250">WindowClose</animation>
+		</control>
+		<control>
+			<id>23</id>
+			<description>Flash value</description>
+			<type>fadelabel</type>
+			<posX>698</posX>
+			<posY>328</posY>
+			<width>540</width>
+			<align>left</align>
+			<font>font14</font>
+			<label>-</label>
+			<animation effect="Fade" time="250">WindowOpen</animation>
+			<animation effect="Fade" time="250">WindowClose</animation>
+		</control>
+		<control>
+			<id>24</id>
+			<description>Metering Mode value</description>
+			<type>fadelabel</type>
+			<posX>698</posX>
+			<posY>368</posY>
+			<width>540</width>
+			<align>left</align>
+			<font>font14</font>
+			<label>-</label>
+			<animation effect="Fade" time="250">WindowOpen</animation>
+			<animation effect="Fade" time="250">WindowClose</animation>
+		</control>
+		<control>
+			<id>25</id>
+			<description>Exposure Compensation value</description>
+			<type>fadelabel</type>
+			<posX>698</posX>
+			<posY>408</posY>
+			<width>540</width>
+			<align>left</align>
+			<font>font14</font>
+			<label>-</label>
+			<animation effect="Fade" time="250">WindowOpen</animation>
+			<animation effect="Fade" time="250">WindowClose</animation>
+		</control>
+		<control>
+			<id>26</id>
+			<description>Shutter Speed value</description>
+			<type>fadelabel</type>
+			<posX>698</posX>
+			<posY>448</posY>
+			<width>540</width>
+			<align>left</align>
+			<font>font14</font>
+			<label>-</label>
+			<animation effect="Fade" time="250">WindowOpen</animation>
+			<animation effect="Fade" time="250">WindowClose</animation>
+		</control>
+		<control>
+			<id>27</id>
+			<description>Date Taken value</description>
+			<type>label</type>
+			<posX>698</posX>
+			<posY>488</posY>
+			<width>540</width>
+			<align>left</align>
+			<font>font14</font>
+			<label>-</label>
+			<animation effect="Fade" time="250">WindowOpen</animation>
+			<animation effect="Fade" time="250">WindowClose</animation>
+		</control>
+		<control>
+			<id>28</id>
+			<description>Fstop value</description>
+			<type>label</type>
+			<posX>698</posX>
+			<posY>528</posY>
+			<width>540</width>
+			<align>left</align>
+			<font>font14</font>
+			<label>-</label>
+			<animation effect="Fade" time="250">WindowOpen</animation>
+			<animation effect="Fade" time="250">WindowClose</animation>
+		</control>
+		<control>
+			<id>29</id>
+			<description>Exposure Time value</description>
+			<type>label</type>
+			<posX>698</posX>
+			<posY>568</posY>
+			<width>540</width>
+			<align>left</align>
+			<font>font14</font>
+			<label>-</label>
+			<animation effect="Fade" time="250">WindowOpen</animation>
+			<animation effect="Fade" time="250">WindowClose</animation>
+		</control>
+		<control>
+			<id>30</id>
+			<description>Camera Model value</description>
+			<type>fadelabel</type>
+			<posX>698</posX>
+			<posY>608</posY>
+			<width>540</width>
+			<align>left</align>
+			<font>font14</font>
+			<label>-</label>
+			<animation effect="Fade" time="250">WindowOpen</animation>
+			<animation effect="Fade" time="250">WindowClose</animation>
+		</control>
+		<control>
+			<id>31</id>
+			<description>Equipment Make value</description>
+			<type>fadelabel</type>
+			<posX>698</posX>
+			<posY>648</posY>
+			<width>540</width>
+			<align>left</align>
+			<font>font14</font>
+			<label>-</label>
+			<animation effect="Fade" time="250">WindowOpen</animation>
+			<animation effect="Fade" time="250">WindowClose</animation>
+		</control>
+		<control>
+			<id>32</id>
+			<description>View Comments value</description>
+			<type>label</type>
+			<posX>698</posX>
+			<posY>688</posY>
+			<width>540</width>
+			<align>left</align>
+			<font>font14</font>
+			<label>-</label>
+			<animation effect="Fade" time="250">WindowOpen</animation>
+			<animation effect="Fade" time="250">WindowClose</animation>
+		</control>
+		<control>
+			<id>3</id>
+			<description>Image</description>
+			<type>image</type>
+			<posX>1177</posX>
+			<posY>250</posY>
+			<width>370</width>
+			<height>370</height>
+			<texture>-</texture>
+			<animation effect="Fade" time="250">WindowOpen</animation>
+			<animation effect="Fade" time="250">WindowClose</animation>
+			<colorkey>FFFF00FF</colorkey>
+			<keepaspectratio>yes</keepaspectratio>
+		</control>
+	</controls>
+</window>

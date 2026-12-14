@@ -1,0 +1,190 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+  <controls>
+<control Style="smallTitle">
+	<description>Selected item Label</description>
+	<type>fadelabel</type>
+	<id>1</id>
+	<posX>664</posX>
+	<posY>790</posY>
+	<label>#Trakt.Show.Title - #Trakt.Episode.Title</label>	 	
+    </control>
+    
+    <control>
+      <description>Episode image</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>300</posX>
+      <posY>850</posY>
+      <width>300</width>
+      <height>200</height>
+      <keepaspectratio>yes</keepaspectratio>
+      <zoom>yes</zoom>
+      <texture flipY="true" mask="tvseries_thumb_mask.png">#selectedthumb</texture>
+      <visible>facadeview.list</visible>      
+    </control>
+    <control>
+	<description>Episode Thumb Shadow</description>
+	<type>image</type>
+	<id>0</id>
+	<posX>293</posX>
+      <posY>842</posY>
+      <width>314</width>
+      <height>216</height>
+	<texture>tvseries_thumb_shadow.png</texture>
+	<visible>facadeview.list</visible> 	
+   </control>
+   <control Style="InfoLabel">
+      <description>Rating txt</description>
+      <type>label</type>
+      <id>1</id>
+      <posX>664</posX>
+      <posY>842</posY>
+      <label>#Trakt.Translation.Rating.Label</label>      
+      <align>left</align>      
+      <visible>!string.equals(#Trakt.Episode.Ratings.Votes,)</visible>
+    </control>
+    <control>
+      <description>Rating Icon</description>
+      <type>image</type>
+      <id>1</id>
+      <width>23</width>
+      <height>20</height>
+      <posX>890</posX>
+      <posY>848</posY>
+      <texture>#Trakt.Episode.Ratings.Icon.png</texture>
+      <visible>!string.equals(#Trakt.Episode.Ratings.Votes,)</visible>
+    </control>
+    <control Style="InfoValueSmall">
+      <description>Rating value</description>
+      <type>fadelabel</type>
+      <id>1</id>
+      <posX>940</posX>
+      <posY>842</posY>
+      <width>266</width>
+      <label>#Trakt.Episode.Ratings.Percentage% (#Trakt.Episode.Ratings.Votes #Trakt.Translation.Votes.Label)</label>     
+      <visible>!string.equals(#Trakt.Episode.Ratings.Votes,)</visible>
+    </control>
+    <control Style="InfoLabel">
+      <description>Genre txt</description>
+      <type>label</type>
+      <id>1</id>
+      <posX>664</posX>
+      <posY>882</posY>
+      <label>#Trakt.Translation.Genre.Label</label>      
+      <align>left</align>      
+      <visible>!string.equals(#Trakt.Show.Genres,)</visible>
+    </control>
+    <control Style="InfoValueSmall">
+      <description>Genre value</description>
+      <type>fadelabel</type>
+      <id>1</id>
+      <posX>882</posX>
+      <posY>882</posY>
+      <label>#Trakt.Show.Genres</label>      
+      <width>280</width>      
+      <visible>!string.equals(#Trakt.Show.Genres,)</visible>
+    </control>
+    <control Style="InfoLabel">
+      <description>Series Airs txt</description>
+      <type>label</type>
+      <id>1</id>
+      <posX>664</posX>
+      <posY>922</posY>
+      <label>#Trakt.Translation.AirTime.Label</label>      
+      <align>left</align>      
+      <visible>!string.equals(#Trakt.Show.AirDay,)</visible>
+    </control>
+    <control Style="InfoValueSmall">
+      <description>Series Airs</description>
+      <type>label</type>
+      <id>1</id>
+      <posX>882</posX>
+      <posY>922</posY>
+      <width>280</width>
+      <label>#Trakt.Show.AirDay #Trakt.Show.AirTime</label>      
+      <visible>!string.equals(#Trakt.Show.AirDay,)+string.equals(#Trakt.Episode.FirstAiredLocalizedDayOfWeek,)</visible>
+    </control>
+    <control Style="InfoValueSmall">
+      <description>Series Airs</description>
+      <type>label</type>
+      <id>1</id>
+      <posX>882</posX>
+      <posY>922</posY>
+      <width>280</width>
+      <label>#Trakt.Episode.FirstAiredLocalizedDayOfWeek #Trakt.Show.AirTimeLocalized</label>      
+      <visible>!string.equals(#Trakt.Episode.FirstAiredLocalizedDayOfWeek,)</visible>
+    </control>
+    <control Style="InfoLabel">
+      <description>Series Network txt</description>
+      <type>label</type>
+      <id>1</id>
+      <posX>664</posX>
+      <posY>960</posY>
+      <label>#Trakt.Translation.Network.Label</label>      
+      <align>left</align>      
+      <visible>!string.equals(#Trakt.Show.Network,)</visible>
+    </control>
+    <control Style="InfoValueSmall">
+      <description>Series Network</description>
+      <type>label</type>
+      <id>1</id>
+      <posX>882</posX>
+      <posY>960</posY>
+      <width>280</width>
+      <label>#Trakt.Show.Network</label>     
+      <visible>!string.equals(#Trakt.Show.Network,)</visible>
+    </control>
+    <control Style="InfoLabel">
+      <description>Series Country Label</description>
+      <type>label</type>
+      <id>1</id>
+      <posX>664</posX>
+      <posY>998</posY>      
+      <label>#(string.rtrim(L(1276),':'))</label>      
+      <visible>!string.equals(#Trakt.Show.Country,)</visible>
+    </control>
+    <control Style="InfoValueSmall">
+      <description>Series Country Value</description>
+      <type>label</type>
+      <id>1</id>
+      <posX>882</posX>
+      <posY>998</posY>
+      <label>#Trakt.Show.Country</label>      
+      <visible>!string.equals(#Trakt.Show.Country,)</visible>
+    </control>
+    <control Style="InfoLabel">
+      <description>Series Runtime txt</description>
+      <type>label</type>
+      <id>1</id>
+      <posX>664</posX>
+      <posY>1036</posY>
+      <label>#Trakt.Translation.Runtime.Label</label>      
+      <align>left</align>      
+      <visible>!string.equals(#Trakt.Show.Runtime,)</visible>
+    </control>
+    <control Style="InfoValueSmall">
+      <description>Series Runtime</description>
+      <type>fadelabel</type>
+      <id>1</id>
+      <posX>882</posX>
+      <posY>1036</posY>
+      <width>280</width>
+      <label>#Trakt.Show.Runtime mins</label>      
+      <align>left</align>      
+      <visible>!string.equals(#Trakt.Show.Runtime,)</visible>
+    </control>    
+    <control>
+      <description>Plot value</description>
+      <type>textboxscrollup</type>
+      <id>1</id>
+      <posX>1175</posX>
+	<posY>842</posY>
+	<width>725</width>
+	<height>220</height>
+      <label>#Trakt.Episode.Overview</label>             
+    </control>
+    
+    
+  </controls>
+</window>

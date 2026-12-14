@@ -1,0 +1,351 @@
+<?xml version="1.0" encoding="utf-8"?>
+<window>
+<controls>
+
+	<!--            :: LIST / THUMBVIEW ::            -->
+	
+	<control Style="smallTitle">
+		<description>Selected item Label</description>
+		<type>fadelabel</type>
+		<id>1</id>
+		<posX>664</posX>
+		<posY>810</posY>
+		<width>810</width>
+		<label>#selecteditem</label>		
+		<visible>[facadeview.list | facadeview.album | facadeview.smallicons | facadeview.largeicons | facadeview.filmstrip | facadeview.coverflow]+control.isvisible(50)</visible>
+		<animation effect="fade" start="0" end="100" time="300" delay="350">WindowOpen</animation>
+		<animation effect="fade" start="100" end="0" time="0" delay="0">WindowClose</animation>
+		<animation effect="fade" start="0" end="100" time="300" delay="350" reversible="false">visible</animation>
+	</control>
+	
+	<!--            :: INFO LABELS ::            -->
+	
+	<control Style="InfoLabel">
+		<animation effect="fade" start="0" end="100" time="300" delay="350">WindowOpen</animation>
+		<animation effect="fade" start="100" end="0" time="0" delay="0">WindowClose</animation>
+		<animation effect="fade" start="0" end="100" time="300" delay="350" reversible="false">visible</animation>
+		<description>Release Date Label</description>
+		<type>label</type>
+		<label>#myfilms.db.year.label</label>
+		<id>0</id>
+		<posX>664</posX>
+		<posY>872</posY>
+		<width>240</width>
+		<align>left</align>		
+		<visible>[facadeview.list | facadeview.album | facadeview.smallicons | facadeview.largeicons | facadeview.filmstrip | facadeview.coverflow]+Control.IsVisible(50)+string.equals(#myfilms.db.year.value)</visible>
+	</control>
+
+	<control Style="InfoValueSmall">
+		<animation effect="fade" start="0" end="100" time="300" delay="350">WindowOpen</animation>
+		<animation effect="fade" start="100" end="0" time="0" delay="0">WindowClose</animation>
+		<animation effect="fade" start="0" end="100" time="300" delay="350" reversible="false">visible</animation>
+		<description>Year below the movie title</description>
+		<type>label</type>
+		<label>#myfilms.db.year.value</label>
+		<id>0</id>
+		<posX>882</posX>
+		<posY>872</posY>
+		<width>240</width>
+		<align>left</align>		
+		<visible>[facadeview.list | facadeview.album | facadeview.smallicons | facadeview.largeicons | facadeview.filmstrip | facadeview.coverflow]+Control.IsVisible(50)+string.equals(#myfilms.db.year.value)</visible>
+	</control>
+
+	<control Style="InfoLabel">
+		<animation effect="fade" start="0" end="100" time="300" delay="350">WindowOpen</animation>
+		<animation effect="fade" start="100" end="0" time="0" delay="0">WindowClose</animation>
+		<animation effect="fade" start="0" end="100" time="300" delay="350" reversible="false">visible</animation>
+		<description>Runtime Label</description>
+		<type>label</type>
+		<label>#myfilms.db.length.label</label>
+		<id>0</id>
+		<posX>664</posX>
+		<posY>912</posY>
+		<width>240</width>
+		<align>left</align>		
+		<visible>[facadeview.list | facadeview.album | facadeview.smallicons | facadeview.largeicons | facadeview.filmstrip | facadeview.coverflow]+Control.IsVisible(50)+string.equals(#myfilms.db.length.value)</visible>
+	</control>
+	
+	<control Style="InfoValueSmall">
+		<animation effect="fade" start="0" end="100" time="300" delay="350">WindowOpen</animation>
+		<animation effect="fade" start="100" end="0" time="0" delay="0">WindowClose</animation>
+		<animation effect="fade" start="0" end="100" time="300" delay="350" reversible="false">visible</animation>
+		<description>Runtime</description>
+		<type>label</type>
+		<label>#myfilms.db.length.value min</label>
+		<id>0</id>
+		<posX>882</posX>
+		<posY>912</posY>
+		<width>240</width>
+		<align>left</align>		
+		<visible>[facadeview.list | facadeview.album | facadeview.smallicons | facadeview.largeicons | facadeview.filmstrip | facadeview.coverflow]+Control.IsVisible(50)+string.equals(#myfilms.db.length.value)</visible>
+	</control>
+	
+	<control Style="InfoLabel">
+		<animation effect="fade" start="0" end="100" time="300" delay="350">WindowOpen</animation>
+		<animation effect="fade" start="100" end="0" time="0" delay="0">WindowClose</animation>
+		<animation effect="fade" start="0" end="100" time="300" delay="350" reversible="false">visible</animation>
+		<description>Genre Label</description>
+		<type>label</type>
+		<label>#myfilms.db.category.label</label>
+		<id>0</id>
+		<posX>664</posX>
+		<posY>952</posY>
+		<width>240</width>
+		<align>left</align>		
+		<visible>[facadeview.list | facadeview.album | facadeview.smallicons | facadeview.largeicons | facadeview.filmstrip | facadeview.coverflow]+Control.IsVisible(50)+string.equals(#myfilms.db.category.value)</visible>
+	</control>
+	
+	<control Style="InfoValueSmall">
+		<animation effect="fade" start="0" end="100" time="300" delay="350">WindowOpen</animation>
+		<animation effect="fade" start="100" end="0" time="0" delay="0">WindowClose</animation>
+		<animation effect="fade" start="0" end="100" time="300" delay="350" reversible="false">visible</animation>
+		<description>Genre</description>
+		<type>fadelabel</type>
+		<label>#myfilms.db.category.value</label>
+		<id>0</id>
+		<posX>882</posX>
+		<posY>952</posY>
+		<width>240</width>
+		<align>left</align>		
+		<visible>[facadeview.list | facadeview.album | facadeview.smallicons | facadeview.largeicons | facadeview.filmstrip | facadeview.coverflow]+Control.IsVisible(50)+string.equals(#myfilms.db.category.value)</visible>
+	</control>
+	
+	<control Style="InfoLabel">
+		<animation effect="fade" start="0" end="100" time="300" delay="350">WindowOpen</animation>
+		<animation effect="fade" start="100" end="0" time="0" delay="0">WindowClose</animation>
+		<animation effect="fade" start="0" end="100" time="300" delay="350" reversible="false">visible</animation>
+		<description>Director Label</description>
+		<type>label</type>
+		<label>#myfilms.db.director.label</label>
+		<id>0</id>
+		<posX>664</posX>
+		<posY>990</posY>
+		<width>240</width>
+		<align>left</align>		
+		<visible>[facadeview.list | facadeview.album | facadeview.smallicons | facadeview.largeicons | facadeview.filmstrip | facadeview.coverflow]+Control.IsVisible(50)+string.equals(#myfilms.db.director.value)</visible>
+	</control>
+	
+	<control Style="InfoValueSmall">
+		<animation effect="fade" start="0" end="100" time="300" delay="350">WindowOpen</animation>
+		<animation effect="fade" start="100" end="0" time="0" delay="0">WindowClose</animation>
+		<animation effect="fade" start="0" end="100" time="300" delay="350" reversible="false">visible</animation>
+		<description>Director</description>
+		<type>fadelabel</type>
+		<label>#myfilms.db.director.value</label>
+		<id>0</id>
+		<posX>882</posX>
+		<posY>990</posY>
+		<width>240</width>
+		<align>left</align>		
+		<visible>[facadeview.list | facadeview.album | facadeview.smallicons | facadeview.largeicons | facadeview.filmstrip | facadeview.coverflow]+Control.IsVisible(50)+string.equals(#myfilms.db.director.value)</visible>
+	</control>
+
+<control Style="InfoLabel">
+		<animation effect="fade" start="0" end="100" time="300" delay="350">WindowOpen</animation>
+		<animation effect="fade" start="100" end="0" time="0" delay="0">WindowClose</animation>
+		<animation effect="fade" start="0" end="100" time="300" delay="350" reversible="false">visible</animation>
+		<description>Cast Label</description>
+		<type>label</type>
+		<label>#myfilms.db.actors.label</label>
+		<id>0</id>
+		<posX>664</posX>
+		<posY>1030</posY>
+		<width>240</width>
+		<align>left</align>		
+		<visible>[facadeview.list | facadeview.album | facadeview.smallicons | facadeview.largeicons | facadeview.filmstrip | facadeview.coverflow]+Control.IsVisible(50)+string.equals(#myfilms.db.director.value)</visible>
+	</control>
+	
+	<control Style="InfoValueSmall">
+		<animation effect="fade" start="0" end="100" time="300" delay="350">WindowOpen</animation>
+		<animation effect="fade" start="100" end="0" time="0" delay="0">WindowClose</animation>
+		<animation effect="fade" start="0" end="100" time="300" delay="350" reversible="false">visible</animation>
+		<description>Cast Value</description>
+		<type>fadelabel</type>
+		<label>#myfilms.db.actors.value</label>
+		<id>0</id>
+		<posX>882</posX>
+		<posY>1030</posY>
+		<width>240</width>
+		<align>left</align>		
+		<visible>[facadeview.list | facadeview.album | facadeview.smallicons | facadeview.largeicons | facadeview.filmstrip | facadeview.coverflow]+Control.IsVisible(50)+string.equals(#myfilms.db.director.value)</visible>
+	</control>
+	
+	<control>
+		<animation effect="fade" start="0" end="100" time="300" delay="350">WindowOpen</animation>
+		<animation effect="fade" start="100" end="0" time="0" delay="0">WindowClose</animation>
+		<animation effect="fade" start="0" end="100" time="300" delay="350" reversible="false">visible</animation>
+		<type>textboxscrollup</type>
+		<description>Summary (list)</description>
+		<id>1025</id>
+		<posX>1175</posX>
+		<posY>872</posY>
+		<width>725</width>
+		<height>190</height>
+		<label>#myfilms.db.description.value</label>		
+		<seperator>---------------------------------------------------------------------------------------------------------</seperator>
+		<onleft>1026</onleft>
+		<onright>1026</onright>
+		<onup>1026</onup>
+		<ondown>1026</ondown>	
+		<visible>[facadeview.list | facadeview.album | facadeview.smallicons | facadeview.largeicons | facadeview.filmstrip | facadeview.coverflow]+Control.IsVisible(50)+string.equals(#myfilms.db.description.value)</visible>
+	</control>
+	
+	<control>
+		<type>imagelist</type>
+		<id>101</id>
+		<posX>664</posX>
+		<posY>726</posY>
+		<width>185</width>
+		<height>29</height>
+		<textureWidth>32</textureWidth>
+		<textureHeight>27</textureHeight>
+		<subitems>
+		<subitem>starblue.png</subitem>
+		<subitem>starwhite.png</subitem>
+		</subitems>
+		<orientation>horizontal</orientation>
+		<align>left</align>
+		<imagesToDraw>5</imagesToDraw>
+		<percentage>#myfilms.db.rating.value</percentage>
+		<visible>[facadeview.list|facadeview.album | facadeview.smallicons | facadeview.largeicons | facadeview.filmstrip | facadeview.coverflow]+Control.IsVisible(50) + [Control.isvisible(36)|Control.isvisible(39)] + !Control.HasFocus(80)</visible>
+	        <animation effect="fade" start="0" end="100" time="300" delay="350">WindowOpen</animation>
+		<animation effect="fade" start="100" end="0" time="0" delay="0">WindowClose</animation>
+		<animation effect="fade" start="0" end="100" time="300" delay="350" reversible="false">visible</animation>
+        </control>
+
+	<control>
+      <type>image</type>
+      <description>thumb Logos ID 2012 - combines 2001 and 2002 (if skin has width for up to 10 or 12 logos)</description>
+      <id>2012</id>
+      <posX>1270</posX>
+      <posY>814</posY>      
+      <height>45</height>
+      <align>right</align>
+      <texture>#myfilms.logos_id2012</texture>
+      <keepaspectratio>yes</keepaspectratio>
+      <spaceBetweenItems>10</spaceBetweenItems>
+      <animation effect="fade" time="0">WindowClose</animation>
+      <visible>!string.equals(#myfilms.user.mastertitle.groupcount)+!Control.isvisible(34)</visible>
+    </control>
+
+	<control>
+      <type>image</type>
+      <description>thumb Logos ID 2003</description>
+      <id>2003</id>
+      <posX>1180</posX>
+	  <posY>822</posY>
+      <width>80</width>
+      <height>32</height>
+	  <align>left</align>
+      <texture>#myfilms.logos_id2003</texture>
+      <keepaspectratio>no</keepaspectratio>     
+      <animation effect="fade" time="0">WindowClose</animation>
+      <visible>!string.equals(#myfilms.user.mastertitle.groupcount)+!Control.isvisible(34)</visible>
+    </control>
+
+	<!-- PERSON INFO - only displays in respective views  -->
+
+    <control Style="BlueColor">
+		<type>fadelabel</type>
+		<animation effect="fade" start="0" end="100" time="300" delay="350">WindowOpen</animation>
+		<animation effect="fade" start="100" end="0" time="0" delay="0">WindowClose</animation>
+		<animation effect="fade" start="0" end="100" time="300" delay="350" reversible="false">visible</animation>
+      <description>Related Movie Title</description>
+      <id>1</id>
+      <posX>100</posX>
+	  <posY>725</posY>
+      <width>500</width>
+      <label>#myfilms.moviecontext.value</label>
+      <visible>Control.isvisible(38)+[facadeview.list | facadeview.album | facadeview.smallicons | facadeview.largeicons | facadeview.filmstrip | facadeview.coverflow]</visible>
+    </control>
+
+    <control Style="InfoLabel">
+		<type>fadelabel</type>
+		<animation effect="fade" start="0" end="100" time="300" delay="350">WindowOpen</animation>
+		<animation effect="fade" start="100" end="0" time="0" delay="0">WindowClose</animation>
+		<animation effect="fade" start="0" end="100" time="300" delay="350" reversible="false">visible</animation>
+      <description>Person Date of Birth Label</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>664</posX>
+	  <posY>872</posY>
+	  <width>240</width>    
+      <label>#myfilms.person.dateofbirth.label:</label>     
+      <visible>Control.isvisible(38)+[facadeview.list | facadeview.album | facadeview.smallicons | facadeview.largeicons | facadeview.filmstrip | facadeview.coverflow]</visible>
+    </control>
+
+    <control Style="InfoValueSmall">
+		<animation effect="fade" start="0" end="100" time="300" delay="350">WindowOpen</animation>
+		<animation effect="fade" start="100" end="0" time="0" delay="0">WindowClose</animation>
+		<animation effect="fade" start="0" end="100" time="300" delay="350" reversible="false">visible</animation>
+      <description>Person Date of Birth Value</description>
+      <type>fadelabel</type>
+      <id>0</id>
+      <posX>882</posX>
+		<posY>872</posY>
+		<width>240</width>  
+      <label>#myfilms.person.dateofbirth.value</label>      
+      <visible>Control.isvisible(38)+[facadeview.list | facadeview.album | facadeview.smallicons | facadeview.largeicons | facadeview.filmstrip | facadeview.coverflow]</visible>
+    </control>
+
+    <control Style="InfoLabel">
+		<type>fadelabel</type>
+		<animation effect="fade" start="0" end="100" time="300" delay="350">WindowOpen</animation>
+		<animation effect="fade" start="100" end="0" time="0" delay="0">WindowClose</animation>
+		<animation effect="fade" start="0" end="100" time="300" delay="350" reversible="false">visible</animation>
+      <description>Person Place of Birth Label</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>664</posX>
+		<posY>912</posY>
+		<width>240</width>
+      <label>#myfilms.person.placeofbirth.label:</label>
+      <visible>Control.isvisible(38)+[facadeview.list | facadeview.album | facadeview.smallicons | facadeview.largeicons | facadeview.filmstrip | facadeview.coverflow]</visible>
+    </control>
+
+    <control Style="InfoValueSmall">
+		<animation effect="fade" start="0" end="100" time="300" delay="350">WindowOpen</animation>
+		<animation effect="fade" start="100" end="0" time="0" delay="0">WindowClose</animation>
+		<animation effect="fade" start="0" end="100" time="300" delay="350" reversible="false">visible</animation>
+      <description>Place of Birth Value</description>
+      <type>fadelabel</type>
+      <id>0</id>
+      <posX>882</posX>
+		<posY>912</posY>
+		<width>240</width>
+      <label>#myfilms.person.placeofbirth.value</label>
+     <visible>Control.isvisible(38)+[facadeview.list | facadeview.album | facadeview.smallicons | facadeview.largeicons | facadeview.filmstrip | facadeview.coverflow]</visible>
+    </control>
+    <control>
+      <description>Person Biography</description>
+      <type>textboxscrollup</type>
+      <id>0</id>
+      <posX>1175</posX>
+	  <posY>872</posY>
+	  <width>725</width>
+   	  <height>190</height>      
+      <label>#myfilms.person.biography.value</label>
+      <visible>Control.isvisible(38)+[facadeview.list | facadeview.album | facadeview.smallicons | facadeview.largeicons | facadeview.filmstrip | facadeview.coverflow]</visible>
+      <animation effect="fade" start="0" end="100" time="300" delay="350">WindowOpen</animation>
+   	  <animation effect="fade" start="100" end="0" time="0" delay="0">WindowClose</animation>
+	  <animation effect="fade" start="0" end="100" time="300" delay="350" reversible="false">visible</animation>
+    </control>
+
+	<!-- ClearLogo-->
+
+		<control>
+        	<description>Clear Logo</description>        
+        	<type>image</type>
+        	<id>555</id>
+        	<posX>80</posX>
+			<posY>800</posY>
+			<width>400</width>
+			<align>center</align>
+        	<keepaspectratio>yes</keepaspectratio>
+        	<texture>..\..\..\Thumbs\ClearLogo\Movies\#(string.trim(#myfilms.db.imdb_id.value)).png</texture>        	 
+        	<animation effect="fade" time="0" delay="0">WindowClose</animation>
+			<visible>!player.hasvideo+!player.hasaudio</visible>
+       </control>
+
+</controls>
+</window>

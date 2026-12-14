@@ -1,0 +1,139 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+  <controls>
+    
+      <control>
+        <description>composite control consisting of a list control and a thumbnail panel</description>
+        <type>facadeview</type>
+        <id>50</id>
+        <control>
+          <description>listcontrol</description>
+          <type>listcontrol</type>
+          <id>50</id>
+	  <posX>677</posX>
+          <posY>160</posY>
+          <width>1220</width>
+	  <height>550</height>
+          <playedColor>ffffffff</playedColor>
+          <playedColor2>ffffffff</playedColor2>          
+          <textXOff2>1150</textXOff2>
+          <textYOff2>8</textYOff2>
+          <textXOff3>300</textXOff3>
+          <textYOff3>8</textYOff3>
+          <textalign3>right</textalign3>
+          <font3>font10</font3>
+          <scrollOffset>0</scrollOffset>
+          <spinCanFocus>no</spinCanFocus>
+          <unfocusedAlpha>160</unfocusedAlpha>
+          <folderPrefix />
+          <folderSuffix />
+          <onleft>2</onleft>
+          <onright>2</onright>
+          <itemWidth>62</itemWidth>
+          <itemHeight>44</itemHeight>
+          <IconXOff>15</IconXOff>
+          <IconYOff>8</IconYOff>
+	  <spinPosX>1832</spinPosX>
+          <spinPosY>735</spinPosY>		
+          <keepaspectratio>yes</keepaspectratio>
+        </control>
+        <control>
+	<description>Thumbnail Panel</description>
+	<type>thumbnailpanel</type>
+	<id>50</id>
+	<posX>750</posX>
+	<posY>162</posY>
+	<width>1230</width>
+	<height>600</height>
+	<folderPrefix></folderPrefix>
+	<folderSuffix></folderSuffix>
+	<onleft>3</onleft>
+	<onright>3</onright>
+	<itemWidth>180</itemWidth>
+	<itemHeight>126</itemHeight>
+	<textureWidth>174</textureWidth>
+	<textureHeight>115</textureHeight>
+	<thumbWidth>165</thumbWidth>
+	<thumbHeight>105</thumbHeight>
+	<thumbPosX>5</thumbPosX>
+	<thumbPosY>5</thumbPosY>
+	<onleft>2</onleft>
+        <onright>2</onright>
+	<itemWidthBig>264</itemWidthBig>
+	<itemHeightBig>179</itemHeightBig>
+	<thumbWidthBig>240</thumbWidthBig>
+	<thumbHeightBig>155</thumbHeightBig>
+	<textureWidthBig>250</textureWidthBig>
+	<textureHeightBig>165</textureHeightBig>
+	<thumbPosXBig>5</thumbPosXBig>
+	<thumbPosYBig>5</thumbPosYBig>
+	<zoomXPixels>40</zoomXPixels>
+	<zoomYPixels>30</zoomYPixels>
+	<hideUnfocusTexture>no</hideUnfocusTexture>
+	<keepaspectratio>no</keepaspectratio>
+	<renderFocusText>no</renderFocusText>
+	<renderUnfocusText>no</renderUnfocusText>
+	<showFrame>true</showFrame>
+	<frameNoFocus>tvseries_thumb_shadow.png</frameNoFocus>
+	<frameFocus>-</frameFocus>
+	<textureMask>tvseries_thumb_mask.png</textureMask>	
+	<shadowAngle>90</shadowAngle>
+    	<shadowDistance>50</shadowDistance>
+	<thumbZoom>yes</thumbZoom>
+        <spinPosX>1832</spinPosX>
+        <spinPosY>730</spinPosY>
+</control>
+        <control>
+          <description>Filmstrip view</description>
+          <type>filmstrip</type>
+          <colordiffuse>90ffffff</colordiffuse>
+          <dimColor>90ffffff</dimColor>
+          <id>50</id>
+          <scrollOffset>2</scrollOffset>
+          <posX>60</posX>
+          <posY>400</posY>
+          <width>1900</width>
+          <height>720</height>
+          <onup>2</onup>
+          <onleft>2</onleft>
+          <itemWidth>363</itemWidth>
+          <itemHeight>330</itemHeight>
+          <textureWidth>354</textureWidth>
+          <textureHeight>275</textureHeight>
+          <thumbWidth>338</thumbWidth>
+          <thumbHeight>256</thumbHeight>
+          <thumbPosX>8</thumbPosX>
+          <thumbPosY>10</thumbPosY>
+          <imageFolder>tvseries_thumb_shadow.png</imageFolder>
+          <imageFolderFocus>tvseries_thumb_shadow.png</imageFolderFocus>
+          <frame>tvseries_thumb_shadow.png</frame>
+          <frameFocus>tvseries_thumb_shadow.png</frameFocus>
+          <textureMask>tvseries_thumb_mask.png</textureMask>
+          <thumbs mask="tvseries_thumb_mask.png">
+          </thumbs>
+          <background>-</background>
+          <InfoImage>
+          </InfoImage>
+          <showFrame>yes</showFrame>
+          <showFolder>no</showFolder>
+          <showBackGround>no</showBackGround>
+          <showInfoImage>no</showInfoImage>
+          <keepaspectratio>no</keepaspectratio>
+          <dimColor>80ffffff</dimColor>
+          <spinPosX>-800</spinPosX>
+          <scrollbarBackground>scrollbar_bg.png</scrollbarBackground>
+	  <scrollbarLeft>scrollbar_left_hor.png</scrollbarLeft>
+	  <scrollbarRight>scrollbar_right_hor.png</scrollbarRight>
+	  <scrollbarWidth>689</scrollbarWidth>
+	  <scrollbarHeight>4</scrollbarHeight>
+	  <scrollbarYOff>430</scrollbarYOff>
+	  <scrollbarXOff>500</scrollbarXOff>
+          <showScrollbar>yes</showScrollbar>
+	  <textXOff>-2000</textXOff>
+          <thumbAnimation effect="zoom" start="100,100" end="130,120" time="200" tween="circle" ease="inout">focus</thumbAnimation>
+          <thumbAnimation effect="zoom" start="130,120" end="100,100" time="200" tween="back" ease="inout">unfocus</thumbAnimation>
+        </control>
+      </control>
+    
+  </controls>
+</window>

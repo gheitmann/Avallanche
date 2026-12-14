@@ -1,0 +1,102 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+  <id>87271</id>
+  <defaultcontrol>88882</defaultcontrol>
+  <allowoverlay>no</allowoverlay>
+  <rememberLastFocusedControl>yes</rememberLastFocusedControl>
+  <controls>
+  
+<control Style="HeaderLabels">
+		<type>label</type>
+		<description>Header label</description>
+		<id>121</id>
+		<posX>185</posX>
+		<posY>38</posY>
+		<width>500</width>
+		<label>#Trakt.Translation.Settings.Label</label>
+		<font>font22</font>
+        <animation effect="fade" time="250">WindowOpen</animation>
+        <animation effect="fade" time="250">WindowClose</animation>
+	</control>    
+	
+		<import>Trakt.Common.xml</import>
+		<import>common.time.xml</import>
+
+	<control>
+		<description>buttons</description>
+		<type>group</type>
+		<posX>681</posX>
+    	<posY>153</posY>
+    <layout>StackLayout</layout>
+	<control>
+		<type>button</type>
+        <description>Account Setup</description>
+        <id>88882</id>        
+        <label>#Trakt.Translation.AccountSetup.Label</label>
+        <hyperlink>87272</hyperlink>
+        <textXOff>50</textXOff>
+        <textYOff>10</textYOff>
+        <height>55</height>
+	    <width>500</width>
+        <textureFocus>listcontrol_item_selected_small.png</textureFocus>
+        <textureNoFocus>-</textureNoFocus>
+        <onleft>88882</onleft>
+        <onright>442</onright>        
+		<animation effect="fade" start="0" end="100" time="300" delay="350">WindowOpen</animation>
+		<animation effect="fade" start="100" end="0" time="0" delay="0">WindowClose</animation>	 
+	</control>
+      <control>        
+        <description>Plugin Setup</description>
+		<type>button</type>
+        <id>88883</id>
+        <label>#Trakt.Translation.Plugins.Label</label>
+        <hyperlink>87273</hyperlink>
+        <textXOff>50</textXOff>
+        <textYOff>10</textYOff>
+        <height>55</height>
+	    <width>500</width>
+        <textureFocus>listcontrol_item_selected_small.png</textureFocus>
+        <textureNoFocus>-</textureNoFocus>
+        <onleft>88883</onleft>
+        <onright>442</onright>
+        <ondown>88884</ondown>
+	    <animation effect="fade" start="0" end="100" time="300" delay="350">WindowOpen</animation>
+		<animation effect="fade" start="100" end="0" time="0" delay="0">WindowClose</animation>	 
+	</control>
+      <control>
+        <type>button</type>
+        <description>General Settings</description>
+        <id>88884</id>
+        <label>#Trakt.Translation.General.Label</label>
+        <hyperlink>87274</hyperlink>
+        <textXOff>50</textXOff>
+        <textYOff>10</textYOff>
+        <height>55</height>
+	    <width>500</width>
+        <textureFocus>listcontrol_item_selected_small.png</textureFocus>
+        <textureNoFocus>-</textureNoFocus>        
+        <onright>442</onright>
+        <ondown>1000</ondown>
+	    <animation effect="fade" start="0" end="100" time="300" delay="350">WindowOpen</animation>
+		<animation effect="fade" start="100" end="0" time="0" delay="0">WindowClose</animation>	 
+	</control>
+      <control>
+        <type>button</type>
+        <description>MPEICONFIGURE:a9c3845a_8718_4712_85cc_26f56520bb9a</description>
+        <id>1000</id>
+        <label>#Trakt.Translation.AdvancedSettings.Label</label>
+        <textXOff>50</textXOff>
+        <textYOff>10</textYOff>
+        <height>55</height>
+	    <width>500</width>
+        <textureFocus>listcontrol_item_selected_small.png</textureFocus>
+        <textureNoFocus>-</textureNoFocus>        
+        <onright>442</onright>
+        <ondown>88882</ondown>
+        <visible>string.equals(#mpei.a9c3845a_8718_4712_85cc_26f56520bb9a.isinstalled, true)</visible>
+		<animation effect="fade" start="0" end="100" time="300" delay="350">WindowOpen</animation>
+		<animation effect="fade" start="100" end="0" time="0" delay="0">WindowClose</animation>	 
+      </control>
+    </control>
+  </controls>
+</window>

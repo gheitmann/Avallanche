@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+	<controls>
+
+	<!-- Video resolution -->
+	<control>
+		<description>Video resolution</description>
+		<type>image</type>
+		<id>0</id>
+		<posX>1103</posX>
+		<posY>886</posY>
+		<width>92</width>
+    		<height>60</height>
+		<keepaspectratio>yes</keepaspectratio>
+		<texture>Logos\resolution\#MovingPictures.LocalMedia.videoresolution.png</texture>
+		<visible>!Control.IsVisible(50)+ !Control.IsVisible(51) + !Control.HasFocus(10003)</visible>
+ 		<animation effect="fade" time="250">Visible</animation>
+		<animation effect="fade" time="0">WindowClose</animation>
+	</control>
+
+	<!-- Videocodec -->
+	<control>
+		<description>Videocodec</description>
+		<type>image</type>
+		<id>0</id>
+		<posX>1203</posX>
+		<posY>886</posY>
+		<width>92</width>
+    		<height>60</height>
+		<keepaspectratio>yes</keepaspectratio>
+		<texture>Logos\video\#MovingPictures.LocalMedia.videocodec.png</texture>
+		<visible>!Control.IsVisible(50)+ !Control.IsVisible(51) + !Control.HasFocus(10003)</visible>
+ 		<animation effect="fade" time="250">Visible</animation>
+		<animation effect="fade" time="0">WindowClose</animation>
+	</control>
+	
+	<!-- Audiocodec -->
+	<control>
+		<description>Audiocodec</description>
+		<type>image</type>
+		<id>0</id>
+		<posX>1303</posX>
+		<posY>886</posY>
+		<width>92</width>
+    		<height>60</height>
+		<keepaspectratio>yes</keepaspectratio>
+		<texture>Logos\audio\#MovingPictures.LocalMedia.audiocodec.png</texture>
+		<visible>!Control.IsVisible(50)+ !Control.IsVisible(51) + !Control.HasFocus(10003)</visible>
+ 		<animation effect="fade" time="250">Visible</animation>
+		<animation effect="fade" time="0">WindowClose</animation>
+	</control>
+
+	<!-- Audio channels -->
+	<control>
+		<description>Audio channels</description>
+		<type>image</type>
+		<id>0</id>
+		<posX>1403</posX>
+		<posY>886</posY>
+		<width>92</width>
+    		<height>60</height>
+		<keepaspectratio>yes</keepaspectratio>
+		<texture>Logos\audio\#MovingPictures.LocalMedia.audiochannels.png</texture>
+		<visible>!Control.IsVisible(50)+ !Control.IsVisible(51) + !Control.HasFocus(10003)</visible>
+ 		<animation effect="fade" time="250">Visible</animation>
+		<animation effect="fade" time="0">WindowClose</animation>
+	</control>
+
+	<!-- Aspect ratio -->
+	<control>
+		<description>Aspect ratio</description>
+		<type>image</type>
+		<id>0</id>
+		<posX>1483</posX>
+		<posY>886</posY>
+		<width>92</width>
+    		<height>60</height>
+		<keepaspectratio>yes</keepaspectratio>
+		<texture>Logos\aspectratio\#MovingPictures.LocalMedia.videoaspectratio.png</texture>
+		<visible>!Control.IsVisible(50)+ !Control.IsVisible(51) + !Control.HasFocus(10003)</visible>
+ 		<animation effect="fade" time="250">Visible</animation>
+		<animation effect="fade" time="0">WindowClose</animation>
+	</control>
+		
+	
+	<!-- Subtitle -->
+	<control>
+		<type>image</type>
+		<id>0</id>
+		<posX>1578</posX>
+		<posY>890</posY>
+		<width>55</width>
+    		<height>55</height>
+		<keepaspectratio>yes</keepaspectratio>
+		<texture>Logos\subtitles\#MovingPictures.LocalMedia.Subtitles.png</texture>
+		<visible>!Control.IsVisible(50)+ !Control.IsVisible(51) + !Control.HasFocus(10003)</visible>
+ 		<animation effect="fade" time="250">Visible</animation>
+		<animation effect="fade" time="0">WindowClose</animation>
+	</control>
+	
+	
+	
+	</controls>
+</window>

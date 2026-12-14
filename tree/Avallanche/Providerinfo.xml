@@ -1,0 +1,166 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+<id>3012</id>
+	<defaultcontrol>99</defaultcontrol>
+	<allowoverlay>no</allowoverlay>
+	<define>#header.label:200041</define>
+	
+	<controls>
+
+		<control Style="BlueColor">
+			<description>Provider</description>
+			<type>label</type>
+			<id>0</id>
+			<posX>450</posX>
+			<posY>1015</posY>
+			<label>Provider: </label>
+			<font>font11</font>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+	
+		<control>
+			<description>Provider name</description>
+			<type>label</type>
+			<id>0</id>
+			<posX>590</posX>
+			<posY>1015</posY>
+			<label>#TV.TuningDetails.Provider</label>
+			<font>font11</font>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+
+		<control Style="BlueColor">
+			<description>Free to air</description>
+			<type>label</type>
+			<id>9</id>
+			<posX>450</posX>
+			<posY>1045</posY>
+			<label>Free to air:</label>
+        			<font>font11</font>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+	
+		<control>
+			<description>Free to air value</description>
+			<type>label</type>
+			<id>5</id>
+			<posX>590</posX>
+			<posY>1045</posY>
+			<label>#TV.TuningDetails.FreeToAir</label>
+        			<font>font11</font>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+	
+		<control Style="BlueColor">
+			<description>Signal level</description>
+			<type>label</type>
+			<id>22</id>
+			<posX>800</posX>
+			<posY>1015</posY>
+			<label>Signal level</label>
+			<font>font11</font>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+	
+		<control Style="BlueColor">
+			<description>Signal level 0</description>
+			<type>label</type>
+			<id>0</id>
+			<posX>996</posX>
+			<posY>1012</posY>
+			<label> 0</label>
+			<font>font11</font>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+	
+		<control Style="BlueColor">
+			<description>Signal level 100</description>
+			<type>label</type>
+			<id>0</id>
+			<posX>1445</posX>
+			<posY>1012</posY>
+			<label> 100</label>
+			<font>font11</font>
+			<align>right</align>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+	
+		<control>
+			<description>Progress background</description>
+			<type>image</type>
+			<id>0</id>
+    			<posX>1000</posX>
+    			<posY>1030</posY>
+    			<width>450</width>
+    			<height>15</height>
+			<texture>osd_progress_bg.png</texture>
+		</control>
+
+		<control>
+			<description>Signal level progress bar</description>
+			<type>progress</type>
+			<id>23</id>
+			<posX>988</posX>
+			<posY>1030</posY>
+			<width>450</width>
+			<height>15</height>
+			<label>#TV.TuningDetails.SignalLevel</label>
+			<texturebg>-</texturebg>
+			<lefttexture>osd_progress_left.png</lefttexture>
+			<midtexture>osd_progress_mid.png</midtexture>
+			<righttexture>osd_progress_right.png</righttexture>
+			<visible>yes</visible>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+
+		<control Style="BlueColor">
+			<description>Signal Quality</description>
+			<type>label</type>
+			<id>24</id>
+			<posX>800</posX>
+			<posY>1045</posY>
+			<label>Signal quality</label>
+			<font>font11</font>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+	
+		<control>
+			<description>Progress background</description>
+			<type>image</type>
+			<id>0</id>
+    			<posX>1000</posX>
+    			<posY>1055</posY>
+    			<width>450</width>
+    			<height>15</height>
+			<texture>osd_progress_bg.png</texture>
+		</control>
+
+		<control>
+			<description>Signal level progress bar</description>
+			<type>progress</type>
+			<id>23</id>
+			<posX>988</posX>
+			<posY>1055</posY>
+			<width>450</width>
+			<height>15</height>
+			<label>#TV.TuningDetails.SignalQuality</label>
+			<texturebg>-</texturebg>
+			<lefttexture>osd_progress_left.png</lefttexture>
+			<midtexture>osd_progress_mid.png</midtexture>
+			<righttexture>osd_progress_right.png</righttexture>
+			<visible>yes</visible>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+
+	</controls>
+</window>

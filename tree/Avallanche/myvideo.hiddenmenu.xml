@@ -1,0 +1,752 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+	<controls>
+
+		<control>
+			<description>DUMMY CONTROLL FOR NAVIGATION CONDITION</description>
+			<type>label</type>
+			<id>93761264</id>
+			<posX>0</posX>
+			<posY>0</posY>
+			<width>2</width>
+			<visible>no</visible>
+		</control>
+
+		<control>
+			<description>DUMMY CONTROLL FOR NAVIGATION CONDITION</description>
+			<type>label</type>
+			<id>93761265</id>
+			<posX>0</posX>
+			<posY>0</posY>
+			<width>2</width>
+			<visible>no</visible>
+		</control>			
+
+		<control>
+			<animation effect="slide" start="-60,0" end="0,0" tween="quadratic" easing="in" time="250" delay="400">WindowOpen</animation>
+			<animation effect="slide" start="0,0" end="-60,0" tween="quadratic" easing="in" time="250" delay="100">WindowClose</animation>
+			<id>1</id>
+			<type>image</type>
+			<posY>440</posY>
+			<width>64</width>
+			<height>199</height>
+			<texture>hiddenmenu_tab.png</texture>
+			<visible>[facadeview.list|facadeview.smallicons|facadeview.largeicons]+[Control.HasFocus(50)|Control.HasFocus(80)] + !string.contains(#Avallanche.HiddenMenu, false)</visible>
+		</control>
+
+		<control>
+			<id>1</id>
+			<type>image</type>
+			<posX>858</posX>
+			<posY>0</posY>
+			<texture>hiddenmenu_tab_up.png</texture>
+			<visible>[facadeview.filmstrip | facadeview.coverflow] + [Control.HasFocus(50)|Control.HasFocus(80)] + !string.contains(#Avallanche.HiddenMenu, false)</visible>
+			<animation effect="slide" start="0,-60" end="0,0" tween="quadratic" easing="in" time="250" delay="400">WindowOpen</animation>
+			<animation effect="slide" start="0,0" end="0,-60" tween="quadratic" easing="in" time="250" delay="100">WindowClose</animation>
+		</control>
+
+		<control>
+			<type>actiongroup</type>
+			<description>action menu</description>
+			<defaultcontrol>2</defaultcontrol>
+			<onexit>50</onexit>
+			<dimColor>00ffffff</dimColor>
+			<buttonX>0</buttonX>
+			<buttonY>0</buttonY>
+			<buttonwidth>521</buttonwidth>
+			<buttonheight>1080</buttonheight>
+
+			<control>
+				<type>image</type>
+				<id>0</id>
+				<width>1920</width>
+				<height>1080</height>
+				<texture>semi_trans_back_hidden_menu.png</texture>
+				<visible>!Control.HasFocus(50)+control.isvisible(50)+!Control.HasFocus(80)</visible>
+				<animation effect="fade" time="450">visible</animation>
+				<animation effect="fade" time="400">hidden</animation>
+			</control>
+
+			<control>
+				<type>image</type>
+				<id>0</id>
+				<posY>15</posY>
+				<posX>0</posX>
+				<width>631</width>
+				<height>1044</height>
+				<texture>menu_bg.png</texture>
+				<visible>!Control.HasFocus(50)+control.isvisible(50)+!Control.HasFocus(80)</visible>
+				<animation effect="fade" time="0">WindowClose</animation>
+				<animation effect="slide" start="-150,0" time="100">visible</animation>
+				<animation effect="fade" time="50">visible</animation>
+				<animation effect="fade" time="0">hidden</animation>
+			</control>
+
+			<control>
+				<type>image</type>
+				<id>0</id>
+				<posY>402</posY>
+				<posX>128</posX>
+				<width>376</width>
+				<height>1</height>
+				<texture>hiddenmenu_separator_black.png</texture>
+				<visible>!Control.HasFocus(50)+!Control.HasFocus(80)</visible>
+				<animation effect="fade" time="0">WindowClose</animation>
+				<animation effect="slide" start="-150,0" time="100">visible</animation>
+				<animation effect="fade" time="50">visible</animation>
+				<animation effect="fade" time="0">hidden</animation>
+			</control>
+			<control>
+				<type>image</type>
+				<id>0</id>
+				<posY>580</posY>
+				<posX>128</posX>
+				<width>376</width>
+				<height>1</height>
+				<texture>hiddenmenu_separator_black.png</texture>
+				<visible>!Control.HasFocus(50)+!Control.HasFocus(80)</visible>
+				<animation effect="fade" time="0">WindowClose</animation>
+				<animation effect="slide" start="-150,0" time="100">visible</animation>
+				<animation effect="fade" time="50">visible</animation>
+				<animation effect="fade" time="0">hidden</animation>
+			</control>
+			<control>
+				<type>image</type>
+				<id>0</id>
+				<posY>762</posY>
+				<posX>128</posX>
+				<width>376</width>
+				<height>1</height>
+				<texture>hiddenmenu_separator_black.png</texture>
+				<visible>!Control.HasFocus(50)+!Control.HasFocus(80)</visible>
+				<animation effect="fade" time="0">WindowClose</animation>
+				<animation effect="slide" start="-150,0" time="100">visible</animation>
+				<animation effect="fade" time="50">visible</animation>
+				<animation effect="fade" time="0">hidden</animation>
+			</control>
+			<control Style="HiddenMenuMenu">
+				<description>Menu label</description>
+				<type>label</type>
+				<id>1</id>
+				<posX>128</posX>
+				<posY>90</posY>	
+				<label>924</label>
+				<visible>!Control.HasFocus(50)+!Control.HasFocus(80)</visible>
+				<animation effect="fade" time="0">WindowClose</animation>
+				<animation effect="slide" start="-150,0" time="100">visible</animation>
+				<animation effect="fade" time="50">visible</animation>
+				<animation effect="fade" time="0">hidden</animation>
+			</control>
+			<control Style="HiddenMenuSubmenu">
+				<description>Playlist label</description>
+				<type>label</type>
+				<id>1</id>
+				<posX>128</posX>
+				<posY>420</posY>
+				<label>136</label>
+				<visible>!Control.HasFocus(50)+!Control.HasFocus(80)</visible>
+				<animation effect="fade" time="0">WindowClose</animation>
+				<animation effect="slide" start="-150,0" time="100">visible</animation>
+				<animation effect="fade" time="50">visible</animation>
+				<animation effect="fade" time="0">hidden</animation>
+			</control>
+			<control Style="HiddenMenuSubmenu">
+				<description>Settings label</description>
+				<type>label</type>
+				<id>1</id>
+				<posX>128</posX>
+				<posY>595</posY>
+				<label>100004</label>
+				<visible>!Control.HasFocus(50)+!Control.HasFocus(80)</visible>
+				<animation effect="fade" time="0">WindowClose</animation>
+				<animation effect="slide" start="-150,0" time="100">visible</animation>
+				<animation effect="fade" time="50">visible</animation>
+				<animation effect="fade" time="0">hidden</animation>
+			</control>
+			<control Style="HiddenMenuSubmenu">
+				<description>Jump to label</description>
+				<type>label</type>
+				<id>1</id>
+				<posX>128</posX>
+				<posY>775</posY>
+				<label>1065</label>
+				<visible>!Control.HasFocus(50)+!Control.HasFocus(80)</visible>
+				<animation effect="fade" time="0">WindowClose</animation>
+				<animation effect="slide" start="-150,0" time="100">visible</animation>
+				<animation effect="fade" time="50">visible</animation>
+				<animation effect="fade" time="0">hidden</animation>
+			</control>
+			<control>
+				<type>group</type>
+				<description>group element</description>
+				<visible>!Control.HasFocus(50)+control.isvisible(50)+!Control.HasFocus(80)</visible>
+				<animation effect="fade" time="0">WindowClose</animation>
+				<animation effect="slide" start="-150,0" time="100">visible</animation>
+				<animation effect="fade" time="50">visible</animation>
+				<animation effect="fade" time="0">hidden</animation>
+				<posX>69</posX>
+				<posY>155</posY>
+				<layout>StackLayout(0, Vertical, true)</layout>		
+
+				<control Style="HiddenMenuItems">
+					<description>View-As</description>
+					<type>menubutton</type>
+					<id>2</id>
+					<label>100</label>
+					<mode>dialoglist</mode>				
+					<dialogTitle>792</dialogTitle> 
+					<textureFocus>-</textureFocus>
+					<textureNoFocus>-</textureNoFocus>
+					<width>497</width>
+					<height>60</height>
+					<textXOff>58</textXOff>
+					<textYOff>14</textYOff>
+					<onright>50</onright>
+					<onleft>50</onleft>
+					<onup>66614</onup>
+					 
+				</control>
+
+				<control Style="HiddenMenuItems">
+					<description>Sort</description>
+					<type>sortbutton</type>
+					<id>3</id>
+					<label>103</label>
+					<textureFocus>-</textureFocus>
+					<textureNoFocus>-</textureNoFocus>
+					<width>497</width>
+					<height>60</height>
+					<textXOff>58</textXOff>
+					<textYOff>14</textYOff>
+					<offsetSortButtonX>270</offsetSortButtonX>
+					<offsetSortButtonY>27</offsetSortButtonY>
+					<onright>50</onright>
+					<onleft>50</onleft>
+					<ondown>5</ondown>
+				</control>
+
+				<control Style="HiddenMenuItems">
+					<description>Switch View</description>
+					<type>menubutton</type>
+					<id>5</id>
+					<label>457</label>
+					<textureFocus>-</textureFocus>
+					<textureNoFocus>-</textureNoFocus>
+					<mode>dialoglist</mode>
+					<dialogTitle>499</dialogTitle>
+					<width>497</width>
+					<height>60</height>
+					<textXOff>58</textXOff>
+					<textYOff>14</textYOff>
+					<onright>50</onright>
+					<onleft>50</onleft>
+					<onup>3</onup>
+					<ondown>7</ondown>
+				</control>
+				
+				<control Style="HiddenMenuItems">
+					<description>Scan</description>
+					<type>button</type>
+					<id>7</id>
+					<label>102</label>
+					<textureFocus>-</textureFocus>
+					<textureNoFocus>-</textureNoFocus>
+					<width>497</width>
+					<height>60</height>
+					<textXOff>58</textXOff>
+					<textYOff>14</textYOff>
+					<onright>50</onright>
+					<onleft>50</onleft>
+					<onup>5</onup>
+					<ondown>20</ondown>					
+				</control>				
+
+				<control>
+					<description>Empty button</description>
+					<type>button</type>
+					<id>0</id>
+					<textureFocus>-</textureFocus>
+					<textureNoFocus>-</textureNoFocus>
+					<width>497</width>
+					<height>60</height>
+					<label>-</label>
+					<visible>true</visible>
+				</control>
+
+				<control Style="HiddenMenuItems">
+					<description>Current Playlist</description>
+					<type>button</type>
+					<id>20</id>
+					<label>4555</label>
+					<textureFocus>-</textureFocus>
+					<textureNoFocus>-</textureNoFocus>
+					<width>497</width>
+					<height>60</height>
+					<textXOff>58</textXOff>
+					<textYOff>14</textYOff>
+					<action>33</action>
+					<onright>50</onright>
+					<onleft>50</onleft>
+					<onup>7</onup>
+					<ondown>9</ondown>					
+				</control>
+
+				<control Style="HiddenMenuItems">
+					<description>My Playlists</description>
+					<type>button</type>
+					<id>9</id>
+					<label>983</label>
+					<textureFocus>-</textureFocus>
+					<textureNoFocus>-</textureNoFocus>
+					<width>497</width>
+					<height>60</height>
+					<textXOff>58</textXOff>
+					<textYOff>14</textYOff>
+					<onright>50</onright>
+					<onleft>50</onleft>
+					<onup>20</onup>
+					<ondown>66610</ondown>
+				</control>
+
+				<control>
+					<description>Empty button</description>
+					<type>button</type>
+					<id>0</id>
+					<textureFocus>-</textureFocus>
+					<textureNoFocus>-</textureNoFocus>
+					<width>497</width>
+					<height>60</height>
+					<label>-</label>
+					<visible>true</visible>
+				</control>
+
+				<control Style="HiddenMenuItems">
+					<description>Video Settings</description>
+					<type>button</type>
+					<id>66610</id>
+					<textureFocus>-</textureFocus>
+					<textureNoFocus>-</textureNoFocus>
+					<width>497</width>
+					<height>60</height>
+					<textXOff>58</textXOff>
+					<textYOff>14</textYOff>
+					<label>6022</label>
+					<hyperlink>703</hyperlink>
+					<onleft>50</onleft>
+					<onright>50</onright>
+					<onup>9</onup>
+					<ondown>66612</ondown>
+				</control>
+
+				<control Style="HiddenMenuItems">
+					<description>Skin Settings</description>
+					<type>button</type>
+					<id>66612</id>
+					<textureFocus>-</textureFocus>
+					<textureNoFocus>-</textureNoFocus>
+					<width>497</width>
+					<height>60</height>
+					<textXOff>58</textXOff>
+					<textYOff>14</textYOff>
+					<label>SkinSettings</label>
+					<hyperlink>155116</hyperlink>
+					<onleft>50</onleft>
+					<onright>50</onright>
+					<onup>66610</onup>
+					<ondown>11900</ondown>
+				</control>
+
+				<control>
+					<description>Empty button</description>
+					<type>button</type>
+					<id>0</id>
+					<textureFocus>-</textureFocus>
+					<textureNoFocus>-</textureNoFocus>
+					<width>497</width>
+					<height>60</height>
+					<label>-</label>
+					<visible>true</visible>
+				</control>
+
+				<control Style="HiddenMenuItems">
+					<description>Trailers</description>
+					<id>11900</id>
+					<type>button</type>
+					<width>497</width>
+					<height>60</height>
+					<textXOff>58</textXOff>
+					<textYOff>14</textYOff>
+					<textureFocus>hiddenmenu_item_selected.png</textureFocus>
+					<textureNoFocus>-</textureNoFocus>
+					<label>#(L(5900))</label>					
+					<onleft>50</onleft>
+					<onright>50</onright>
+					<onup>66612</onup>
+					<ondown>66611</ondown>    
+				</control>	
+
+				<control Style="HiddenMenuItems">
+					<description>SubCentral</description>
+					<id>66611</id>
+					<type>button</type>
+					<width>497</width>
+					<height>60</height>
+					<textXOff>58</textXOff>
+					<textYOff>14</textYOff>
+					<textureFocus>-</textureFocus>
+					<textureNoFocus>-</textureNoFocus>
+					<label>287</label>
+					<hyperlink>84623</hyperlink>
+					<!--<visible>plugin.isenabled(SubCentral)</visible>-->
+					<onleft>50</onleft>
+					<onright>50</onright>
+					<onup>66613</onup>
+					<ondown>66614</ondown>    
+				</control>
+
+				<control Style="HiddenMenuItems">
+					<description>Trakt</description>
+					<type>button</type>
+					<id>66614</id>
+					<width>497</width>
+					<height>60</height>
+					<textXOff>58</textXOff>
+					<textYOff>14</textYOff>
+					<textureFocus>-</textureFocus>
+					<textureNoFocus>-</textureNoFocus>
+					<label>Trakt</label>
+					<hyperlink>87258</hyperlink>
+					<onup>66611</onup>
+					<ondown>2</ondown>
+					<onleft>50</onleft>
+					<onright>50</onright>
+					<!--<visible>plugin.isenabled(Trakt)</visible>-->
+				</control>	
+			</control>
+
+			<!-- SLIDING MENU-->
+			<control>
+				<description>Button 2 - Navigating from outside of menu</description>
+				<type>image</type>
+				<id>0</id>
+				<posX>69</posX>
+				<posY>157</posY>
+				<width>497</width>
+				<height>60</height>
+				<shouldCache>true</shouldCache>
+				<texture>hiddenmenu_item_selected.png</texture>
+				<visible>Control.HasFocus(2)+!Control.isvisible(93761265)</visible>
+				<animation effect="fade" start="100" end="0" time="0">WindowClose</animation>						
+				<animation effect="slide" start="-250,0" end="0,0" time="150" acceleration="-1.4" reversible="false" condition="control.HasFocus(2)">conditional</animation>
+			</control>				
+			<control>
+				<description>Button 2 - Navigating from up</description>
+				<type>image</type>
+				<id>0</id>
+				<posX>69</posX>
+				<posY>157</posY>
+				<width>497</width>
+				<height>60</height>
+				<shouldCache>true</shouldCache>
+				<texture>hiddenmenu_item_selected.png</texture>
+				<animation effect="fade" start="100" end="0" time="0">WindowClose</animation>						
+				<visible>Control.HasFocus(2)+Control.isvisible(93761264)+Control.isvisible(93761265)</visible>
+			</control>
+			<control>
+				<description>Button 2 - Navigating from down</description>
+				<type>image</type>
+				<id>0</id>
+				<posX>69</posX>
+				<posY>157</posY>
+				<width>497</width>
+				<height>60</height>
+				<shouldCache>true</shouldCache>
+				<texture>hiddenmenu_item_selected.png</texture>
+				<visible>Control.HasFocus(2)+!Control.isvisible(93761264)+Control.isvisible(93761265)</visible>
+				<animation effect="fade" start="100" end="0" time="0">WindowClose</animation>						
+				<animation effect="slide" start="0,60" end="0,0" time="150" acceleration="-1.4" reversible="false" condition="control.HasFocus(2)">conditional</animation>
+			</control>	
+			<control>
+				<description>Button 3 - Navigating from up</description>
+				<type>image</type>
+				<id>0</id>
+				<posX>69</posX>
+				<posY>217</posY>
+				<width>497</width>
+				<height>60</height>
+				<shouldCache>true</shouldCache>
+				<texture>hiddenmenu_item_selected.png</texture>
+				<visible>Control.HasFocus(3)+Control.isvisible(93761264)</visible>
+				<animation effect="fade" start="100" end="0" time="0">WindowClose</animation>						
+				<animation effect="slide" start="0,-60" end="0,0" time="150" acceleration="-1.4" reversible="false" condition="control.HasFocus(3)">conditional</animation>
+			</control>
+			<control>
+				<description>Button 3 - Navigating from down</description>
+				<type>image</type>
+				<id>0</id>
+				<posX>69</posX>
+				<posY>217</posY>
+				<width>497</width>
+				<height>60</height>
+				<shouldCache>true</shouldCache>
+				<texture>hiddenmenu_item_selected.png</texture>
+				<visible>Control.HasFocus(3)+!Control.isvisible(93761264)</visible>
+				<animation effect="fade" start="100" end="0" time="0">WindowClose</animation>						
+				<animation effect="slide" start="0,60" end="0,0" time="150" acceleration="-1.4" reversible="false" condition="control.HasFocus(3)">conditional</animation>
+			</control>	
+			<control>
+				<description>Button 5 - Navigating from up</description>
+				<type>image</type>
+				<id>0</id>
+				<posX>69</posX>
+				<posY>277</posY>
+				<width>497</width>
+				<height>60</height>
+				<shouldCache>true</shouldCache>
+				<texture>hiddenmenu_item_selected.png</texture>
+				<visible>Control.HasFocus(5)+Control.isvisible(93761264)</visible>
+				<animation effect="fade" start="100" end="0" time="0">WindowClose</animation>						
+				<animation effect="slide" start="0,-60" end="0,0" time="150" acceleration="-1.4" reversible="false" condition="control.HasFocus(5)">conditional</animation>
+			</control>
+			<control>
+				<description>Button 5 - Navigating from down</description>
+				<type>image</type>
+				<id>0</id>
+				<posX>69</posX>
+				<posY>277</posY>
+				<width>497</width>
+				<height>60</height>
+				<shouldCache>true</shouldCache>
+				<texture>hiddenmenu_item_selected.png</texture>
+				<visible>Control.HasFocus(5)+!Control.isvisible(93761264)</visible>
+				<animation effect="fade" start="100" end="0" time="0">WindowClose</animation>						
+				<animation effect="slide" start="0,60" end="0,0" time="150" acceleration="-1.4" reversible="false" condition="control.HasFocus(5)">conditional</animation>
+			</control>	
+			<control>
+				<description>Button 7 - Navigating from up</description>
+				<type>image</type>
+				<id>0</id>
+				<posX>69</posX>
+				<posY>337</posY>
+				<width>497</width>
+				<height>60</height>
+				<shouldCache>true</shouldCache>
+				<texture>hiddenmenu_item_selected.png</texture>
+				<visible>Control.HasFocus(7)+Control.isvisible(93761264)</visible>
+				<animation effect="fade" start="100" end="0" time="0">WindowClose</animation>						
+				<animation effect="slide" start="0,-60" end="0,0" time="150" acceleration="-1.4" reversible="false" condition="control.HasFocus(5)">conditional</animation>
+			</control>
+			<control>
+				<description>Button 7 - Navigating from down</description>
+				<type>image</type>
+				<id>0</id>
+				<posX>69</posX>
+				<posY>337</posY>
+				<width>497</width>
+				<height>60</height>
+				<shouldCache>true</shouldCache>
+				<texture>hiddenmenu_item_selected.png</texture>
+				<visible>Control.HasFocus(7)+!Control.isvisible(93761264)</visible>
+				<animation effect="fade" start="100" end="0" time="0">WindowClose</animation>						
+				<animation effect="slide" start="0,60" end="0,0" time="150" acceleration="-1.4" reversible="false" condition="control.HasFocus(5)">conditional</animation>
+			</control>							
+			<control>
+				<description>Button 20 - Navigating from up</description>
+				<type>image</type>
+				<id>0</id>
+				<posX>69</posX>
+				<posY>457</posY>
+				<width>497</width>
+				<height>60</height>
+				<shouldCache>true</shouldCache>
+				<texture>hiddenmenu_item_selected.png</texture>
+				<visible>Control.HasFocus(20)+Control.isvisible(93761264)</visible>
+				<animation effect="fade" start="100" end="0" time="0">WindowClose</animation>						
+				<animation effect="slide" start="0,-60" end="0,0" time="150" acceleration="-1.4" reversible="false" condition="control.HasFocus(20)">conditional</animation>
+			</control>
+			<control>
+				<description>Button 20 - Navigating from down</description>
+				<type>image</type>
+				<id>0</id>
+				<posX>69</posX>
+				<posY>457</posY>
+				<width>497</width>
+				<height>60</height>
+				<shouldCache>true</shouldCache>
+				<texture>hiddenmenu_item_selected.png</texture>
+				<visible>Control.HasFocus(20)+!Control.isvisible(93761264)</visible>
+				<animation effect="fade" start="100" end="0" time="0">WindowClose</animation>						
+				<animation effect="slide" start="0,60" end="0,0" time="150" acceleration="-1.4" reversible="false" condition="control.HasFocus(20)">conditional</animation>
+			</control>				
+			<control>
+				<description>Button 9 - Navigating from up</description>
+				<type>image</type>
+				<id>0</id>
+				<posX>69</posX>
+				<posY>517</posY>
+				<width>497</width>
+				<height>60</height>
+				<shouldCache>true</shouldCache>
+				<texture>hiddenmenu_item_selected.png</texture>
+				<visible>Control.HasFocus(9)+Control.isvisible(93761264)</visible>
+				<animation effect="fade" start="100" end="0" time="0">WindowClose</animation>						
+				<animation effect="slide" start="0,-60" end="0,0" time="150" acceleration="-1.4" reversible="false" condition="control.HasFocus(9)">conditional</animation>
+			</control>
+			<control>
+				<description>Button 9 - Navigating from down</description>
+				<type>image</type>
+				<id>0</id>
+				<posX>69</posX>
+				<posY>517</posY>
+				<width>497</width>
+				<height>60</height>
+				<shouldCache>true</shouldCache>
+				<texture>hiddenmenu_item_selected.png</texture>
+				<visible>Control.HasFocus(9)+!Control.isvisible(93761264)</visible>
+				<animation effect="fade" start="100" end="0" time="0">WindowClose</animation>						
+				<animation effect="slide" start="0,60" end="0,0" time="150" acceleration="-1.4" reversible="false" condition="control.HasFocus(9)">conditional</animation>
+			</control>				
+			<control>
+				<description>Button 66610 - Navigating from up</description>
+				<type>image</type>
+				<id>0</id>
+				<posX>69</posX>
+				<posY>637</posY>
+				<width>497</width>
+				<height>60</height>
+				<shouldCache>true</shouldCache>
+				<texture>hiddenmenu_item_selected.png</texture>
+				<visible>Control.HasFocus(66610)+Control.isvisible(93761264)</visible>
+				<animation effect="fade" start="100" end="0" time="0">WindowClose</animation>						
+				<animation effect="slide" start="0,-60" end="0,0" time="150" acceleration="-1.4" reversible="false" condition="control.HasFocus(66610)">conditional</animation>
+			</control>
+			<control>
+				<description>Button 66610 - Navigating from down</description>
+				<type>image</type>
+				<id>0</id>
+				<posX>69</posX>
+				<posY>637</posY>
+				<width>497</width>
+				<height>60</height>
+				<shouldCache>true</shouldCache>
+				<texture>hiddenmenu_item_selected.png</texture>
+				<visible>Control.HasFocus(66610)+!Control.isvisible(93761264)</visible>
+				<animation effect="fade" start="100" end="0" time="0">WindowClose</animation>						
+				<animation effect="slide" start="0,60" end="0,0" time="150" acceleration="-1.4" reversible="false" condition="control.HasFocus(66610)">conditional</animation>
+			</control>				
+			<control>
+				<description>Button 66612 - Navigating from up</description>
+				<type>image</type>
+				<id>0</id>
+				<posX>69</posX>
+				<posY>697</posY>
+				<width>497</width>
+				<height>60</height>
+				<shouldCache>true</shouldCache>
+				<texture>hiddenmenu_item_selected.png</texture>
+				<visible>Control.HasFocus(66612)+Control.isvisible(93761264)</visible>
+				<animation effect="fade" start="100" end="0" time="0">WindowClose</animation>						
+				<animation effect="slide" start="0,-60" end="0,0" time="150" acceleration="-1.4" reversible="false" condition="control.HasFocus(66612)">conditional</animation>
+			</control>
+			<control>
+				<description>Button 66612 - Navigating from down</description>
+				<type>image</type>
+				<id>0</id>
+				<posX>69</posX>
+				<posY>697</posY>
+				<width>497</width>
+				<height>60</height>
+				<shouldCache>true</shouldCache>
+				<texture>hiddenmenu_item_selected.png</texture>
+				<visible>Control.HasFocus(66612)+!Control.isvisible(93761264)</visible>
+				<animation effect="fade" start="100" end="0" time="0">WindowClose</animation>						
+				<animation effect="slide" start="0,60" end="0,0" time="150" acceleration="-1.4" reversible="false" condition="control.HasFocus(66612)">conditional</animation>
+			</control>				
+			<control>
+				<description>Button 66613 - Navigating from up</description>
+				<type>image</type>
+				<id>0</id>
+				<posX>69</posX>
+				<posY>817</posY>
+				<width>497</width>
+				<height>60</height>
+				<shouldCache>true</shouldCache>
+				<texture>hiddenmenu_item_selected.png</texture>
+				<visible>Control.HasFocus(66613)+Control.isvisible(93761264)</visible>
+				<animation effect="fade" start="100" end="0" time="0">WindowClose</animation>						
+				<animation effect="slide" start="0,-60" end="0,0" time="150" acceleration="-1.4" reversible="false" condition="control.HasFocus(66613)">conditional</animation>
+			</control>
+			<control>
+				<description>Button 66613 - Navigating from down</description>
+				<type>image</type>
+				<id>0</id>
+				<posX>69</posX>
+				<posY>817</posY>
+				<width>497</width>
+				<height>60</height>
+				<shouldCache>true</shouldCache>
+				<texture>hiddenmenu_item_selected.png</texture>
+				<visible>Control.HasFocus(66613)+!Control.isvisible(93761264)</visible>
+				<animation effect="fade" start="100" end="0" time="0">WindowClose</animation>						
+				<animation effect="slide" start="0,60" end="0,0" time="150" acceleration="-1.4" reversible="false" condition="control.HasFocus(66613)">conditional</animation>
+			</control>				
+			<control>
+				<description>Button 66611 - Navigating from up</description>
+				<type>image</type>
+				<id>0</id>
+				<posX>69</posX>
+				<posY>877</posY>
+				<width>497</width>
+				<height>60</height>
+				<shouldCache>true</shouldCache>
+				<texture>hiddenmenu_item_selected.png</texture>
+				<visible>Control.HasFocus(66611)+Control.isvisible(93761264)</visible>
+				<animation effect="fade" start="100" end="0" time="0">WindowClose</animation>						
+				<animation effect="slide" start="0,-60" end="0,0" time="150" acceleration="-1.4" reversible="false" condition="control.HasFocus(66611)">conditional</animation>
+			</control>
+			<control>
+				<description>Button 66611 - Navigating from down</description>
+				<type>image</type>
+				<id>0</id>
+				<posX>69</posX>
+				<posY>877</posY>
+				<width>497</width>
+				<height>60</height>
+				<shouldCache>true</shouldCache>
+				<texture>hiddenmenu_item_selected.png</texture>
+				<visible>Control.HasFocus(66611)+!Control.isvisible(93761264)</visible>
+				<animation effect="fade" start="100" end="0" time="0">WindowClose</animation>						
+				<animation effect="slide" start="0,60" end="0,0" time="150" acceleration="-1.4" reversible="false" condition="control.HasFocus(66611)">conditional</animation>
+			</control>				
+			<control>
+				<description>Button 66614 - Navigating from up</description>
+				<type>image</type>
+				<id>0</id>
+				<posX>69</posX>
+				<posY>937</posY>
+				<width>497</width>
+				<height>60</height>
+				<shouldCache>true</shouldCache>
+				<texture>hiddenmenu_item_selected.png</texture>
+				<visible>Control.HasFocus(66614)+Control.isvisible(93761264)</visible>
+				<animation effect="fade" start="100" end="0" time="0">WindowClose</animation>						
+				<animation effect="slide" start="0,-60" end="0,0" time="150" acceleration="-1.4" reversible="false" condition="control.HasFocus(66614)">conditional</animation>>
+		</control>
+		<control>
+			<description>Button 66614 - Navigating from down</description>
+			<type>image</type>
+			<id>0</id>
+			<posX>69</posX>
+			<posY>937</posY>
+			<width>497</width>
+			<height>60</height>
+			<shouldCache>true</shouldCache>
+			<texture>hiddenmenu_item_selected.png</texture>
+			<visible>Control.HasFocus(66614)+!Control.isvisible(93761264)</visible>
+			<animation effect="fade" start="100" end="0" time="0">WindowClose</animation>						
+			<!--<animation effect="slide" start="0,60" end="0,0" time="150" acceleration="-1.4" reversible="false" condition="control.HasFocus(66614)">conditional</animation>-->
+		</control>				
+
+	</control>
+</controls>
+</window>

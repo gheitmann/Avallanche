@@ -1,0 +1,163 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<window>
+    <allowoverlay>yes</allowoverlay>
+    
+    <controls>
+
+        
+       <!--*** Facade Overlay ***-->
+        <control>
+            <id>0</id>
+            <description>Facade Overlay</description>
+            <type>image</type>
+            <visible>string.equals(#WorldWeather.View,Astronomy)</visible>
+            <width>1920</width>
+            <height>1080</height>
+            <texture>weather_bg_transparent_facade.png</texture>
+            <animation effect="fade" time="700">visiblechange</animation>
+        </control>
+
+
+
+        <control>
+			<description>BG</description>
+			<type>image</type>
+			<id>1</id>
+			<posX>0</posX>
+			<posY>93</posY>
+			<width>1890</width>
+			<height>798</height>
+			<texture>weather_overlay_large.png</texture>
+			<visible>string.equals(#WorldWeather.View,Astronomy)+!control.hasfocus(20)</visible>
+			<shouldCache>true</shouldCache>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+			<animation effect="slide" time="250" start="-1890,0">WindowOpen</animation>
+			<animation effect="slide" time="250" end="-1890,0">WindowClose</animation>
+		</control>
+        
+        <!-- *** logo *** -->
+        <control>
+            <description>WorldWeather logo</description>
+            <type>image</type>
+            <id>0</id>
+            <posX>60</posX>
+            <posY>910</posY>
+            <width>200</width>
+            <height>200</height>
+            <align>left</align>
+            <keepaspectratio>yes</keepaspectratio>
+            <texture>worldweather.png</texture>
+            <visible>string.equals(#WorldWeather.View,Astronomy)</visible>
+            <shouldCache>true</shouldCache>
+            <animation effect="fade" time="700">visiblechange</animation>
+        </control>
+        
+        <!--*** Description Label ***-->
+        <control Style="RealWhiteColor">
+            <description>Image description</description>
+            <type>label</type>
+            <id>0</id>
+            <posX>822</posX>
+            <posY>895</posY>
+            <width>1043</width>
+            <align>center</align>
+            <label>#WorldWeather.ImageStarrySkyDescription</label>
+            <font>font14</font>
+            <visible>string.equals(#WorldWeather.View,Astronomy)</visible>
+            <animation effect="fade" time="700">visiblechange</animation>
+        </control>
+        
+        <!--*** Astronomy Image ***-->
+
+    <control>
+      	<description>Starry sky image</description>
+      	<type>image</type>
+      	<id>0</id>
+      	<posX>40</posX>
+      	<posY>121</posY>
+      	<width>1800</width>
+      	<height>740</height>		    
+        <texture>starmap.png</texture>                    	
+	<visible>string.equals(#WorldWeather.View,Astronomy)</visible>
+    	<animation effect="fade" time="700">visiblechange</animation>
+</control>
+
+     
+        
+        <!--*** Zodiac ***-->
+
+<control>
+      <description>Zodiac image BG</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>700</posX>
+      <posY>150</posY>
+      <width>685</width>
+      <height>685</height>
+      <keepaspectratio>yes</keepaspectratio>
+      <texture>zodiac_mark.png</texture>
+     
+      <visible>string.equals(#WorldWeather.View,Astronomy)+string.equals(#WorldWeather.ImageZodiacEnabled,true)+control.hasfocus(21)</visible>
+    </control>
+      
+    <control>
+      <description>Zodiac image</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>700</posX>
+      <posY>150</posY>
+      <width>685</width>
+      <height>685</height>
+      <keepaspectratio>yes</keepaspectratio>
+      <texture>#WorldWeather.ImageZodiac</texture>      
+      
+      <visible>string.equals(#WorldWeather.View,Astronomy)+string.equals(#WorldWeather.ImageZodiacEnabled,true)+control.hasfocus(21)</visible>
+     </control>
+
+        <control>
+            <description>Zodiac Today image</description>
+            <type>image</type>
+            <id>0</id>
+            <posX>650</posX>
+            <posY>960</posY>
+            <width>80</width>
+            <height>80</height>
+            <texture>#WorldWeather.TodayZodiacImage</texture>
+            <visible>string.equals(#WorldWeather.View,Astronomy)+string.equals(#WorldWeather.ImageZodiacEnabled,true)+control.hasfocus(21)</visible>
+            <animation effect="fade" time="700">visiblechange</animation>
+        </control>
+        <control>
+            <description>Zodiac Date Range label</description>
+            <type>label</type>
+            <id>0</id>
+            <posX>100</posX>
+            <posY>1010</posY>
+            <width>1820</width>
+            <align>CENTER</align>
+            <font>font12</font>
+            <label>#WorldWeather.TodayZodiac  #WorldWeather.TodayZodiacDateRange</label>
+            <visible>string.equals(#WorldWeather.View,Astronomy)+string.equals(#WorldWeather.ImageZodiacEnabled,true)+control.hasfocus(21)</visible>
+            <animation effect="fade" time="700">visiblechange</animation>
+        </control>
+        
+        <!--*** Section Label ***-->
+        <control>
+            <description>Section label</description>
+            <type>label</type>
+            <id>0</id>
+            <posX>1832</posX>
+            <posY>958</posY>
+            <width>1170</width>
+            <align>right</align>
+            <label>#WorldWeather.TranslationStarrySky</label>
+            <font>font16</font>
+            <visible>string.equals(#WorldWeather.View,Astronomy)</visible>
+            <animation effect="fade" time="700">visiblechange</animation>
+        </control>
+        
+       
+        
+        
+    </controls>
+</window>

@@ -1,0 +1,174 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--version="1.0" encoding="utf-8" standalone="yes"-->
+<window>	
+	<controls>
+		<!--     *******************************************************************************************  -->
+		<!--     *************************    Logos [List/Playlist/Album/ Views]   *************************  -->
+		<!--     *******************************************************************************************  -->		
+		<control>
+			<description>UnWatched BG Logo</description>
+			<type>image</type>
+			<id>0</id>
+			<posX>788</posX>
+			<posY>870</posY>
+			<width>100</width>
+			<height>50</height>                                    
+			<texture>unwatched_icon.png</texture>			  
+			<visible>[facadeview.list|facadeview.album|facadeview.playlist]+Control.HasFocus(50)+string.equals(#Youtube.fm.Curent.Video.IsWatched, false )+!string.equals(#Youtube.fm.Curent.Video.Title,)+!string.equals(#selecteditem,..)</visible>                  	        
+		</control> 
+		<control>
+			<description>Watched Logo</description>
+			<type>image</type>
+			<id>0</id>
+			<posX>788</posX>
+			<posY>870</posY>
+			<width>100</width>
+			<height>50</height>                                  
+			<texture>watched_icon.png</texture>		  
+			<visible>[facadeview.list|facadeview.album|facadeview.playlist]+Control.HasFocus(50)+!string.equals(#Youtube.fm.Curent.Video.IsWatched, false )</visible>                  	        
+		</control>
+
+		<control>
+			<description>IsDownloaded Logo</description>
+			<type>image</type>
+			<id>0</id>                  
+			<posX>660</posX>
+			<posY>875</posY>
+			<width>50</width>
+			<height>35</height>                                          
+			<texture>defaultFolder.png</texture>
+			<visible>[facadeview.list|facadeview.album|facadeview.playlist]+!string.equals(#Youtube.fm.Curent.Video.Title,)+Control.HasFocus(50)+!string.equals(#Youtube.fm.Curent.Video.IsDownloaded, false )+!string.equals(#selecteditem,..)</visible>                  	        
+		</control>
+
+		<control>
+			<description>HD Logo</description>
+			<type>image</type>
+			<id>0</id>
+			<posX>600</posX>
+			<posY>875</posY>
+			<width>80</width>
+			<height>35</height>                                             
+			<texture>Logos\video\HD.png</texture>	  
+			<visible>[facadeview.list|facadeview.album|facadeview.playlist]+Control.HasFocus(50)+!string.equals(#Youtube.fm.Curent.Video.IsHD, false )+!string.equals(#Youtube.fm.Curent.Video.Title,)+!string.equals(#selecteditem,..)</visible>                  	        
+		</control>
+
+		<control>
+			<description>SD Logo</description>
+			<type>image</type>
+			<id>0</id>
+			<posX>600</posX>
+			<posY>875</posY>
+			<width>80</width>
+			<height>35</height>                                             
+			<texture>Logos\video\SD.png</texture>
+			<visible>[facadeview.list|facadeview.album|facadeview.playlist]+Control.HasFocus(50)+string.equals(#Youtube.fm.Curent.Video.IsHD, false )+!string.equals(#Youtube.fm.Curent.Video.Title,)+!string.equals(#selecteditem,..)</visible>                  	        
+		</control>		
+
+		<!--     *******************************************************************************************  -->
+		<!--     **************   Logos [Smallicons/Largeicons/Coverflow/Filmstrip/ Views]   ***************  -->
+		<!--     *******************************************************************************************  -->		
+
+		<control>
+			<description>UnWatched BG Logo</description>
+			<type>image</type>
+			<id>0</id>
+			<posX>558</posX>
+			<posY>870</posY>
+			<width>100</width>
+			<height>50</height>                                            
+			<texture>unwatched_icon.png</texture>	  
+			<visible>[facadeview.coverflow|facadeview.filmstrip|facadeview.smallicons|facadeview.largeicons]+Control.HasFocus(50)+string.equals(#Youtube.fm.Curent.Video.IsWatched, false )+!string.equals(#Youtube.fm.Curent.Video.Title,)+!string.equals(#selecteditem,..)</visible>                  	        
+		</control> 
+
+		<control>
+			<description>Watched Logo</description>
+			<type>image</type>
+			<id>0</id>
+			<posX>558</posX>
+			<posY>870</posY>
+			<width>100</width>
+			<height>50</height>                                              
+			<texture>watched_icon.png</texture>	  
+			<visible>[facadeview.coverflow|facadeview.filmstrip|facadeview.smallicons|facadeview.largeicons]+Control.HasFocus(50)+!string.equals(#Youtube.fm.Curent.Video.IsWatched, false )</visible>                  	        
+		</control>
+
+		<control>
+			<description>HD Logo</description>
+			<type>image</type>
+			<id>0</id>
+			<posX>440</posX>
+			<posY>875</posY>
+			<width>80</width>
+			<height>35</height>                                             
+			<texture>Logos\video\HD.png</texture>	  
+			<visible>[facadeview.coverflow|facadeview.filmstrip|facadeview.smallicons|facadeview.largeicons]+Control.HasFocus(50)+!string.equals(#Youtube.fm.Curent.Video.IsHD, false )+!string.equals(#Youtube.fm.Curent.Video.Title,)+!string.equals(#selecteditem,..)</visible>                  	        
+		</control>
+		
+		<control>
+			<description>SD Logo</description>
+			<type>image</type>
+			<id>0</id>
+			<posX>440</posX>
+			<posY>875</posY>
+			<width>80</width>
+			<height>35</height>                                             
+			<texture>Logos\video\SD.png</texture>
+			<visible>[facadeview.coverflow|facadeview.filmstrip|facadeview.smallicons|facadeview.largeicons]+Control.HasFocus(50)+string.equals(#Youtube.fm.Curent.Video.IsHD, false )+!string.equals(#Youtube.fm.Curent.Video.Title,)+!string.equals(#selecteditem,..)</visible>                  	        
+		</control>
+
+		<control>
+			<description>IsDownloaded Logo</description>
+			<type>image</type>
+			<id>0</id>
+			<posX>430</posX>
+			<posY>875</posY>
+			<width>50</width>
+			<height>35</height>                                             
+			<texture>defaultFolder.png</texture>
+			<visible>[facadeview.coverflow|facadeview.filmstrip|facadeview.smallicons|facadeview.largeicons]+!string.equals(#Youtube.fm.Curent.Video.Title,)+Control.HasFocus(50)+!string.equals(#Youtube.fm.Curent.Video.IsDownloaded, false )+!string.equals(#selecteditem,..)</visible>
+		</control>
+		<!--     *******************************************************************************************  -->
+		<!--     ***********   Downloading Section View Only if Downloading Now is In Process   ************  -->
+		<!--     ********   [List/Playlist/Album/Smallicons/Largeicons/Coverflow/Filmstrip Views]   ********  -->
+		<!--     *******************************************************************************************  -->                
+		<control>
+			<description>Downloading Notfication Logo</description>
+			<type>image</type>
+			<id>0</id>
+			<posX>30</posX>
+			<posY>875</posY>
+			<width>35</width>
+			<height>35</height>
+			<keepaspectratio>yes</keepaspectratio>            
+			<texture>isupdate.png</texture>	  
+			<visible>string.equals(#Youtube.fm.IsDownloading, true )</visible>
+			<animation effect="fade" time="70" reversible="false">visible</animation>	        
+		</control>
+		<control>
+			<description>Downloading Progress Bar BG</description>
+			<type>image</type>
+			<id>1</id>
+			<posX>77</posX>
+			<posY>875</posY>
+			<width>220</width>
+			<height>16</height>
+			<texture>now_playing_video_progress_bg.png</texture>
+			<visible>string.equals(#Youtube.fm.IsDownloading, true )</visible>		  
+		</control>
+		<control>
+			<description>Downloading Progress Bar</description>
+			<type>progress</type>
+			<id>118</id>
+			<posX>65</posX>
+			<posY>884</posY>
+			<width>221</width>
+			<height>5</height> 
+			<texturebg>-</texturebg>
+			<lefttexture>-</lefttexture>           
+			<midtexture>now_playing_progress_bar.png</midtexture>
+			<righttexture>-</righttexture>                  
+			<label>#Youtube.fm.Download.Progress</label>
+			<visible>string.equals(#Youtube.fm.IsDownloading, true)</visible>                  
+		</control>         		
+	</controls>
+</window>

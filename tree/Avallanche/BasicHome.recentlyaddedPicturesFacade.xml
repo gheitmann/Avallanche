@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<window>
+	<controls>
+
+		<control>
+			<animation effect="fade" start="100" end="0" time="200" reversible="true">Hidden</animation>
+			<animation effect="fade" start="0" end="100" delay="150" time="400" reversible="true">Visible</animation>
+			<animation effect="fade" start="0" end="100" time="300" delay="350">WindowOpen</animation>
+			<animation effect="fade" start="100" end="0" time="0" delay="0">WindowClose</animation>
+			<type>facadeview</type>
+			<id>919199710</id>		
+			<control Style="LatestFacadeList">
+				<description>Movie List</description>
+				<type>listcontrol</type>
+				<id>50</id>
+				<onleft>901</onleft>
+				<onright>919199710</onright>
+				<scrollOffset>1</scrollOffset>
+				<posX>1220</posX>
+				<posY>280</posY>
+				<height>260</height>
+				<width>590</width>
+				<font>font12</font>
+				<font2>font12</font2>
+				<textXOff>40</textXOff>
+				<textYOff>0</textYOff>
+				<textXOff2>2200</textXOff2>
+				<textYOff2>20</textYOff2>
+				<textXOff3>2400</textXOff3>				
+				<textYOff3>0</textYOff3>								
+				<textureHeight>40</textureHeight>
+				<textureFocus>recently_play_focus.png</textureFocus>
+				<textureNoFocus>recently_play_nofocus.png</textureNoFocus>
+				<dimColor>ffffffff</dimColor>
+				<spinPosX>1832</spinPosX>
+				<spinPosY>755</spinPosY>
+				<thumbAnimation effect="zoom" acceleration="-2" start="100,100" reversible="false" end="108,108" center="0,500" time="200">focus</thumbAnimation>
+				<thumbAnimation effect="zoom" start="108,108" reversible="false" end="100,100" center="0,500" time="100">unfocus</thumbAnimation>
+				<visible allowhiddenfocus="true">string.equals(#recentMedia,Pictures) + ![control.isvisible(601) | control.isvisible(501)] +string.equals(#latestMediaHandler.picture.latest.enabled,true) + string.equals(#Avallanche.basichomeHide,no)</visible>
+			</control>
+		</control>
+
+	</controls>
+</window>

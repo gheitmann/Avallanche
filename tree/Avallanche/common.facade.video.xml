@@ -1,0 +1,142 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+
+<controls>
+
+	<control>
+		<description>group element</description>
+		<type>group</type>
+		<control>
+		<animation effect="fade" start="0" end="100" time="300" delay="350">WindowOpen</animation>
+		<animation effect="fade" start="100" end="0" time="0" delay="0">WindowClose</animation>
+			<description>composite control consisting of a list control and a thumbnail panel</description>
+			<type>facadeview</type>
+			<id>50</id>
+			<control>
+				<description>listcontrol</description>
+				<type>listcontrol</type>
+				<id>50</id>
+				<onleft>2</onleft>
+				<onright>80</onright>
+				<scrollOffset>1</scrollOffset>
+				<posX>1166</posX>
+				<posY>236</posY>
+				<height>700</height>
+				<width>684</width>
+				<textXOff>50</textXOff>
+				<textureHeight>55</textureHeight>
+				<textureFocus>listcontrol_item_selected_small.png</textureFocus>
+				<dimColor>ffffffff</dimColor>
+			</control>
+
+			<control>
+				<description>Filmstrip view</description>
+				<type>filmstrip</type>
+				<dimColor>90ffffff</dimColor>
+				<id>50</id>
+				<scrollOffset>3</scrollOffset>
+				<folderPrefix></folderPrefix>
+				<folderSuffix></folderSuffix>
+				<posX>114</posX>
+				<posY>520</posY>
+				<width>1920</width>
+				<height>768</height>
+				<onup>2</onup>
+				<ondown>2</ondown>
+				<onleft>50</onleft>
+				<onright>50</onright>
+				<thumbWidth>231</thumbWidth>
+				<thumbHeight>327</thumbHeight>
+				<thumbPosX>0</thumbPosX>
+				<thumbPosY>0</thumbPosY>
+				<itemWidth>248</itemWidth>
+				<itemHeight>345</itemHeight>
+				<textureWidth>231</textureWidth>
+				<textureHeight>327</textureHeight>
+				<textYOff>-2000</textYOff>
+				<imageFolderFocus>-</imageFolderFocus>
+				<frame>-</frame>
+				<frameFocus>-</frameFocus>
+				<background>-</background>
+				<thumbs flipY="true" diffuse="Thumb_Mask.png" mask="video_filmstrip_fanart_mask.png"></thumbs>
+				<showFrame>yes</showFrame>
+				<showFolder>no</showFolder>
+				<showBackGround>no</showBackGround>
+				<showInfoImage>no</showInfoImage>
+				<keepaspectratio>no</keepaspectratio>
+				<thumbAnimation effect="zoom" acceleration="-2" start="100,100" reversible="false" end="138,138" center="0,780" time="400">focus</thumbAnimation>
+				<thumbAnimation effect="zoom" start="138,138" reversible="false" end="100,100" center="0,780" time="100">unfocus</thumbAnimation>
+		</control>
+
+			<control>
+				<description>Thumbnail Panel</description>
+				<type>thumbnailpanel</type>
+				<id>50</id>
+				<posX>710</posX>
+				<posY>162</posY>
+				<width>1250</width>
+				<height>600</height>
+				<folderPrefix></folderPrefix>
+				<folderSuffix></folderSuffix>
+				<onleft>2</onleft>
+				<onright>2</onright>
+				<itemWidth>126</itemWidth>
+				<itemHeight>174</itemHeight>
+				<textureWidth>121</textureWidth>
+				<textureHeight>169</textureHeight>
+				<thumbWidth>105</thumbWidth>
+				<thumbHeight>165</thumbHeight>
+				<thumbPosX>15</thumbPosX>
+				<thumbPosY>1</thumbPosY>
+				<itemWidthBig>189</itemWidthBig>
+				<itemHeightBig>254</itemHeightBig>
+				<thumbWidthBig>155</thumbWidthBig>
+				<thumbHeightBig>240</thumbHeightBig>
+				<textureWidthBig>179</textureWidthBig>
+				<textureHeightBig>247</textureHeightBig>
+				<thumbPosXBig>20</thumbPosXBig>
+				<thumbPosYBig>5</thumbPosYBig>
+				<zoomXPixels>40</zoomXPixels>
+				<zoomYPixels>60</zoomYPixels>
+				<hideUnfocusTexture>no</hideUnfocusTexture>
+				<keepaspectratio>no</keepaspectratio>
+				<renderFocusText>no</renderFocusText>
+				<renderUnfocusText>no</renderUnfocusText>
+				<showFrame>true</showFrame>
+				<frameNoFocus>video_filmstrip_frame.png</frameNoFocus><!--sweborn-->
+				<frameFocus>video_filmstrip_frame2.png</frameFocus><!--sweborn-->
+				<textureMask>poster_mask.png</textureMask><!--sweborn-->
+				<shadowAngle>90</shadowAngle>
+    				<shadowDistance>50</shadowDistance>
+				<thumbZoom>yes</thumbZoom>
+                		<spinPosX>1832</spinPosX>
+                		<spinPosY>730</spinPosY>
+		   	</control>
+
+			<control>
+				<description>playlist listcontrol</description>
+				<type>playlistcontrol</type>
+				<id>50</id>
+				<posX>1165</posX>
+				<posY>170</posY>
+				<width>700</width>
+    				<height>550</height>
+				<textXOff>40</textXOff>
+				<textXOff2>550</textXOff2>				
+				<upBtnXOffset>592</upBtnXOffset>
+    				<downBtnXOffset>618</downBtnXOffset>
+    				<deleteBtnXOffset>645</deleteBtnXOffset>				   								
+				<onleft>2</onleft>
+				<onright>50</onright>
+				<spinPosX>1832</spinPosX>
+                		<spinPosY>730</spinPosY>
+				<scrollOffset>1</scrollOffset>
+				<dimColor>ffffffff</dimColor>	
+			</control>
+
+		</control>
+
+	</control>
+
+</controls>
+</window>

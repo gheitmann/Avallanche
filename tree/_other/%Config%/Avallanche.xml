@@ -1,0 +1,135 @@
+<?xml version="1.0" encoding="utf-8"?>
+<profile>
+  <section name="AvallancheBasicHome">
+    <entry name="theme">blue</entry>
+    <entry name="menuItemName0">OnlineVideo</entry>
+    <entry name="menuItemHyperlink0">4755</entry>
+    <entry name="menuItemBgImage0">default3.jpg</entry>
+    <entry name="menuItemName1">LiveTV</entry>
+    <entry name="menuItemHyperlink1">1</entry>
+    <entry name="menuItemBgImage1">tv</entry>
+    <entry name="menuItemRecentMedia1">Recordings</entry>
+    <entry name="menuItemName2">Video</entry>
+    <entry name="menuItemHyperlink2">6</entry>
+    <entry name="menuItemBgImage2">movies (user)</entry>
+    <entry name="menuItemName3">Movies</entry>
+    <entry name="menuItemHyperlink3">96742</entry>
+    <entry name="menuItemBgImage3">movies (user)</entry>
+    <entry name="menuItemRecentMedia3">MovingPictures</entry>
+    <entry name="menuItemName4">Series</entry>
+    <entry name="menuItemHyperlink4">9811</entry>
+    <entry name="menuItemBgImage4">series</entry>
+    <entry name="menuItemParameter4">All</entry>
+    <entry name="menuItemRecentMedia4">TVSeries</entry>
+    <entry name="menuItemName5">Pictures</entry>
+    <entry name="menuItemHyperlink5">2</entry>
+    <entry name="menuItemBgImage5">pictures</entry>
+    <entry name="menuItemRecentMedia5">Pictures</entry>
+    <entry name="menuItemName6">Plugins</entry>
+    <entry name="menuItemHyperlink6">34</entry>
+    <entry name="menuItemBgImage6">plugins</entry>
+    <entry name="menuItemName7">Settings</entry>
+    <entry name="menuItemHyperlink7">4</entry>
+    <entry name="menuItemBgImage7">hover_settings.png</entry>
+    <entry name="menuItemName8">Music</entry>
+    <entry name="menuItemHyperlink8">504</entry>
+    <entry name="menuItemBgImage8">music</entry>
+    <entry name="menuItemParameter8">528</entry>
+    <entry name="menuItemRecentMedia8">Music</entry>
+    <entry name="menuItemName9">Weather</entry>
+    <entry name="menuItemHyperlink9">7977</entry>
+    <entry name="menuItemBgImage9">hover_meteo.png</entry>
+  </section>
+  <section name="TVConfig">
+    <entry name="TVMiniGuideSize">3</entry>
+    <entry name="TVGuideSize">8</entry>
+  </section>
+  <section name="TVSeriesConfig">
+    <entry name="TVSeriesInfo">0</entry>
+    <entry name="TVSeriesWidebannerMod">0</entry>
+  </section>
+  <section name="UpdateConfig">
+    <entry name="updateCheckOnStart">1</entry>
+    <entry name="updateCheckForUpdateAt">0</entry>
+    <entry name="updateCheckInterval">-1</entry>
+    <entry name="updateCheckTime">1:07 PM</entry>
+    <entry name="updateRunPatchUtilityUnattended">1</entry>
+    <entry name="updatePatchUtilityRestartMP">1</entry>
+    <entry name="updatePatchAppliedLastRun">0</entry>
+    <entry name="updateNextUpdateCheck">23:52:24.0312500</entry>
+  </section>
+  <section name="AvallancheBasicHomeSubmenu0">
+  </section>
+  <section name="AvallancheHomeSubmenu2">
+  </section>
+  <section name="AvallancheBasicHomeSubmenu6">
+  </section>
+  <section name="MyFilmsConfig">
+    <entry name="MyFilmsInfo">0</entry>
+    <entry name="MyFilmsThumbMod">0</entry>
+  </section>
+  <section name="MiscConfig">
+    <entry name="MiscHidePoster">1</entry>
+    <entry name="MiscShowRSS">1</entry>
+    <entry name="MiscShowHiddenMenu">1</entry>
+    <entry name="miscUnfocusedAlphaListItems">150</entry>
+    <entry name="miscUnfocusedAlphaThumbs">150</entry>
+    <entry name="miscUseLargeFonts">0</entry>
+    <entry name="MiscShow5DayWeather">1</entry>
+    <entry name="MiscTrailerSite">0</entry>
+    <entry name="miscTextColor">2F4F4F</entry>
+    <entry name="miscTextColor2">2F4F4F</entry>
+    <entry name="miscTextColor3">A9A9A9</entry>
+    <entry name="miscRemoteColor">7FFFD4</entry>
+    <entry name="miscWatchedColor">483D8B</entry>
+    <entry name="MiscBasichomeHide">0</entry>
+    <entry name="MiscDisablePoster">0</entry>
+  </section>
+  <section name="AvallancheBasicHomeSubmenu3">
+  </section>
+  <section name="AvallancheBasicHomeSubmenu5">
+  </section>
+  <section name="AvallancheBasicHomeSubmenu4">
+    <entry name="submenuItemName0">Recent Unwatched</entry>
+    <entry name="submenuItemHyperlink0">9811</entry>
+    <entry name="submenuItemParameter0">Recent Unwatched</entry>
+    <entry name="submenuItemName1">Latest Aired</entry>
+    <entry name="submenuItemHyperlink1">9811</entry>
+    <entry name="submenuItemParameter1">Latest</entry>
+    <entry name="submenuItemName2">New</entry>
+    <entry name="submenuItemHyperlink2">9811</entry>
+    <entry name="submenuItemParameter2">RecentlyAdded</entry>
+  </section>
+  <section name="VideoConfig">
+    <entry name="VideoInfo">0</entry>
+    <entry name="VideoThumbMod">2</entry>
+  </section>
+  <section name="AvallancheBasicHomeSubmenu1">
+    <entry name="submenuItemName0">Recordings</entry>
+    <entry name="submenuItemHyperlink0">603</entry>
+    <entry name="submenuItemName1">Guide</entry>
+    <entry name="submenuItemHyperlink1">600</entry>
+    <entry name="submenuItemName2">Program Search</entry>
+    <entry name="submenuItemHyperlink2">604</entry>
+    <entry name="submenuItemName3">Scheduled Recordings</entry>
+    <entry name="submenuItemHyperlink3">601</entry>
+  </section>
+  <section name="AvallancheBasicHomeSubmenu8">
+    <entry name="submenuItemName0">Last.FM</entry>
+    <entry name="submenuItemHyperlink0">7890</entry>
+    <entry name="submenuItemName1">YouTube.FM</entry>
+    <entry name="submenuItemHyperlink1">29050</entry>
+    <entry name="submenuItemName2">Rockstar</entry>
+    <entry name="submenuItemHyperlink2">47286</entry>
+    <entry name="submenuItemName3">Playlist</entry>
+    <entry name="submenuItemHyperlink3">500</entry>
+    <entry name="submenuItemName4">Now Playing</entry>
+    <entry name="submenuItemHyperlink4">510</entry>
+  </section>
+  <section name="AvallancheBasicHomeSubmenu7">
+  </section>
+  <section name="MovingPicturesConfig">
+    <entry name="MovingPicturesInfo">0</entry>
+    <entry name="MovingPicturesThumbMod">0</entry>
+  </section>
+</profile>

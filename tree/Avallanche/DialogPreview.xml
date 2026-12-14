@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+    <id>2012</id>
+    <defaultcontrol>3</defaultcontrol>
+    <allowoverlay>no</allowoverlay>
+    <controls>
+	
+		<control>
+			<type>image</type>
+			<id>0</id>
+			<width>1920</width>
+			<height>1080</height>
+			<texture>semi_trans_back_general_menu.png</texture>
+			<animation effect="fade" time="400">windowopen</animation>
+			<animation effect="fade" time="400">windowclose</animation>
+			<visible>!window.isvisible(602)+!window.isvisible(2005)</visible>
+		</control>
+		
+    <control>
+    	<description>group element</description>
+      <type>group</type>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="0">WindowClose</animation>
+			<animation effect="slide" start="0,200" end="0,0" tween="quadratic" easing="in" time="150" delay="0">WindowOpen</animation>
+	
+      <control>
+      	<id>0</id>
+        <type>image</type>
+        <posX>441</posX>
+        <posY>296</posY>
+        <width>1040</width>
+        <height>679</height>
+        <texture>context_background.png</texture>
+      </control>
+			
+      <control Style="HiddenMenuMenu">
+                <id>4</id>
+                <description>Heading text label</description>
+                <type>label</type>
+                <posX>679</posX>
+                <posY>400</posY>
+		<width>580</width>
+                <font>font20</font>                
+                <label>181</label>
+            </control>
+			
+      <control>
+		<id>3</id>
+		<description>options listcontrol</description>
+		<type>listcontrol</type>
+		<onleft>10</onleft>
+		<onright>10</onright>
+		<posX>620</posX>
+		<posY>540</posY>
+		<width>400</width>
+		<height>350</height>
+		<textXOff2>525</textXOff2>
+		<textYOff2>16</textYOff2>
+		<spinPosX>729</spinPosX>
+		<spinPosY>830</spinPosY>
+		<textXOff>50</textXOff>
+		<textYOff>16</textYOff>
+		<textureFocus>context_item_selected.png</textureFocus>
+		<textureNoFocus>-</textureNoFocus>
+		<textureHeight>70</textureHeight>
+		<spaceBetweenItems>1</spaceBetweenItems>
+		<PinIconWidth>15</PinIconWidth>
+		<PinIconHeight>15</PinIconHeight>
+		<PinIconXOff>2000</PinIconXOff>
+		<PinIconYOff>15</PinIconYOff>
+		<unfocusedAlpha>150</unfocusedAlpha>		
+	</control>
+      <control>
+        <description>preview</description>
+        <id>6</id>
+        <type>image</type>
+        <posX>1115</posX>
+        <posY>525</posY>
+        <width>200</width>
+        <height>200</height>
+        <keepaspectratio>true</keepaspectratio>
+      </control>
+    </control>
+  </controls>
+</window>

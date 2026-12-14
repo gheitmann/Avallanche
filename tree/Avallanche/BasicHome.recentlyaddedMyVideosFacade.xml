@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<window>
+	<controls>
+
+		<control>
+			<animation effect="fade" start="100" end="0" time="200" reversible="true">Hidden</animation>
+			<animation effect="fade" start="0" end="100" delay="150" time="400" reversible="true">Visible</animation>
+			<animation effect="fade" start="0" end="100" time="300" delay="350">WindowOpen</animation>
+			<animation effect="fade" start="100" end="0" time="0" delay="0">WindowClose</animation>
+			<type>facadeview</type>
+			<id>919198710</id>		
+			<control>
+				<description>Filmstrip view</description>
+				<type>filmstrip</type>
+				<dimColor>90ffffff</dimColor>
+				<id>919198710</id>
+				<scrollOffset>3</scrollOffset>
+				<folderPrefix/>
+				<folderSuffix/>
+				<posX>1216</posX>
+				<posY>303</posY>
+				<width>625</width>
+				<height>400</height>
+				<onup>919198710</onup>
+				<ondown>919198710</ondown>
+				<onleft>919198710</onleft>
+				<onright>919198710</onright>				
+				<thumbWidth>176</thumbWidth>
+				<thumbHeight>252</thumbHeight>
+				<thumbPosX>3</thumbPosX>
+				<thumbPosY>3</thumbPosY>
+				<itemWidth>208</itemWidth>
+				<itemHeight>280</itemHeight>
+				<textureWidth>183</textureWidth>
+				<textureHeight>258</textureHeight>
+				<textYOff>-2000</textYOff>
+				<imageFolderFocus>-</imageFolderFocus>
+				<frame>video_filmstrip_frame2.png</frame> 
+				<frameFocus>video_filmstrip_frame2.png</frameFocus> 
+				<background>-</background>
+				<scrollOffset>2</scrollOffset>
+				<thumbs flipY="true" diffuse="Thumb_Mask.png" mask="poster_mask.png"/>
+				<showFrame>yes</showFrame>
+				<showFolder>no</showFolder>
+				<showBackGround>no</showBackGround>
+				<showInfoImage>no</showInfoImage>
+				<scrollbarBackground>-</scrollbarBackground>				
+				<scrollbarLeft>-</scrollbarLeft>
+				<scrollbarRight>-</scrollbarRight>
+				<scrollbarWidth>630</scrollbarWidth>
+				<scrollbarHeight>5</scrollbarHeight>
+				<scrollbarYOff>500</scrollbarYOff>
+				<spinPosY>755</spinPosY>
+				<thumbAnimation effect="zoom" start="100,100" reversible="false" end="108,111" center="0,430" time="200">focus</thumbAnimation>
+				<thumbAnimation effect="zoom" start="108,111"  reversible="false" end="100,100" center="0,430" time="100">unfocus</thumbAnimation>		  
+				<visible allowhiddenfocus="true">string.equals(#recentMedia,MyVideos) + ![control.isvisible(601) | control.isvisible(501)] +string.equals(#latestMediaHandler.myvideo.latest.enabled,true) + string.equals(#Avallanche.basichomeHide,no)</visible>
+			</control>
+		</control>
+
+	</controls>
+</window>

@@ -1,0 +1,80 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+  <id>87272</id>
+  <defaultcontrol>2</defaultcontrol>
+  <allowoverlay>no</allowoverlay>
+  
+<controls>
+	    		
+	<control Style="HeaderLabels">
+		<type>label</type>
+		<description>Header label</description>
+		<id>121</id>
+		<posX>185</posX>
+		<posY>38</posY>
+		<width>500</width>
+		<label>#Trakt.Translation.GeneralSettings.Label</label>
+		<font>font22</font>
+        	<animation effect="fade" time="250">WindowOpen</animation>
+        	<animation effect="fade" time="250">WindowClose</animation>
+	</control>        	      		
+     	
+	<import>Trakt.Common.xml</import>
+	<import>common.time.xml</import>
+	
+	<control>
+		<description>buttons</description>
+		<type>group</type>
+		<posX>681</posX>
+    	<posY>153</posY>
+		<layout>StackLayout</layout>
+	<control>
+		<type>button</type>
+        <description>Create New Account</description>
+        <id>2</id>
+        <label>#Trakt.Translation.CreateNewAccount.Label</label>
+        <textXOff>50</textXOff>
+        <textYOff>10</textYOff>
+        <height>55</height>
+	    <width>530</width>
+        <textureFocus>listcontrol_item_selected_small.png</textureFocus>
+        <textureNoFocus>-</textureNoFocus>      
+        <onright>442</onright>            		
+		<animation effect="fade" start="0" end="100" time="300" delay="350">WindowOpen</animation>
+		<animation effect="fade" start="100" end="0" time="0" delay="0">WindowClose</animation>	 
+	</control>
+      <control>
+        <description>Login to Existing Account</description>
+        <type>button</type>
+        <id>3</id>
+        <label>#Trakt.Translation.LoginExistingAccount.Label</label>
+        <textXOff>50</textXOff>
+        <textYOff>10</textYOff>
+        <height>55</height>
+	    <width>530</width>
+        <textureFocus>listcontrol_item_selected_small.png</textureFocus>
+        <textureNoFocus>-</textureNoFocus>        
+        <onright>442</onright>        
+		<animation effect="fade" start="0" end="100" time="300" delay="350">WindowOpen</animation>
+		<animation effect="fade" start="100" end="0" time="0" delay="0">WindowClose</animation>	 
+	 </control>
+      
+      <control>
+        <description>Disconnect Current Account</description>
+        <type>button</type>
+        <id>4</id>		
+        <label />
+        <textXOff>50</textXOff>
+        <textYOff>10</textYOff>
+        <height>55</height>
+	    <width>530</width>
+        <textureFocus>listcontrol_item_selected_small.png</textureFocus>
+        <textureNoFocus>-</textureNoFocus>
+        <onright>442</onright>        
+		<animation effect="fade" start="0" end="100" time="300" delay="350">WindowOpen</animation>
+		<animation effect="fade" start="100" end="0" time="0" delay="0">WindowClose</animation>	 
+	</control>
+    </control>
+    <import>Trakt.AccountDialog.xml</import>
+  </controls>
+</window>

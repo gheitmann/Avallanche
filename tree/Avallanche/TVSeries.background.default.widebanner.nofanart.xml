@@ -1,0 +1,460 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+	<controls>    
+		<!--            :: HEADER ::            -->
+		<control Style="HeaderLabels">
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+			<type>label</type>
+			<id>1</id>
+			<posX>185</posX>
+			<posY>38</posY>
+			<width>500</width>
+			<label>#TVSeries.Translation.Series_Plural.Label</label>
+			<font>font22</font>
+		</control>	
+
+		<control>
+			<description>background listview</description>
+			<type>image</type>
+			<id>1</id>
+			<posX>0</posX>
+			<posY>0</posY>
+			<width>1920</width>
+			<height>1080</height>
+			<texture>overlay.png</texture>
+			<visible>[[control.isvisible(1237)+control.isvisible(1242)]|control.isvisible(1238)|control.isvisible(1239)|control.isvisible(1240)]+facadeview.list|facadeview.largeicons</visible>	  		
+		</control>
+
+		
+<!-- 			:: DVD COVER (Series) :: -->
+
+
+		<control>
+			<description>background listview poster enabled (Series)</description>
+			<type>image</type>
+			<id>0</id>
+			<posX>3</posX>
+			<posY>120</posY>
+			<width>1200</width>
+			<height>590</height>
+			<texture>viewport_poster.png</texture>
+			<visible>[[control.isvisible(1237)+control.isvisible(1242)]+facadeview.list] + string.equals(#Avallanche.hidePoster,no)</visible>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="0">WindowClose</animation>
+			<animation effect="slide" time="250" start="-1890,0">WindowOpen</animation>
+			<animation effect="slide" time="250" end="-1890,0">WindowClose</animation>
+			<animation effect="slide" start="600" end="0" time="350" delay="350">visible</animation>
+			<animation effect="slide" start="0" end="600" time="150" delay="4000">hidden</animation>		
+			<animation effect="fade" start="100" end="0" time="0" condition="control.IsVisible(900)">conditional</animation>
+			<animation effect="fade" start="100" end="0" time="0" condition="Control.IsVisible(51)">conditional</animation>
+		</control>
+    
+		<control>
+                        <description>Rotating blank disc</description>
+                        <type>image</type>
+                        <id>0</id>
+                        <posX>776</posX>
+                        <posY>226</posY>
+                        <width>378</width>
+                        <height>378</height>
+                        <texture>..\..\..\thumbs\CDArt\Movies\cd.png</texture>
+                        <keepaspectratio>yes</keepaspectratio>
+                        <visible>[control.isvisible(1237)+control.isvisible(1242)]+facadeview.list + string.equals(#Avallanche.hidePoster,no)</visible>
+                        <animation effect="slide" start="-150" end="0" time="1800" delay="800" tween="back" reversible="false">visible</animation>
+			<animation effect="slide" start="0" end="800" time="150" delay="4000" reversible="false">hidden</animation>			
+			<animation effect="rotate" delay="0" end="-360" centre="475,258" time="9000" loop="true" condition="true">Conditional</animation> 
+                        <animation effect="fade" time="100" delay="800">visible</animation>
+			<animation effect="fade" start="100" end="0" time="0">WindowClose</animation>
+			<animation effect="fade" start="100" end="0" time="0" condition="control.IsVisible(900)">conditional</animation>
+			<animation effect="fade" start="100" end="0" time="0" condition="Control.IsVisible(51)">conditional</animation>		
+               </control>     
+			
+<!-- CDArt MePoTools-->
+		
+		<control>
+                        <description>Rotating Movie disc</description>
+                        <type>image</type>
+                        <id>543</id>
+                        <posX>780</posX>
+                        <posY>229</posY>
+                        <width>370</width>
+                        <height>370</height>
+                        <texture mask="cd_mask.png">..\..\..\thumbs\CDArt\Series\#(string.trim(#TVSeries.Series.ID)).jpg</texture>
+                        <keepaspectratio>yes</keepaspectratio>
+                        <visible>[control.isvisible(1237)+control.isvisible(1242)]+facadeview.list + string.equals(#Avallanche.hidePoster,no)</visible>
+                        <animation effect="slide" start="-150" end="0" time="1800" delay="800" tween="back" reversible="false">visible</animation>
+			<animation effect="slide" start="0" end="800" time="150" delay="4000" reversible="false">hidden</animation>			
+			<animation effect="rotate" delay="0" end="-360" centre="475,258" time="9000" loop="true" condition="true">Conditional</animation> 
+                        <animation effect="fade" time="100" delay="800">visible</animation>
+			<animation effect="fade" start="100" end="0" time="0">WindowClose</animation>
+			<animation effect="fade" start="100" end="0" time="0" condition="control.IsVisible(900)">conditional</animation>
+			<animation effect="fade" start="100" end="0" time="0" condition="Control.IsVisible(51)">conditional</animation>		       
+	       </control>	
+				   
+		<control>
+			<description>Default Cover Art</description>
+			<type>image</type>
+			<id>0</id>
+			<posX>615</posX>
+			<posY>169</posY>
+			<width>343</width>
+			<height>478</height>
+			<!--Markus-->
+			<texture mask="poster_mask.png">defaultVideoBig.png</texture>
+			<!--Markus-->
+			<visible>[[control.isvisible(1237)+control.isvisible(1242)]+facadeview.list] + string.equals(#Avallanche.hidePoster,no)</visible>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+			<animation effect="slide" time="250" start="-1890,0">WindowOpen</animation>
+			<animation effect="slide" time="250" end="-1890,0">WindowClose</animation>
+			<animation effect="slide" start="600" end="0" time="350" delay="350">visible</animation>
+			<animation effect="slide" start="0" end="600" time="150" delay="4000">hidden</animation>
+			<animation effect="fade" start="100" end="0" time="0" condition="control.IsVisible(900)">conditional</animation>
+			<animation effect="fade" start="100" end="0" time="0" condition="Control.IsVisible(51)">conditional</animation>
+		</control>
+			
+		
+		<control>
+			<type>image</type>
+			<description>Series Poster</description>
+			<id>46</id>
+			<posX>615</posX>
+			<posY>169</posY>
+			<width>343</width>
+			<height>478</height>
+			<!--Markus-->
+			<texture mask="poster_mask.png">#TVSeries.SeriesPoster</texture>
+			<!--Markus-->
+			<visible>[[control.isvisible(1237)+control.isvisible(1242)]+facadeview.list] + string.equals(#Avallanche.hidePoster,no)</visible>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+			<animation effect="slide" time="250" start="-1890,0">WindowOpen</animation>
+			<animation effect="slide" time="250" end="-1890,0">WindowClose</animation>
+			<animation effect="slide" start="600" end="0" time="350" delay="350">visible</animation>
+			<animation effect="slide" start="0" end="600" time="150" delay="4000">hidden</animation>		
+			<animation effect="fade" start="100" end="0" time="0" condition="control.IsVisible(900)">conditional</animation>
+			<animation effect="fade" start="100" end="0" time="0" condition="Control.IsVisible(51)">conditional</animation>
+		</control>
+
+		<control>
+        		<description>New Overlay</description>
+        		<type>image</type>
+        		<id>0</id>
+        		<posX>835</posX>
+			<posY>171</posY>
+			<width>122</width>
+			<height>122</height>
+			<texture>NewOverlayUnwatched.png</texture>
+        		<visible>[[control.isvisible(1237)+control.isvisible(1242)] + !control.isvisible(1243) + facadeview.list] + string.equals(#Avallanche.hidePoster,no)</visible>
+ 			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>			
+			<animation effect="fade" start="0" end="100" time="0" delay="680">visible</animation>
+			<animation effect="slide" start="0" end="600" time="150" delay="4000">hidden</animation>		
+			<animation effect="fade" start="100" end="0" time="0" condition="control.IsVisible(900)">conditional</animation>
+			<animation effect="fade" start="100" end="0" time="0" condition="Control.IsVisible(51)">conditional</animation>
+			<animation effect="fade" start="100" end="0" time="0" condition="Control.IsVisible(1243)">conditional</animation>
+    		</control>
+
+		<control>
+			<!--Markus-->
+			<description>Cover Art Frame</description>
+			<type>image</type>
+			<id>0</id>
+			<posX>573</posX>
+			<posY>164</posY>
+			<width>390</width>
+			<height>490</height>
+			<texture mask="poster_mask.png">video_filmstrip_frame.png</texture>
+			<visible>[[control.isvisible(1237)+control.isvisible(1242)]+facadeview.list] + string.equals(#Avallanche.hidePoster,no)</visible>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+			<animation effect="slide" time="250" start="-1890,0">WindowOpen</animation>
+			<animation effect="slide" time="250" end="-1890,0">WindowClose</animation>
+			<animation effect="slide" start="600" end="0" time="350" delay="350">visible</animation>
+			<animation effect="slide" start="0" end="600" time="150" delay="4000">hidden</animation>		
+			<animation effect="fade" start="100" end="0" time="0" condition="control.IsVisible(900)">conditional</animation>
+			<animation effect="fade" start="100" end="0" time="0" condition="Control.IsVisible(51)">conditional</animation>
+		</control>
+		
+
+<!-- 			:: DVD COVER (SEASON/EPISODE) :: -->
+
+		<control>
+			<description>background listview poster enabled (Season)</description>
+			<type>image</type>
+			<id>0</id>
+			<posX>3</posX>
+			<posY>120</posY>
+			<width>1200</width>
+			<height>590</height>
+			<texture>viewport_poster.png</texture>
+			<visible>control.isvisible(1238) + facadeview.list + string.equals(#Avallanche.hidePoster,no)</visible>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+			<animation effect="slide" time="250" start="-1890,0">WindowOpen</animation>
+			<animation effect="slide" time="250" end="-1890,0">WindowClose</animation>
+			<animation effect="slide" start="600" end="0" time="350" delay="350" reversible="false">visible</animation>
+			<animation effect="slide" start="0" end="600" time="150" reversible="false">hidden</animation>		
+			<animation effect="fade" time="350" delay="250" reversible="false">visible</animation>
+			<animation effect="fade" time="150" reversible="false">hidden</animation>		
+		</control>	
+
+		<control>
+                        <description>Rotating blank disc</description>
+                        <type>image</type>
+                        <id>0</id>
+                        <posX>776</posX>
+                        <posY>226</posY>
+                        <width>378</width>
+                        <height>378</height>
+                        <texture>..\..\..\thumbs\CDArt\Movies\cd.png</texture>
+                        <keepaspectratio>yes</keepaspectratio>
+                        <visible>control.isvisible(1238)+facadeview.list + string.equals(#Avallanche.hidePoster,no)</visible>
+                        <animation effect="slide" start="-150" end="0" time="1800" delay="800" tween="back" reversible="false">visible</animation>
+						<animation effect="slide" start="0" end="800" time="150" delay="4000" reversible="false">hidden</animation>			
+						<animation effect="rotate" delay="0" end="-360" centre="475,258" time="9000" loop="true" condition="true">Conditional</animation> 
+                        <animation effect="fade" time="100" delay="800">visible</animation>
+						<animation effect="fade" start="100" end="0" time="0">WindowClose</animation>
+						<animation effect="fade" start="100" end="0" time="0" condition="control.IsVisible(900)">conditional</animation>
+						<animation effect="fade" start="100" end="0" time="0" condition="Control.IsVisible(51)">conditional</animation>		
+               </control>
+
+		<control>
+                        <description>Rotating Movie disc</description>
+                        <type>image</type>
+                        <id>987</id>
+                        <posX>780</posX>
+                        <posY>229</posY>
+                        <width>370</width>
+                        <height>370</height>
+                        <texture mask="cd_mask.png">..\..\..\thumbs\CDArt\Seasons\#(string.trim(#TVSeries.Season.ID)).jpg</texture>
+                        <keepaspectratio>yes</keepaspectratio>
+                        <visible>control.isvisible(1238)+facadeview.list + string.equals(#Avallanche.hidePoster,no)</visible>
+                        <animation effect="slide" start="-150" end="0" time="1800" delay="800" tween="back" reversible="false">visible</animation>
+						<animation effect="slide" start="0" end="800" time="150" delay="4000" reversible="false">hidden</animation>			
+						<animation effect="rotate" delay="0" end="-360" centre="475,258" time="9000" loop="true" condition="true">Conditional</animation> 
+                        <animation effect="fade" time="100" delay="800">visible</animation>
+						<animation effect="fade" start="100" end="0" time="0">WindowClose</animation>
+						<animation effect="fade" start="100" end="0" time="0" condition="control.IsVisible(900)">conditional</animation>
+						<animation effect="fade" start="100" end="0" time="0" condition="Control.IsVisible(51)">conditional</animation>		             
+			       </control>	
+
+		
+		<control>
+                        <description>Rotating Movie disc</description>
+                        <type>image</type>
+                        <id>0</id>
+                        <posX>780</posX>
+                        <posY>229</posY>
+                        <width>370</width>
+                        <height>370</height>
+                        <texture mask="cd_mask.png">..\..\..\thumbs\CDArt\Seasons\#(string.trim(#TVSeries.Season.ID)).png</texture>
+                        <keepaspectratio>yes</keepaspectratio>
+                        <visible>control.isvisible(1238)+facadeview.list + string.equals(#Avallanche.hidePoster,no) + !control.hasthumb(987)</visible>
+                        <animation effect="slide" start="-150" end="0" time="1800" delay="800" tween="back" reversible="false">visible</animation>
+						<animation effect="slide" start="0" end="800" time="150" delay="4000" reversible="false">hidden</animation>			
+						<animation effect="rotate" delay="0" end="-360" centre="475,258" time="9000" loop="true" condition="true">Conditional</animation> 
+                        <animation effect="fade" time="100" delay="800">visible</animation>
+						<animation effect="fade" start="100" end="0" time="0">WindowClose</animation>
+						<animation effect="fade" start="100" end="0" time="0" condition="control.IsVisible(900)">conditional</animation>
+						<animation effect="fade" start="100" end="0" time="0" condition="Control.IsVisible(51)">conditional</animation>			                   
+			       </control>
+				   
+		<control>
+			<description>Default Cover Art</description>
+			<type>image</type>
+			<id>0</id>
+			<posX>615</posX>
+			<posY>169</posY>
+			<width>345</width>
+			<height>480</height>
+			<!--Markus-->
+			<texture mask="poster_mask.png">defaultVideoBig.png</texture>
+			<!--Markus-->
+			<visible>control.isvisible(1238)+facadeview.list + string.equals(#Avallanche.hidePoster,no)</visible>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+			<animation effect="slide" time="250" start="-1890,0">WindowOpen</animation>
+			<animation effect="slide" time="250" end="-1890,0">WindowClose</animation>
+			<animation effect="slide" start="600" end="0" time="350" delay="350">visible</animation>
+			<animation effect="slide" start="0" end="600" time="150" delay="4000">hidden</animation>
+			<animation effect="fade" start="100" end="0" time="0" condition="control.IsVisible(900)">conditional</animation>
+			<animation effect="fade" start="100" end="0" time="0" condition="Control.IsVisible(51)">conditional</animation>
+			
+		</control>
+
+		<control>
+			<type>image</type>
+			<description>Season Poster</description>
+			<id>46</id>
+			<posX>615</posX>
+			<posY>169</posY>
+			<width>343</width>
+			<height>478</height>
+			<!--Markus-->
+			<texture mask="poster_mask.png">#TVSeries.SeasonPoster</texture>
+			<!--Markus-->
+			<visible>control.isvisible(1238)+facadeview.list + string.equals(#Avallanche.hidePoster,no)</visible>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+			<animation effect="slide" time="250" start="-1890,0">WindowOpen</animation>
+			<animation effect="slide" time="250" end="-1890,0">WindowClose</animation>
+			<animation effect="slide" start="600" end="0" time="350" delay="350">visible</animation>
+			<animation effect="slide" start="0" end="600" time="150" delay="4000">hidden</animation>
+			<animation effect="fade" start="100" end="0" time="0" condition="control.IsVisible(900)">conditional</animation>
+			<animation effect="fade" start="100" end="0" time="0" condition="Control.IsVisible(51)">conditional</animation>	
+		</control>
+
+		<control>
+        		<description>New Overlay</description>
+        		<type>image</type>
+        		<id>0</id>
+        		<posX>835</posX>
+			<posY>171</posY>
+			<width>122</width>
+			<height>122</height>
+			<texture>NewOverlayUnwatched.png</texture>
+        		<visible>control.isvisible(1238) + !control.isvisible(1243) + facadeview.list] + string.equals(#Avallanche.hidePoster,no)</visible>
+ 			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+			<animation effect="slide" time="250" start="-1890,0">WindowOpen</animation>
+			<animation effect="slide" time="250" end="-1890,0">WindowClose</animation>
+			<animation effect="slide" start="600" end="0" time="350" delay="350">visible</animation>
+			<animation effect="slide" start="0" end="600" time="150" delay="4000">hidden</animation>
+			<animation effect="fade" start="100" end="0" time="0" condition="control.IsVisible(900)">conditional</animation>
+			<animation effect="fade" start="100" end="0" time="0" condition="Control.IsVisible(51)">conditional</animation>	
+			<animation effect="fade" start="100" end="0" time="0" condition="Control.IsVisible(1243)">conditional</animation>	
+    		</control>
+
+		<control>
+			<!--Markus-->
+			<description>Cover Art Frame</description>
+			<type>image</type>
+			<id>0</id>
+			<posX>573</posX>
+			<posY>164</posY>
+			<width>390</width>
+			<height>490</height>
+			<texture mask="poster_mask.png">video_filmstrip_frame.png</texture>
+			<visible>control.isvisible(1238)+facadeview.list + string.equals(#Avallanche.hidePoster,no)</visible>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+			<animation effect="slide" time="250" start="-1890,0">WindowOpen</animation>
+			<animation effect="slide" time="250" end="-1890,0">WindowClose</animation>
+			<animation effect="slide" start="600" end="0" time="350" delay="350">visible</animation>
+			<animation effect="slide" start="0" end="600" time="150" delay="4000">hidden</animation>		
+			<animation effect="fade" start="100" end="0" time="0" condition="control.IsVisible(900)">conditional</animation>
+			<animation effect="fade" start="100" end="0" time="0" condition="Control.IsVisible(51)">conditional</animation>	
+		</control>
+
+
+		<control>
+			<description>background listview (Series/Season)</description>
+			<type>image</type>
+			<id>0</id>
+			<posX>1</posX>
+			<posY>92</posY>
+			<width>1893</width>
+			<height>646</height>
+			<texture>viewport_noposter_short.png</texture>
+			<visible>[[control.isvisible(1239)]|[control.isvisible(1237)+control.isvisible(1242)]|control.isvisible(1238)|control.isvisible(1240)]+facadeview.list</visible>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+			<animation effect="slide" time="250" start="-1890,0">WindowOpen</animation>
+			<animation effect="slide" time="250" end="-1890,0">WindowClose</animation>
+		</control>
+
+		<control>
+			<description>viewport shadow poster disabled (Series/Season)</description>
+			<type>image</type>
+			<id>0</id>
+			<posX>729</posX>
+			<posY>120</posY>
+			<width>467</width>
+			<height>590</height>
+			<texture>viewport_shadow_short.png</texture>
+			<visible>[[[control.isvisible(1239)]|[control.isvisible(1237)+control.isvisible(1242)]|control.isvisible(1238)|control.isvisible(1240)]+facadeview.list|facadeview.largeicons] + string.equals(#Avallanche.hidePoster,yes)</visible>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="0">WindowClose</animation>
+			<animation effect="fade" time="0" delay="0">visible</animation>
+			<animation effect="fade" start="100" end="0" time="0" delay="0">hidden</animation>
+		</control>
+
+		<control>
+			<description>Viewport List (Episodes)</description>
+			<type>image</type>
+			<id>1</id>
+			<posX>1</posX>
+			<posY>92</posY>
+			<width>1893</width>
+			<height>646</height>
+			<texture>viewport_noposter_short.png</texture>
+			<visible>control.isvisible(1239)+facadeview.list</visible>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+			<animation effect="slide" time="250" start="-1890,0">WindowOpen</animation>
+			<animation effect="slide" time="250" end="-1890,0">WindowClose</animation>
+		</control>
+
+		<control>
+			<description>background thumbs</description>
+			<type>image</type>
+			<id>0</id>
+			<posX>0</posX>
+			<posY>92</posY>
+			<width>1893</width>
+			<height>646</height>
+			<texture>viewport_thumbs_short2.png</texture>
+			<visible>facadeview.largeicons + control.isvisible(1237)</visible>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+			<animation effect="slide" time="250" start="-1890,0">WindowOpen</animation>
+			<animation effect="slide" time="250" end="-1890,0">WindowClose</animation>
+		</control>
+
+		<control>
+			<description>Background Filmstrip</description>
+			<type>image</type>
+			<id>1</id>
+			<posX>0</posX>
+			<posY>0</posY>
+			<width>1920</width>
+			<height>1080</height>
+			<texture>filmstrip_default_overlay.png</texture>
+			<visible>facadeview.filmstrip | facadeview.coverflow</visible>
+			<animation effect="fade" time="0">WindowClose</animation>
+			<shouldCache>true</shouldCache>
+		</control>
+
+<!-- ClearArt MePoTools-->
+
+		<control>
+ 		<description>Series ClearLogo</description>
+ 		<type>image</type>
+ 		<id>5210</id>
+ 	    <posX>50</posX>
+        <posY>800</posY>
+        <width>500</width>
+        <height>212</height>
+        <keepaspectratio>yes</keepaspectratio>
+ 		<texture>..\..\..\Thumbs\ClearLogo\Series\#(string.trim(#TVSeries.Series.ID)).png</texture>	 		
+ 		<visible>[facadeview.list|facadeview.largeicons|facadeview.filmstrip|facadeview.coverflow]+!player.hasvideo+!player.hasaudio</visible>
+ 	</control>
+
+<!-- ClearArt DVDArt-->
+
+<control>
+ 		<description>Series ClearLogo</description>
+ 		<type>image</type>
+ 		<id>0</id>
+ 	    <posX>50</posX>
+        <posY>800</posY>
+        <width>500</width>
+        <height>212</height>
+        <keepaspectratio>yes</keepaspectratio>
+ 		<texture>#TVSeries.ClearLogo\#(string.rtrim(#TVSeries.Series.ID)).png</texture>	 		
+ 		<visible>[facadeview.list|facadeview.largeicons|facadeview.filmstrip|facadeview.coverflow] + !control.hasthumb(5210)+!player.hasvideo+!player.hasaudio</visible>
+ 	</control>
+	</controls>
+</window>

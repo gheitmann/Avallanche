@@ -1,0 +1,80 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+  <controls>
+
+    <control>
+      <description>Video resolution</description>
+      <type>image</type>
+      <id>31</id>
+      <posX>1100</posX>
+      <posY>885</posY>
+      <width>99</width>
+      <height>65</height>
+      <texture>Logos\resolution\#MediaBrowser.Details.MediaStreams.Video.0.Heightp.png</texture>
+      <keepaspectratio>yes</keepaspectratio>
+      <visible>Control.IsVisible(10001)</visible>
+      <animation effect="fade" time="250">Visible</animation>
+      <animation effect="fade" time="0">WindowClose</animation>
+    </control>
+
+    <control>
+      <description>Video codec</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>1210</posX>
+      <posY>885</posY>
+      <width>99</width>
+      <height>65</height>
+      <texture>Logos\video\#MediaBrowser.Details.MediaStreams.Video.0.Codec.png</texture>
+      <keepaspectratio>yes</keepaspectratio>
+      <visible>Control.IsVisible(31)</visible>
+      <animation effect="fade" time="250">Visible</animation>
+      <animation effect="fade" time="0">WindowClose</animation>
+    </control>
+
+    <control>
+      <description>Audio codec</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>1320</posX>
+      <posY>885</posY>
+      <width>99</width>
+      <height>65</height>
+      <texture>Logos\audio\#MediaBrowser.Details.MediaStreams.Audio.0.Codec.png</texture>
+      <keepaspectratio>yes</keepaspectratio>
+      <visible>Control.IsVisible(31)</visible>
+      <animation effect="fade" time="250">Visible</animation>
+      <animation effect="fade" time="0">WindowClose</animation>
+    </control>
+
+    <control>
+      <description>Audio channels</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>1430</posX>
+      <posY>885</posY>
+      <width>99</width>
+      <height>65</height>
+      <texture>Logos\audio\#MediaBrowser.Details.MediaStreams.Audio.0.Channels.png</texture>
+      <keepaspectratio>yes</keepaspectratio>
+      <visible>Control.IsVisible(31)</visible>
+      <animation effect="fade" time="250">Visible</animation>
+      <animation effect="fade" time="0">WindowClose</animation>
+    </control>
+
+    <control>
+      <description>Aspect ratio</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>1540</posX>
+      <posY>885</posY>
+      <width>99</width>
+      <height>65</height>
+      <texture>Logos\aspectratio\#MediaBrowser.Details.MediaStreams.Video.0.AspectRatio.png</texture>
+      <keepaspectratio>yes</keepaspectratio>
+      <visible>Control.IsVisible(31)</visible>
+      <animation effect="fade" time="250">Visible</animation>
+      <animation effect="fade" time="0">WindowClose</animation>
+    </control>
+  </controls>
+</window>

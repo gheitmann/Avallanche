@@ -1,0 +1,153 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+	<controls>    
+		
+		<control>
+			<description>background listview</description>
+			<type>image</type>
+			<id>1</id>
+			<posX>0</posX>
+			<posY>0</posY>
+			<width>1920</width>
+			<height>1080</height>
+			<texture>overlay_long.png</texture>
+			<visible>facadeview.list | facadeview.smallicons | facadeview.largeicons</visible>
+		</control>
+
+		<control>
+			<description>background listview poster enabled</description>
+			<type>image</type>
+			<id>1</id>
+			<posX>241</posX>
+			<posY>120</posY>
+			<width>956</width>
+			<height>739</height>
+			<texture>viewport_poster.png</texture>
+			<visible>[facadeview.list | facadeview.smallicons | facadeview.largeicons] + string.equals(#Avallanche.hidePoster,no)</visible>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+			<animation effect="slide" time="250" start="-1890,0">WindowOpen</animation>
+			<animation effect="slide" time="250" end="-1890,0">WindowClose</animation>
+			<animation effect="slide" start="600" end="0" time="350" delay="350" reversible="false">visible</animation>
+			<animation effect="slide" start="0" end="600" time="150" reversible="false">hidden</animation>		
+			<animation effect="fade" time="350" delay="250" reversible="false">visible</animation>
+			<animation effect="fade" time="150" reversible="false">hidden</animation>		
+		</control>
+
+		<!-- 			:: ACTOR POSTER:: -->
+
+		<control>
+			<description>Poster glow</description>
+			<type>image</type>
+			<id>1</id>
+			<posX>695</posX>
+			<posY>101</posY>
+			<width>465</width>
+			<height>605</height>
+			<texture>list_poster_glow.png</texture>
+			<visible>[facadeview.list | facadeview.smallicons | facadeview.largeicons] + string.equals(#Avallanche.hidePoster,no)</visible>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+			<animation effect="slide" time="250" start="-1890,0">WindowOpen</animation>
+			<animation effect="slide" time="250" end="-1890,0">WindowClose</animation>
+			<animation effect="slide" start="600" end="0" time="350" delay="350" reversible="false">visible</animation>
+			<animation effect="slide" start="0" end="600" time="150" reversible="false">hidden</animation>		
+			<animation effect="fade" time="350" delay="250" reversible="false">visible</animation>
+			<animation effect="fade" time="150" reversible="false">hidden</animation>		  
+		</control>
+
+		<control>
+			<type>image</type>
+			<description>Series Poster</description>
+			<id>60</id>
+			<posX>762</posX>
+			<posY>169</posY>
+			<width>330</width>
+			<height>490</height>
+			<!--Markus-->
+			<texture mask="poster_mask.png">#selectedthumb</texture>
+			<!--Markus-->
+			<visible>[facadeview.list | facadeview.smallicons | facadeview.largeicons] + string.equals(#Avallanche.hidePoster,no)</visible>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+			<animation effect="slide" time="250" start="-1890,0">WindowOpen</animation>
+			<animation effect="slide" time="250" end="-1890,0">WindowClose</animation>
+			<animation effect="slide" start="600" end="0" time="350" delay="350" reversible="false">visible</animation>
+			<animation effect="slide" start="0" end="600" time="150" reversible="false">hidden</animation>		
+			<animation effect="fade" time="350" delay="250" reversible="false">visible</animation>
+			<animation effect="fade" time="150" reversible="false">hidden</animation>		
+		</control>
+
+		<control>
+			<!--Markus-->
+			<description>Cover Art Frame</description>
+			<type>image</type>
+			<id>0</id>
+			<posX>762</posX>
+			<posY>169</posY>
+			<width>330</width>
+			<height>490</height>
+			<texture mask="poster_mask.png">video_filmstrip_frame.png</texture>
+			<visible>[facadeview.list | facadeview.smallicons | facadeview.largeicons] + string.equals(#Avallanche.hidePoster,no)</visible>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+			<animation effect="slide" time="250" start="-1890,0">WindowOpen</animation>
+			<animation effect="slide" time="250" end="-1890,0">WindowClose</animation>
+			<animation effect="slide" start="600" end="0" time="350" delay="350" reversible="false">visible</animation>
+			<animation effect="slide" start="0" end="600" time="150" reversible="false">hidden</animation>		
+			<animation effect="fade" time="350" delay="250" reversible="false">visible</animation>
+			<animation effect="fade" time="150" reversible="false">hidden</animation>
+		</control>			
+
+		<control>
+			<description>background listview</description>
+			<type>image</type>
+			<id>2020</id>
+			<posX>1</posX>
+			<posY>92</posY>
+			<width>1893</width>
+			<height>796</height>
+			<texture>viewport_noposter.png</texture>
+			<visible>[facadeview.list | facadeview.smallicons | facadeview.largeicons]</visible>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+			<animation effect="slide" time="250" start="-1890,0">WindowOpen</animation>
+			<animation effect="slide" time="250" end="-1890,0">WindowClose</animation>
+		</control>
+
+<control>
+			<description>background thumbview</description>
+			<type>image</type>
+			<id>2021</id>
+			<posX>0</posX>
+			<posY>92</posY>
+			<width>1893</width>
+			<height>795</height>
+			<texture>viewport_thumbs2.png</texture>
+			<visible>[facadeview.smallicons | facadeview.largeicons] + Control.IsVisible(50)</visible>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+			<animation effect="slide" time="250" start="-1890,0">WindowOpen</animation>
+			<animation effect="slide" time="250" end="-1890,0">WindowClose</animation>
+		</control>
+
+		
+
+		<control>
+			<description>filmstrip overlay</description>
+			<type>image</type>
+			<id>1</id>
+			<posX>0</posX>
+			<posY>0</posY>
+			<width>1920</width>
+			<height>1080</height>
+			<texture>viewport_filmstrip_bottom.png</texture>
+			<visible>[facadeview.coverflow | facadeview.filmstrip] + Control.IsVisible(50)</visible> 
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+			<animation effect="slide" time="250" start="-1890,0">WindowOpen</animation>
+			<animation effect="slide" time="250" end="-1890,0">WindowClose</animation>		
+		</control>
+
+	</controls>
+</window>

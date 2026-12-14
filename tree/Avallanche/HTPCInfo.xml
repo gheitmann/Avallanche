@@ -1,0 +1,285 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+    
+	<id>7972</id>
+	<defaultcontrol>6</defaultcontrol>
+	<allowoverlay>no</allowoverlay>
+	
+	<controls>
+        
+		<control>
+			<description>default background</description>
+			<type>image</type>
+			<id>1</id>
+			<posY>0</posY>
+			<posX>0</posX>
+			<width>1920</width>
+			<height>1080</height>
+			<keepaspectratio>no</keepaspectratio>
+			<centered>yes</centered>
+			<zoom>yes</zoom>
+			<texture>hover_htpcinfo.png</texture>				
+		</control>		
+        
+        <control>
+            <description>viewport</description>
+            <type>image</type>
+            <id>0</id>
+            <posX>0</posX>
+            <posY>92</posY>
+            <width>1893</width>
+            <height>795</height>
+            <texture>viewport_settings.png</texture>
+            <animation effect="fade" time="250">WindowOpen</animation>
+            <animation effect="fade" time="250">WindowClose</animation>
+            <animation effect="slide" time="250" start="-1890,0">WindowOpen</animation>
+            <animation effect="slide" time="250" end="-1890,0">WindowClose</animation>		
+        </control>
+		
+			<!--            :: Overlays ::            -->	
+			
+		<control>
+			<description>background listview</description>
+			<type>image</type>
+			<id>1</id>
+			<posX>0</posX>
+	    		<posY>0</posY>
+			<width>1920</width>
+			<height>1080</height>
+			<texture>overlay_long.png</texture>
+		</control>
+        
+        <control Style="HeaderLabels">
+			<type>label</type>
+			<description>HTPC label</description>
+			<id>121</id>
+			<posX>185</posX>
+			<posY>38</posY>
+			<width>500</width>
+			<label>HTPCInfo</label>
+			<font>font22</font>
+			<animation effect="fade" time="250">WindowOpen</animation>
+            <animation effect="fade" time="250">WindowClose</animation> 
+			</control>       
+                
+        <!-- *** Current Section header label *** -->
+        <control Style="HeaderLabels">
+            <type>label</type>
+            <description>Section label</description>
+            <id>1</id>
+            <posX>445</posX>
+            <posY>38</posY>
+            <label> - #HTPCInfo.SectionName</label>
+            <font>font22</font>            
+            <animation effect="fade" time="250">WindowOpen</animation>
+            <animation effect="fade" time="250">WindowClose</animation>            
+        </control>
+        
+		<!-- *** Buttons *** -->
+		<control>
+			<type>group</type>
+			<description>group element</description>
+			<layout>StackLayout(0, Vertical, true)</layout>
+			<posX>70</posX>
+			<posY>156</posY>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+			<animation effect="slide" time="250" start="-1890,0">WindowOpen</animation>
+			<animation effect="slide" time="250" end="-1890,0">WindowClose</animation>
+            
+			<control>
+				<id>6</id>
+				<description>Section</description>
+				<type>button</type>
+				<onup>10</onup>
+				<ondown>2</ondown>
+                <label>Change section view</label>
+                <textXOff>30</textXOff>
+                <textYOff>16</textYOff>
+				<width>425</width>
+                
+			</control>
+            
+			<control>
+				<id>2</id>
+				<description>Flush Memory</description>
+				<type>button</type>
+				<onup>6</onup>
+				<ondown>8</ondown>
+				<label>Flush Memory</label>
+                <textXOff>30</textXOff>
+                <textYOff>16</textYOff>
+				<width>425</width>
+                
+			</control>
+            
+			<control>
+				<id>8</id>
+				<description>Flush Caches</description>
+				<type>button</type>
+				<onup>2</onup>
+				<ondown>3</ondown>
+				<label>Flush Memory</label>
+                <textXOff>30</textXOff>
+                <textYOff>16</textYOff>
+				<width>425</width>
+                
+			</control>
+            
+			<control>
+				<id>3</id>
+				<description>Empty Recycle Bin</description>
+				<type>button</type>
+				<onup>8</onup>
+				<ondown>4</ondown>
+				<label>Empty Recycle Bin</label>
+                <textXOff>30</textXOff>
+                <textYOff>16</textYOff>
+				<width>425</width>
+               
+			</control>
+            
+			<control>
+				<id>4</id>
+				<description>Kill Not Responding Processes</description>
+				<type>button</type>
+				<onup>3</onup>
+				<ondown>5</ondown>
+				<label>Kill Not Responding Processes</label>
+                <textXOff>30</textXOff>
+                <textYOff>16</textYOff>
+				<width>425</width>
+                
+			</control>
+            
+			<control>
+				<id>5</id>
+				<description>Synchronize Time</description>
+				<type>button</type>
+				<onup>4</onup>
+				<ondown>7</ondown>
+				<label>Synchronize Time</label>
+                <textXOff>30</textXOff>
+                <textYOff>16</textYOff>
+				<width>425</width>
+                
+			</control>
+            
+			<control>
+				<id>7</id>
+				<description>Wake On LAN</description>
+				<type>button</type>
+				<onup>5</onup>
+				<ondown>9</ondown>
+				<label>Wake On LAN</label>
+                <textXOff>30</textXOff>
+                <textYOff>16</textYOff>
+				<width>425</width>
+               
+			</control>
+            
+			<control>
+				<id>9</id>
+				<description>Safely Remove USB</description>
+				<type>button</type>
+				<onup>7</onup>
+				<ondown>10</ondown>
+				<label>Safely Remove</label>
+                <textXOff>30</textXOff>
+                <textYOff>16</textYOff>
+				<width>425</width>
+                
+			</control>
+            
+			<control>
+				<id>10</id>
+				<description>Create Restore Point</description>
+				<type>button</type>
+				<onup>9</onup>
+				<ondown>6</ondown>
+				<label>Create Restore Point</label>
+                <textXOff>30</textXOff>
+                <textYOff>16</textYOff>
+				<width>425</width>
+               
+			</control>
+            
+		</control>
+
+
+		<!-- *** Sections *** -->
+
+		<control>
+			<description>Section Overview</description>
+			<type>label</type>
+			<id>50</id>
+			<posX>-185</posX>
+			<posY>95</posY>
+			<label>#HTPCInfo.SectionName</label>
+			<font>font14</font>
+			<visible>string.equals(#HTPCInfo.SectionView,Overview)</visible>
+			<animation effect="fade" time="500">WindowOpen</animation>
+			<animation effect="fade" time="500">WindowClose</animation>
+		</control>
+        
+		<control>
+			<description>Section Details</description>
+			<type>label</type>
+			<id>51</id>
+			<posX>-185</posX>
+			<posY>95</posY>
+			<label>#HTPCInfo.SectionName</label>
+			<font>font14</font>
+			<visible>string.equals(#HTPCInfo.SectionView,Details)</visible>
+			<animation effect="fade" time="500">WindowOpen</animation>
+			<animation effect="fade" time="500">WindowClose</animation>
+		</control>
+        
+		<control>
+			<description>Section Gauges</description>
+			<type>label</type>
+			<id>52</id>
+			<posX>-185</posX>
+			<posY>95</posY>
+			<label>#HTPCInfo.SectionName</label>
+			<font>font14</font>
+			<visible>string.equals(#HTPCInfo.SectionView,Gauges)</visible>
+			<animation effect="fade" time="500">WindowOpen</animation>
+			<animation effect="fade" time="500">WindowClose</animation>
+		</control>
+        
+		<control>
+			<description>Section Progressbars</description>
+			<type>label</type>
+			<id>53</id>
+			<posX>-185</posX>
+			<posY>95</posY>
+			<label>#HTPCInfo.SectionName</label>
+			<font>font14</font>
+			<visible>string.equals(#HTPCInfo.SectionView,Progressbars)</visible>
+			<animation effect="fade" time="500">WindowOpen</animation>
+			<animation effect="fade" time="500">WindowClose</animation>
+		</control>
+        
+		<control>
+			<description>Section Summary</description>
+			<type>label</type>
+			<id>54</id>
+			<posX>-185</posX>
+			<posY>95</posY>
+			<label></label>
+			<font>font14</font>
+			<visible>string.equals(#HTPCInfo.SectionView,Summary)</visible>
+			<animation effect="fade" time="500">WindowOpen</animation>
+			<animation effect="fade" time="500">WindowClose</animation>
+		</control>
+
+	<!-- *** Section Import *** -->
+        
+	<import>HTPCInfoOverview.xml</import>
+	<import>HTPCInfoDetails.xml</import>
+	<import>HTPCInfoGauges.xml</import>
+	<import>HTPCInfoSummary.xml</import>
+    <import>common.time.xml</import>    
+	</controls>
+</window>

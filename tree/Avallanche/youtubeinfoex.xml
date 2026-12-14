@@ -1,0 +1,534 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+	<id>29053</id>
+	<defaultcontrol>35</defaultcontrol>    
+	<allowoverlay>no</allowoverlay>        
+	<controls>
+
+		<control>
+			<description>BG</description>
+			<type>image</type>
+			<id>1</id>
+			<texture>Background.png</texture>
+			<width>1920</width>
+			<height>1080</height>
+		</control>
+
+		<control>
+			<id>0</id>
+			<description>Fan Art</description>
+			<type>image</type>
+			<posx>0</posx>
+			<posy>0</posy>          
+			<width>1920</width>
+			<height>1080</height> 
+			<colordiffuse>ffffffff</colordiffuse>         
+			<texture>#Youtube.fm.Info.Video.FanArt</texture>                
+			<animation effect="fade" time="300">visible</animation>
+			<animation effect="fade" time="300" delay="300">hidden</animation>
+		</control>
+
+		<control>
+			<description>Vignette background</description>
+			<type>image</type>
+			<id>0</id>
+			<posX>202</posX>
+			<posY>179</posY>
+			<width>1518</width>
+			<height>872</height>
+			<texture>myfilms_details_bg.png</texture>		
+			<animation effect="fade" time="250">WindowClose</animation>	
+			<animation effect="fade" time="0">WindowOpen</animation>
+		</control>        
+
+		<control Style="BlueColor">
+			<id>0</id>
+			<description>Video Info Label</description>
+			<type>label</type>
+			<posX>295</posX>
+			<posY>260</posY>
+			<width>180</width>         
+			<font>font12</font>        
+			<label>#Youtube.fm.Translation.VideoInfo.Label</label>
+			<animation effect="fade" time="250">WindowClose</animation>	
+			<animation effect="fade" time="0">WindowOpen</animation>
+		</control>
+
+		<control>
+			<type>image</type>
+			<id>0</id>
+			<posX>290</posX>
+			<posY>320</posY>
+			<width>300</width>
+			<height>200</height>
+			<texture mask="music_listview_mask.png">DefaultMyradioBig.png</texture>    
+			<visible>!control.hasthumb(1560366)</visible>
+			<animation effect="fade" time="250">WindowClose</animation>	
+			<animation effect="fade" time="0">WindowOpen</animation>
+		</control>   
+
+		<control>
+			<id>1560366</id>
+			<type>image</type>
+			<posX>290</posX>
+			<posY>320</posY>
+			<width>300</width>
+			<height>200</height>
+			<keepaspectratio>yes</keepaspectratio>
+			<centered>yes</centered>
+			<texture mask="music_listview_mask.png">#Youtube.fm.Info.Video.Image</texture>            
+			<animation effect="fade" time="250">WindowClose</animation>	
+			<animation effect="fade" time="0">WindowOpen</animation>
+		</control>  
+
+		<control>
+			<description>Play Button/Hiden</description>
+			<type>button</type>
+			<id>35</id>
+			<posX>3255</posX>
+			<posY>335</posY>
+			<width>70</width>
+			<height>50</height>
+			<textureFocus>arrow_round_right_focus.png</textureFocus>
+			<textureNoFocus>arrow_round_right_nofocus.png</textureNoFocus>
+			<label>-</label>	    
+			<animation effect="fade" time="250">WindowClose</animation>	
+			<animation effect="fade" time="0">WindowOpen</animation>	    
+		</control>  
+
+		<control>
+			<id>0</id>
+			<description>Video Title Value</description>
+			<type>fadelabel</type>
+			<posX>640</posX>
+			<posY>260</posY>
+			<width>800</width>
+			<font>font14</font>      
+			<label>#Youtube.fm.Info.Video.Title</label>
+			<animation effect="fade" time="250">WindowClose</animation>	
+			<animation effect="fade" time="0">WindowOpen</animation>
+		</control>  
+
+		<control>
+			<id>1</id>
+			<description>Star Rating Value</description>
+			<type>imagelist</type>
+			<posX>640</posX>
+			<posY>306</posY>
+			<width>142</width>
+			<height>30</height>
+			<textureHeight>28</textureHeight>
+			<textureWidth>29</textureWidth>
+			<percentage>#Youtube.fm.Info.Video.Rating</percentage>
+			<imagesToDraw>5</imagesToDraw>
+			<orientation>HORIZONTAL</orientation>
+			<align>left</align>
+			<subitems>
+				<subitem>starblue.png</subitem>
+				<subitem>starwhite.png</subitem>
+			</subitems>
+			<animation effect="fade" time="250">WindowClose</animation>	
+			<animation effect="fade" time="0">WindowOpen</animation>
+		</control>   
+
+		<control>
+			<description>Progress Bar Like/Dislike Percent</description>
+			<type>progress</type>
+			<id>20</id>
+			<posX>1150</posX>
+			<posY>306</posY>
+			<width>400</width>
+			<height>21</height>
+			<texturebg>osd_progress_mid_red.png</texturebg>
+			<label>#Youtube.fm.Info.Video.PercentLike</label>            
+			<onlymidtexture>yes</onlymidtexture>
+			<midwidth>400</midwidth>
+			<midheight>23</midheight>
+			<midoffsetX>-</midoffsetX>
+			<midoffsetY>-</midoffsetY>            
+			<midtexture>osd_progress_mid.png</midtexture>
+			<visible>yes</visible>
+			<animation effect="fade" time="250">WindowClose</animation>	
+			<animation effect="fade" time="0">WindowOpen</animation>            
+		</control>      
+
+		<control>
+			<id>0</id>
+			<description>Like /Dislike Value</description>
+			<type>fadelabel</type>
+			<posX>1150</posX>
+			<posY>335</posY>
+			<width>460</width>         
+			<font>font12</font>            
+			<label>#Youtube.fm.Info.Video.NumLike/#Youtube.fm.Translation.Like.Label . #Youtube.fm.Info.Video.NumDisLike/#Youtube.fm.Translation.Dislike.Label</label>
+			<animation effect="fade" time="250">WindowClose</animation>	
+			<animation effect="fade" time="0">WindowOpen</animation>
+		</control>
+
+		<control Style="BlueColor">
+			<id>0</id>
+			<description>Autor Label</description>
+			<type>label</type>
+			<posX>640</posX>
+			<posY>340</posY>
+			<width>250</width>         
+			<font>font12</font>
+			<label>#Youtube.fm.Translation.Autor.Label</label>
+			<animation effect="fade" time="250">WindowClose</animation>	
+			<animation effect="fade" time="0">WindowOpen</animation>
+		</control>        
+
+		<control>
+			<id>0</id>
+			<description>Autor Value</description>
+			<type>fadelabel</type>
+			<posX>640</posX>
+			<posY>374</posY>
+			<width>280</width>         
+			<font>font12</font>           
+			<label>#Youtube.fm.Info.Video.Autor</label>
+			<animation effect="fade" time="250">WindowClose</animation>	
+			<animation effect="fade" time="0">WindowOpen</animation>
+		</control>        
+
+		<control Style="BlueColor">
+			<id>0</id>
+			<description>ViewCount Label</description>
+			<type>label</type>
+			<posX>640</posX>
+			<posY>418</posY>
+			<width>250</width>         
+			<font>font12</font>         
+			<label>#Youtube.fm.Translation.ViewCount.Label</label>
+			<animation effect="fade" time="250">WindowClose</animation>	
+			<animation effect="fade" time="0">WindowOpen</animation>
+		</control>
+
+		<control>
+			<id>0</id>
+			<description>ViewCount Value</description>
+			<type>label</type>
+			<posX>640</posX>
+			<posY>452</posY>
+			<width>250</width>         
+			<font>font12</font>        
+			<label>#Youtube.fm.Info.Video.ViewCount</label>
+			<animation effect="fade" time="250">WindowClose</animation>	
+			<animation effect="fade" time="0">WindowOpen</animation>
+		</control>        
+
+		<control Style="BlueColor">
+			<id>0</id>
+			<description>FavoriteCount Label</description>
+			<type>label</type>
+			<posX>640</posX>
+			<posY>496</posY>
+			<width>250</width>         
+			<font>font12</font>         
+			<label>#Youtube.fm.Translation.FavoriteCount.Label</label>
+			<animation effect="fade" time="250">WindowClose</animation>	
+			<animation effect="fade" time="0">WindowOpen</animation>
+		</control>      
+
+		<control>
+			<id>0</id>
+			<description>FavoriteCount Value</description>
+			<type>label</type>
+			<posX>640</posX>
+			<posY>530</posY>
+			<width>250</width>         
+			<font>font12</font>          
+			<label>#Youtube.fm.Info.Video.FavoriteCount</label>
+			<animation effect="fade" time="250">WindowClose</animation>	
+			<animation effect="fade" time="0">WindowOpen</animation>
+		</control>
+
+		<control Style="BlueColor">
+			<id>0</id>
+			<description>PublishDate Label</description>
+			<type>label</type>
+			<posX>900</posX>
+			<posY>418</posY>
+			<width>250</width>         
+			<font>font12</font>         
+			<label>#Youtube.fm.Translation.PublishDate.Label</label>
+			<animation effect="fade" time="250">WindowClose</animation>	
+			<animation effect="fade" time="0">WindowOpen</animation>
+		</control>      
+
+		<control>
+			<id>0</id>
+			<description>PublishDate Value</description>
+			<type>label</type>
+			<posX>900</posX>
+			<posY>452</posY>
+			<width>250</width>         
+			<font>font12</font>      
+			<label>#Youtube.fm.Info.Video.PublishDate</label>
+			<animation effect="fade" time="250">WindowClose</animation>	
+			<animation effect="fade" time="0">WindowOpen</animation>
+		</control>
+
+		<control Style="BlueColor">
+			<id>0</id>
+			<description>Duration Label</description>
+			<type>label</type>
+			<posX>900</posX>
+			<posY>496</posY>
+			<width>250</width>         
+			<font>font12</font>  
+			<label>#Youtube.fm.Translation.Duration.Label</label>
+			<animation effect="fade" time="250">WindowClose</animation>	
+			<animation effect="fade" time="0">WindowOpen</animation>
+		</control>
+
+		<control>
+			<id>0</id>
+			<description>Duration Value</description>
+			<type>label</type>
+			<posX>900</posX>
+			<posY>530</posY>
+			<width>250</width>         
+			<font>font12</font>        
+			<label>#Youtube.fm.Info.Video.Duration</label>
+			<animation effect="fade" time="250">WindowClose</animation>	
+			<animation effect="fade" time="0">WindowOpen</animation>
+		</control>      
+
+		<control>
+			<id>0</id>
+			<description>Video Summary</description>
+			<type>textboxscrollup</type>
+			<posX>1150</posX>
+			<posY>414</posY>
+			<width>460</width>
+			<height>150</height>
+			<label>#Youtube.fm.Info.Video.Summary</label>
+			<seperator>-----------------------------------------------------------------------------------</seperator>
+			<font>font12</font>
+			<scrollStartDelaySec>10</scrollStartDelaySec>
+			<animation effect="fade" time="250">WindowClose</animation>	
+			<animation effect="fade" time="0">WindowOpen</animation>
+		</control>
+
+		<control Style="BlueColor">
+			<id>0</id>
+			<description>Artist Info Label</description>
+			<type>label</type>
+			<posX>295</posX>
+			<posY>620</posY>
+			<width>180</width>         
+			<font>font12</font>        
+			<label>#Youtube.fm.Translation.ArtistInfo.Label</label>
+			<animation effect="fade" time="250">WindowClose</animation>	
+			<animation effect="fade" time="0">WindowOpen</animation>
+		</control>
+
+		<control>
+			<type>image</type>
+			<id>0</id>
+			<posX>290</posX>
+			<posY>680</posY>
+			<width>300</width>
+			<height>200</height>
+			<texture mask="basichome_music_mask.png">DefaultMyradioBig.png</texture>           
+			<animation effect="fade" time="250">WindowClose</animation>	
+			<animation effect="fade" time="0">WindowOpen</animation>
+		</control>      
+
+		<control>
+			<id>0</id>
+			<description>Artist Image</description>
+			<type>image</type>
+			<posX>290</posX>
+			<posY>680</posY>
+			<width>300</width>
+			<height>200</height>
+			<keepaspectratio>yes</keepaspectratio>
+			<centered>yes</centered>
+			<texture mask="basichome_music_mask.png">#Youtube.fm.Info.Artist.Image</texture>            
+			<animation effect="fade" time="250">WindowClose</animation>	
+			<animation effect="fade" time="0">WindowOpen</animation>
+		</control>     
+
+		<control>
+			<id>0</id>
+			<description>Artist Image</description>
+			<type>image</type>
+			<posX>290</posX>
+			<posY>680</posY>
+			<width>300</width>
+			<height>200</height>
+			<keepaspectratio>yes</keepaspectratio>
+			<centered>yes</centered>
+			<texture flipY="true" diffuse="Thumb_Mask.png" mask="basichome_music_mask.png">basichome_music_frame.png</texture>           
+			<animation effect="fade" time="250">WindowClose</animation>	
+			<animation effect="fade" time="0">WindowOpen</animation>
+		</control>  		
+
+		<control>
+			<id>0</id>
+			<description>Artist Name Value</description>
+			<type>fadelabel</type>
+			<posX>640</posX>
+			<posY>620</posY>
+			<width>800</width>         
+			<font>font14</font>       
+			<label>#Youtube.fm.Info.Artist.Name</label>
+			<animation effect="fade" time="250">WindowClose</animation>	
+			<animation effect="fade" time="0">WindowOpen</animation>
+		</control>      
+
+		<control Style="BlueColor">
+			<id>0</id>
+			<description>Artist Tags</description>
+			<type>label</type>
+			<posX>640</posX>
+			<posY>667</posY>
+			<width>800</width>         
+			<font>font12</font>          
+			<label>#Youtube.fm.Info.Artist.Tags</label>
+			<animation effect="fade" time="250">WindowClose</animation>	
+			<animation effect="fade" time="0">WindowOpen</animation>
+		</control>  
+
+		<control>
+			<id>0</id>
+			<description>Artist Bio</description>
+			<type>textboxscrollup</type>
+			<posX>640</posX>
+			<posY>725</posY>
+			<width>900</width>
+			<height>195</height>
+			<label>#Youtube.fm.Info.Artist.Bio</label>
+			<seperator>-----------------------------------------------------------------------------------</seperator>
+			<font>font12</font>
+			<scrollStartDelaySec>10</scrollStartDelaySec>
+			<animation effect="fade" time="250">WindowClose</animation>	
+			<animation effect="fade" time="0">WindowOpen</animation>
+		</control>
+
+		<!-- *****  Logos  ***** -->
+		<control>
+			<description>UnWatched BG Logo</description>
+			<type>image</type>
+			<id>0</id>
+			<posX>820</posX>
+			<posY>295</posY>
+			<width>100</width>
+			<height>50</height>                                   
+			<texture>unwatched_icon.png</texture>
+			<visible>!string.equals(#Youtube.fm.Info.Video.IsWatched, true)</visible>	            
+			<animation effect="fade" time="250">WindowClose</animation>	
+			<animation effect="fade" time="0">WindowOpen</animation>	        
+		</control>                 
+		<control>
+			<description>Watched Logo</description>
+			<type>image</type>
+			<id>0</id>
+			<posX>820</posX>
+			<posY>295</posY>
+			<width>100</width>
+			<height>50</height>                   
+			<texture>watched_icon.png</texture>  
+			<visible>string.equals(#Youtube.fm.Info.Video.IsWatched, true)</visible>
+			<animation effect="fade" time="250">WindowClose</animation>	
+			<animation effect="fade" time="0">WindowOpen</animation>	        
+		</control>         
+
+		<control>
+			<description>HD Logo</description>
+			<type>image</type>
+			<id>0</id>
+			<posX>935</posX>
+			<posY>303</posY>
+			<width>80</width>
+			<height>35</height>                        
+			<texture>Logos\video\HD.png</texture>	  
+			<visible>string.equals(#Youtube.fm.Info.Video.IsHD, true)</visible>
+			<animation effect="fade" time="250">WindowClose</animation>	
+			<animation effect="fade" time="0">WindowOpen</animation>	        
+		</control>
+
+		<control>
+			<description>SD Logo</description>
+			<type>image</type>
+			<id>0</id>
+			<posX>935</posX>
+			<posY>303</posY>
+			<width>80</width>
+			<height>35</height>                        
+			<texture>Logos\video\SD.png</texture>	  
+			<visible>!string.equals(#Youtube.fm.Info.Video.IsHD, true)</visible>
+			<animation effect="fade" time="250">WindowClose</animation>	
+			<animation effect="fade" time="0">WindowOpen</animation>	        
+		</control>
+
+		<control>
+			<description>IsDownloaded Logo</description>
+			<type>image</type>
+			<id>0</id>
+			<posX>1040</posX>
+			<posY>300</posY>
+			<width>50</width>
+			<height>40</height>                                       
+			<texture>defaultFolder.png</texture>
+			<visible>string.equals(#Youtube.fm.Info.Video.IsDownloaded, True)</visible>                                 
+			<animation effect="fade" time="250">WindowClose</animation>	
+			<animation effect="fade" time="0">WindowOpen</animation>	        
+		</control>           		
+
+		<!-- Downloading Section [View Only if Downloading Now is In Process ] -->
+		<control>
+			<description>Downloading Notfication Logo</description>
+			<type>image</type>
+			<id>0</id>
+			<posX>295</posX>
+			<posY>935</posY>
+			<width>31</width>
+			<height>31</height>
+			<keepaspectratio>yes</keepaspectratio>            
+			<texture>isupdate.png</texture>	  
+			<visible>string.equals(#Youtube.fm.IsDownloading, true )</visible>
+			<animation effect="fade" time="250">WindowClose</animation>	
+			<animation effect="fade" time="0">WindowOpen</animation>        
+		</control>
+
+		<control>
+			<description>Downloading Progress Bar</description>
+			<type>progress</type>
+			<id>118</id>
+			<posX>345</posX>
+			<posY>945</posY>
+			<width>226</width>
+			<height>18</height>            
+			<texturebg>osd_progress_bg.png</texturebg>
+			<onlymidtexture>yes</onlymidtexture>
+			<midwidth>224</midwidth>
+			<midheight>8</midheight>
+			<midoffsetX>1</midoffsetX>
+			<midoffsetY>2</midoffsetY>
+			<midtexture>osd_progress_mid.png</midtexture>
+			<label>#Youtube.fm.Download.Progress</label>
+			<visible>string.equals(#Youtube.fm.IsDownloading, true)</visible>
+			<animation effect="fade" time="250">WindowClose</animation>	
+			<animation effect="fade" time="0">WindowOpen</animation>
+		</control>
+
+		<control Style="BlueColor">
+			<description>Downloading Video Title</description>
+			<type>fadelabel</type>
+			<id>0</id>
+			<posX>640</posX>
+			<posY>935</posY>
+			<width>800</width>
+			<font>font11</font>         
+			<label>#Youtube.fm.Download.Item</label>	  
+			<visible>string.equals(#Youtube.fm.IsDownloading, true )</visible>
+			<animation effect="fade" time="250">WindowClose</animation>	
+			<animation effect="fade" time="0">WindowOpen</animation>	        
+		</control>         		      
+
+	</controls>
+
+</window>

@@ -1,0 +1,376 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+	<controls>
+
+		<!-- Dummy -->
+		<control>
+			<description>dummy (visible when music is playing)</description>
+			<type>label</type>
+			<id>3337</id>
+			<posX>2000</posX>
+			<label>#Play.Current.Artist</label>
+			<visible>Player.HasAudio+control.hastext(3337)</visible>
+		</control>
+
+		<control>
+			<description>dummy (visible when there is a next track)</description>
+			<type>label</type>
+			<id>3338</id>
+			<posX>2000</posX>
+			<label>#Play.Next.Title</label>
+			<visible>Player.HasAudio+control.hastext(3338)</visible>
+		</control>
+
+		<control>
+			<description>dummy (visible when tv is running)</description>
+			<type>label</type>
+			<id>3339</id>
+			<posX>2000</posX>
+			<label>#TV.View.channel</label>
+			<visible>Player.HasVideo+!control.hastext(3337)</visible>
+		</control>
+
+<!-- TV/Video -->
+
+		<control>
+			<description>video preview window</description>
+			<type>videowindow</type>
+			<id>99</id>
+			<posX>10</posX>
+			<posY>922</posY>
+			<width>220</width>
+			<height>124</height>
+			<action>18</action>
+			<textureFocus>tv_green_border.png</textureFocus>
+			<visible>player.hasvideo+!control.isvisible(3337)</visible>
+		</control>
+
+		<control>
+    			<description>TextBackground</description>
+    			<type>image</type>
+    			<id>1</id>
+	  		<posX>5</posX>
+			<posY>875</posY>
+			<width>230</width>
+			<height>200</height>
+    			<texture>common.overlay.home-text.png</texture>
+	  		<visible>player.hasvideo+!control.isvisible(3337)</visible>
+  		</control>
+
+<!--Video-->
+		
+		<control>
+			<description>EQ</description>
+			<type>image</type>
+			<id>1</id>
+			<posX>10</posX>
+			<posY>1055</posY>
+			<width>33</width>
+			<height>16</height>
+			<texture>now_playing_eq.gif</texture>
+			<visible>player.hasvideo+!control.isvisible(3337)</visible>
+		</control>
+
+		<control>
+			<description>nowplaying text</description>
+			<type>label</type>
+			<id>1</id>
+			<posX>60</posX>
+			<posY>1052</posY>
+			<width>200</width>
+			<!--<label>#currentplaytime / #duration</label>-->
+			<label>#(iif(eq(#duration, ''), '#currentplaytime', '#currentplaytime / #duration'))</label>
+			<font>font8</font>
+			<textcolor>FF00537C</textcolor>
+			<visible>player.hasvideo+!control.isvisible(3337)</visible>
+		</control>		
+
+		<control>
+			<description>scrolling info label</description>
+			<type>fadelabel</type>
+			<id>1</id>
+			<width>210</width>
+			<posX>10</posX>
+			<posY>880</posY>
+			<font>font12</font>
+			<label>#Play.Current.Title</label>
+			<textcolor>FF00537C</textcolor>
+			<visible>player.hasvideo+!control.isvisible(3337)</visible>
+		</control>
+
+		<control>
+			<description>progress bar</description>
+			<type>progress</type>
+			<id>1</id>
+			<posX>-2</posX>
+			<posY>1045</posY>
+			<width>220</width>
+			<height>4</height>
+			<texturebg>-</texturebg>
+			<lefttexture>-</lefttexture>
+			<midtexture>now_playing_progress_bar.png</midtexture>
+			<righttexture>-</righttexture>
+			<label>#percentage</label>
+			<visible>player.hasvideo+!control.isvisible(3337)</visible>
+		</control>
+
+<!--Audio-->
+
+<control>
+    		<description>now playing background</description>
+    		<type>image</type>
+    		<id>1</id>
+    		<posX>0</posX>
+		<posY>987</posY>
+		<width>500</width>
+		<height>81</height>
+  		<texture>common.overlay.audio.png</texture>
+    		<visible>player.hasaudio+control.isvisible(3337)</visible>
+		<animation effect="fade" start="0" end="100" time="300" delay="350">WindowOpen</animation>
+		<animation effect="fade" start="100" end="0" time="0" delay="0">WindowClose</animation>
+		<animation effect="fade" time="250">visible</animation>
+		<animation effect="fade" time="0">hidden</animation>
+  	</control>
+
+		<!-- ClearArt MePoTools-->
+
+		<control>
+			<id>0</id>
+			<description>ClearArt</description>
+			<type>image</type>
+			<visible>player.hasaudio+control.isvisible(3337)</visible>
+			<posX>315</posX>
+			<posY>990</posY>
+			<width>164</width>
+			<height>64</height>
+			<texture>..\..\..\Thumbs\ClearArt\Music\#Play.Current.AlbumArtist.png</texture>
+			<keepaspectratio>yes</keepaspectratio>
+			<centered>yes</centered>
+			<animation effect="fade" start="0" end="100" time="300" delay="350">WindowOpen</animation>
+			<animation effect="fade" start="100" end="0" time="0" delay="0">WindowClose</animation>
+			<animation effect="fade" time="250">visible</animation>
+			<animation effect="fade" time="0">hidden</animation>
+		</control>
+		
+		  <!-- CDArt MePoTools-->-->
+
+		<control>
+       	 	<id>0</id>
+        	<description>Empty CD Image</description>
+        	<type>image</type>
+		<visible>player.hasaudio+control.isvisible(3337)</visible>
+        	<posX>44</posX>
+	  	<posY>989</posY>
+        	<width>75</width>
+	  	<height>75</height>
+      		<texture>..\..\..\Thumbs\CDArt\Music\CD.png</texture>
+		<keepaspectratio>yes</keepaspectratio>
+		<centered>yes</centered>	
+        	<animation effect="rotate" delay="0" end="-360" time="8000" loop="true" condition="!player.paused">Conditional</animation>
+		<animation effect="fade" start="100" end="0" time="200" reversible="false">Hidden</animation>
+		<animation effect="fade" start="0" end="100" delay="150" time="400" reversible="false">Visible</animation>
+		<animation effect="fade" start="0" end="100" time="300" delay="350">WindowOpen</animation>
+		<animation effect="fade" start="100" end="0" time="0" delay="0">WindowClose</animation>
+      </control>
+
+      <control>
+        	<id>0</id>
+        	<description>CD Image</description>
+        	<type>image</type>
+		<visible>player.hasaudio+control.isvisible(3337)</visible>
+        	<posX>44</posX>
+	  	<posY>989</posY>
+        	<width>75</width>
+	  	<height>75</height>
+      		<texture>..\..\..\Thumbs\CDArt\Music\#Play.Current.AlbumArtist - #Play.Current.Album.png</texture>
+		<keepaspectratio>yes</keepaspectratio>
+		<centered>yes</centered>	
+        	<animation effect="rotate" delay="0" end="-360" time="8000" loop="true" condition="!player.paused">Conditional</animation>
+		<animation effect="fade" start="100" end="0" time="200" reversible="false">Hidden</animation>
+		<animation effect="fade" start="0" end="100" delay="150" time="400" reversible="false">Visible</animation>
+		<animation effect="fade" start="0" end="100" time="300" delay="350">WindowOpen</animation>
+		<animation effect="fade" start="100" end="0" time="0" delay="0">WindowClose</animation>
+      </control>
+
+
+
+	<control>
+    		<description>album logo</description>
+    		<type>image</type>
+    		<id>1</id>
+	  	<posX>10</posX>
+	  	<posY>988</posY>
+	  	<width>77</width>
+	  	<height>77</height>
+    		<texture mask="playing_now_music_mask.png">#Play.Current.Thumb</texture>
+    		<visible>player.hasaudio+control.isvisible(3337)</visible>
+		<animation effect="fade" start="0" end="100" time="300" delay="350">WindowOpen</animation>
+		<animation effect="fade" start="100" end="0" time="0" delay="0">WindowClose</animation>
+		<animation effect="fade" time="250">visible</animation>
+		<animation effect="fade" time="0">hidden</animation>
+  	</control>
+	
+	<control>
+    		<description>no album logo</description>
+    		<type>image</type>
+    		<id>1</id>
+	  	<posX>10</posX>
+	  	<posY>988</posY>
+	  	<width>77</width>
+	  	<height>77</height>
+    		<texture>logo.png</texture>
+    		<visible>player.hasaudio+control.isvisible(3337)+string.equals(#Play.Current.Thumb,)</visible>
+		<animation effect="fade" start="0" end="100" time="300" delay="350">WindowOpen</animation>
+		<animation effect="fade" start="100" end="0" time="0" delay="0">WindowClose</animation>
+		<animation effect="fade" time="250">visible</animation>
+		<animation effect="fade" time="0">hidden</animation>
+  	</control>
+	
+	<control>
+            <description>CD Case</description>
+            <type>image</type>
+			<id>1</id>
+            <posX>10</posX>
+            <posY>988</posY>
+            <width>78</width>
+            <height>78</height>
+				<texture mask="playing_now_music_mask.png">basichome_music_frame.png</texture>
+				<visible>player.hasaudio+control.isvisible(3337)</visible>
+		<animation effect="fade" start="0" end="100" time="300" delay="350">WindowOpen</animation>
+		<animation effect="fade" start="100" end="0" time="0" delay="0">WindowClose</animation>
+		<animation effect="fade" time="250">visible</animation>
+		<animation effect="fade" time="0">hidden</animation>
+    </control>
+
+	<control>
+		<description>scrolling info label</description>
+		<type>fadelabel</type>
+		<id>1</id>
+		<width>180</width>
+		<posX>130</posX>
+		<posY>1015</posY>
+		<font>font10</font>
+		<label>#Play.Current.Title</label>
+		<textcolor>FF00537C</textcolor>
+		<visible>player.hasaudio+control.hastext(3337)</visible>
+		<animation effect="fade" start="0" end="100" time="300" delay="350">WindowOpen</animation>
+		<animation effect="fade" start="100" end="0" time="0" delay="0">WindowClose</animation>
+		<animation effect="fade" time="250">visible</animation>
+		<animation effect="fade" time="0">hidden</animation>
+	</control>
+	
+	<control Style="BlueColor">
+		<description>nowplaying label</description>
+		<type>label</type>
+		<id>1</id>
+		<posX>130</posX>
+		<posY>990</posY>
+		<width>210</width>
+		<label>4540</label>
+		<font>font8</font>
+		<visible>player.hasaudio+control.isvisible(3337)</visible>
+		<animation effect="fade" start="0" end="100" time="300" delay="350">WindowOpen</animation>
+		<animation effect="fade" start="100" end="0" time="0" delay="0">WindowClose</animation>
+		<animation effect="fade" time="250">visible</animation>
+		<animation effect="fade" time="0">hidden</animation>
+	</control>
+
+	<control Style="BlueColor">
+		<description>nowplaying text</description>
+		<type>label</type>
+		<id>1</id>
+		<posX>170</posX>
+		<posY>1040</posY>
+		<width>200</width>
+		<label>#(iif(eq(#duration, ''), '#currentplaytime', '#currentplaytime / #duration'))</label>
+		<font>font8</font>
+		<visible>player.hasaudio+control.hastext(3337)</visible>
+		<animation effect="fade" start="0" end="100" time="300" delay="350">WindowOpen</animation>
+		<animation effect="fade" start="100" end="0" time="0" delay="0">WindowClose</animation>
+		<animation effect="fade" time="250">visible</animation>
+		<animation effect="fade" time="0">hidden</animation>
+	</control>
+
+	<control>
+		<description>EQ</description>
+		<type>image</type>
+		<id>1</id>
+		<posX>130</posX>
+		<posY>1040</posY>
+		<width>33</width>
+		<height>16</height>
+		<texture>now_playing_eq.gif</texture>
+		<visible>player.hasaudio+control.hastext(3337)</visible>
+		<animation effect="fade" start="0" end="100" time="300" delay="350">WindowOpen</animation>
+		<animation effect="fade" start="100" end="0" time="0" delay="0">WindowClose</animation>
+		<animation effect="fade" time="250">visible</animation>
+		<animation effect="fade" time="0">hidden</animation>
+	</control>
+
+<!--Radio-->
+		
+		<control>
+    			<description>Background</description>
+    			<type>image</type>
+    			<id>1</id>
+	  		<posX>5</posX>
+			<posY>875</posY>
+			<width>230</width>
+			<height>200</height>
+    			<texture>common.overlay.home-text.png</texture>
+	  		<visible>Player.HasAudio+!control.isvisible(3337)+!control.isvisible(3339)</visible>
+  		</control>				
+
+		<control>
+			<description>no radio logo</description>
+			<type>image</type>
+			<id>1</id>
+			<posX>45</posX>
+	  	 	<posY>912</posY>
+	  	 	<width>139</width>
+	  		<height>137</height>
+			<texture mask="music_frame_rounder_corners_background1.png">audio_nothumb.png</texture>
+			<visible>Player.HasAudio+!control.isvisible(3337)+!control.isvisible(3339)+string.equals(#Play.Current.Thumb,)+string.equals(#fanarthandler.music.artisthumb.play,)</visible>
+		</control>
+
+		<control>
+			<description>Current Channel</description>
+			<type>fadelabel</type>
+			<id>1</id>
+			<width>210</width>
+			<posX>15</posX>
+			<posY>880</posY>
+			<label>#Play.Current.Title</label>
+			<font>font12</font>
+			<textcolor>FF00537C</textcolor>
+			<visible>Player.HasAudio+!control.isvisible(3337)+!control.isvisible(3339)</visible>
+		</control>
+
+		<control>
+			<description>EQ</description>
+			<type>image</type>
+			<id>1</id>
+			<posX>40</posX>
+			<posY>1050</posY>
+			<width>33</width>
+			<height>16</height>
+			<texture>now_playing_eq.gif</texture>
+			<visible>Player.HasAudio+!control.isvisible(3337)+!control.isvisible(3339)</visible>
+		</control>
+
+		<control>
+			<description>nowplaying text</description>
+			<type>label</type>
+			<id>1</id>
+			<posX>90</posX>
+			<posY>1047</posY>
+			<width>200</width>
+			<!--<label>#currentplaytime / #duration</label>-->
+			<label>#(iif(eq(#duration, ''), '#currentplaytime', '#currentplaytime / #duration'))</label>
+			<font>font8</font>
+			<textcolor>FF00537C</textcolor>
+			<visible>Player.HasAudio+!control.isvisible(3337)+!control.isvisible(3339)</visible>
+		</control>
+
+	</controls>
+</window>

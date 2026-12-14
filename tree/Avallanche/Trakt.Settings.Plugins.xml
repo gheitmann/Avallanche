@@ -1,0 +1,438 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+  <id>87273</id>
+  <defaultcontrol>2</defaultcontrol>
+  <allowoverlay>no</allowoverlay>
+  <define>#currentmodule:#Trakt.Translation.Plugins.Label</define>
+  <define>#selecteditem:#highlightedbutton</define>
+  <define>#defaultcontrol:2</define>  
+  <controls>
+    <control Style="HeaderLabels">
+		<description>Page Title</description>
+		<type>label</type>
+		<id>1</id>
+            	<posX>185</posX>
+            	<posY>38</posY>
+            	<width>800</width>
+            	<font>font22</font>
+		<label>#Trakt.Translation.Plugins.Label</label>
+		<animation effect="fade" time="250">WindowOpen</animation>
+            	<animation effect="fade" time="250">WindowClose</animation>
+	</control>   
+    
+    
+    <!--            :: BACKGROUNDS ::           	 -->
+
+
+	<control>
+		<description>background</description>
+		<type>image</type>
+		<id>1</id>
+		<posX>0</posX>
+		<posY>0</posY>
+		<width>1920</width>
+		<height>1080</height>
+		<texture>trakt_background.png</texture>				  		
+	</control>
+
+	<control>
+		<description>background listview</description>
+		<type>image</type>
+		<id>1</id>
+		<posX>0</posX>
+        	<posY>0</posY>
+		<width>1920</width>
+		<height>1080</height>
+		<texture>overlay_long.png</texture>
+		
+	</control>
+
+	<control>
+		<description>background listview poster enabled</description>
+		<type>image</type>
+		<id>0</id>
+		<posX>243</posX>
+		<posY>120</posY>
+		<width>954</width>
+		<height>739</height>
+		<texture>viewport_poster.png</texture>		
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+		<animation effect="slide" time="250" start="-1890,0">WindowOpen</animation>
+		<animation effect="slide" time="250" end="-1890,0">WindowClose</animation>
+	</control>
+
+	<control>
+		<description>background listview</description>
+		<type>image</type>
+		<id>0</id>
+		<posX>1</posX>
+		<posY>92</posY>
+		<width>1893</width>
+		<height>796</height>
+		<texture>viewport_noposter.png</texture>		
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+		<animation effect="slide" time="250" start="-1890,0">WindowOpen</animation>
+		<animation effect="slide" time="250" end="-1890,0">WindowClose</animation>
+	</control>
+	
+	<control>
+		<description>buttons</description>
+		<type>group</type>
+		<posX>1166</posX>
+		<posY>165</posY>
+		<layout>StackLayout(0, Vertical, true)</layout>
+		<animation effect="fade" start="0" end="100" time="300" delay="350">WindowOpen</animation>
+		<animation effect="fade" start="100" end="0" time="0" delay="0">WindowClose</animation>	      
+			<control>
+				 <description>User Profile</description>
+        			<type>button</type>        			
+        			<id>442</id>  	       			       			
+				<width>500</width>				
+				<height>55</height>
+				<textXOff>50</textXOff>
+            			<textYOff>10</textYOff>		
+				<textureFocus>listcontrol_item_selected_small.png</textureFocus>
+				<textureNoFocus>-</textureNoFocus>
+				<textcolorNoFocus>FF2F4F4F</textcolorNoFocus>
+				<dimColor>ffffffff</dimColor>
+				<label>#Trakt.Translation.Profile.Label</label>
+        			<hyperlink>87400</hyperlink>
+				<onup>15</onup>				
+			</control>
+			
+			<control>
+        			<description>Calendar</description>
+        			<type>button</type>        			
+        			<id>443</id>
+				<width>500</width>				
+				<height>55</height>
+				<textXOff>50</textXOff>
+            			<textYOff>10</textYOff>		
+				<textureFocus>listcontrol_item_selected_small.png</textureFocus>
+				<textureNoFocus>-</textureNoFocus>
+				<textcolorNoFocus>FF2F4F4F</textcolorNoFocus>
+				<dimColor>ffffffff</dimColor>	
+        			<label>#Trakt.Translation.Calendar.Label</label>
+        			<hyperlink>87259</hyperlink>        			
+      			</control>
+      			<control>
+        			<description>Network</description>
+        			<type>button</type>        			
+        			<id>444</id>
+				<width>500</width>				
+				<height>55</height>
+				<textXOff>50</textXOff>
+            			<textYOff>10</textYOff>		
+				<textureFocus>listcontrol_item_selected_small.png</textureFocus>
+				<textureNoFocus>-</textureNoFocus>
+				<textcolorNoFocus>FF2F4F4F</textcolorNoFocus>
+				<dimColor>ffffffff</dimColor>	
+        			<hyperlink>87283</hyperlink>
+        			<label>#Trakt.Translation.Network.Label</label>        			
+      			</control>
+			
+			
+			<control>
+				<description>Recommendations</description>
+				<type>button</type>
+				<id>445</id>
+				<width>500</width>				
+				<height>55</height>
+				<textXOff>50</textXOff>
+            			<textYOff>10</textYOff>		
+				<textureFocus>listcontrol_item_selected_small.png</textureFocus>
+				<textureNoFocus>-</textureNoFocus>
+				<textcolorNoFocus>FF2F4F4F</textcolorNoFocus>
+				<dimColor>ffffffff</dimColor>	
+				<hyperlink>87261</hyperlink>
+				<label>#Trakt.Translation.Recommendations.Label</label>				
+			</control>
+			
+			<control>
+				<description>Trending</description>
+				<type>button</type>
+				<id>446</id>
+				<width>500</width>				
+				<height>55</height>
+				<textXOff>50</textXOff>
+            			<textYOff>10</textYOff>		
+				<textureFocus>listcontrol_item_selected_small.png</textureFocus>
+				<textureNoFocus>-</textureNoFocus>
+				<textcolorNoFocus>FF2F4F4F</textcolorNoFocus>
+				<dimColor>ffffffff</dimColor>	
+				<hyperlink>87264</hyperlink>
+				<label>#Trakt.Translation.Trending.Label</label>				
+			</control>
+			
+			<control>
+				<description>Watch List</description>
+				<type>button</type>
+				<id>447</id>
+				<width>500</width>				
+				<height>55</height>
+				<textXOff>50</textXOff>
+            			<textYOff>10</textYOff>		
+				<textureFocus>listcontrol_item_selected_small.png</textureFocus>
+				<textureNoFocus>-</textureNoFocus>
+				<textcolorNoFocus>FF2F4F4F</textcolorNoFocus>
+				<dimColor>ffffffff</dimColor>	
+				<hyperlink>87267</hyperlink>
+				<label>#Trakt.Translation.WatchList.Label</label>				
+			</control>
+			
+			<control>
+				<description>Lists</description>
+				<type>button</type>
+				<id>448</id>
+				<width>500</width>				
+				<height>55</height>
+				<textXOff>50</textXOff>
+            			<textYOff>10</textYOff>		
+				<textureFocus>listcontrol_item_selected_small.png</textureFocus>
+				<textureNoFocus>-</textureNoFocus>
+				<textcolorNoFocus>FF2F4F4F</textcolorNoFocus>
+				<dimColor>ffffffff</dimColor>	
+				<label>#Trakt.Translation.Lists.Label</label>
+				<hyperlink>87275</hyperlink>				
+			</control>
+			
+			<control>
+				<description>Settings</description>
+				<type>button</type>
+				<id>449</id>
+				<width>500</width>				
+				<height>55</height>
+				<textXOff>50</textXOff>
+            			<textYOff>10</textYOff>		
+				<textureFocus>listcontrol_item_selected_small.png</textureFocus>
+				<textureNoFocus>-</textureNoFocus>
+				<textcolorNoFocus>FF2F4F4F</textcolorNoFocus>
+				<dimColor>ffffffff</dimColor>	
+				<label>#Trakt.Translation.Settings.Label</label>
+				<hyperlink>87271</hyperlink>						
+			</control>
+		</control>
+    <control>
+      <type>group</type>
+      <description>group element</description>
+      <posX>682</posX>
+      <posY>150</posY>
+      <width>310</width>
+      <height>379</height>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="slide" time="250" start="-1890,0">WindowOpen</animation>
+      <animation effect="slide" time="250" end="-1890,0">WindowClose</animation>
+      <layout>StackLayout(0, Vertical, true)</layout>
+      <control>
+        <description>MP-TVSeries</description>
+        <type>checkbutton</type>
+        <id>2</id>
+        <label>MP-TVSeries</label>
+        <width>530</width>				
+	<height>55</height>
+	<textureFocus>listcontrol_item_selected_small.png</textureFocus>
+	<textureNoFocus>-</textureNoFocus>
+	<markWidth>45</markWidth>
+    	<markHeight>28</markHeight>
+	<markXOff>70</markXOff>
+    	<markYOff>10</markYOff>
+	<textcolor>ffffffff</textcolor>
+	<textureCheckmark>settings_checkmark_checked.png</textureCheckmark>
+    	<textureCheckmarkNoFocus>settings_checkmark_unchecked.png</textureCheckmarkNoFocus>      
+      </control>
+      <control>
+        <description>MovingPictures</description>
+        <type>checkbutton</type>
+        <id>3</id>        
+        <label>Moving Pictures</label>
+        <width>530</width>				
+	<height>55</height>
+	<textureFocus>listcontrol_item_selected_small.png</textureFocus>
+	<textureNoFocus>-</textureNoFocus>
+	<markWidth>45</markWidth>
+    	<markHeight>28</markHeight>
+	<markXOff>70</markXOff>
+    	<markYOff>10</markYOff>
+	<textcolor>ffffffff</textcolor>
+	<textureCheckmark>settings_checkmark_checked.png</textureCheckmark>
+    	<textureCheckmarkNoFocus>settings_checkmark_unchecked.png</textureCheckmarkNoFocus>      	
+      </control>
+      <control>
+        <description>My Videos</description>
+        <type>checkbutton</type>
+        <id>4</id>        
+        <label>My Videos</label>
+        <width>530</width>				
+	<height>55</height>
+	<textureFocus>listcontrol_item_selected_small.png</textureFocus>
+	<textureNoFocus>-</textureNoFocus>
+	<markWidth>45</markWidth>
+    	<markHeight>28</markHeight>
+	<markXOff>70</markXOff>
+    	<markYOff>10</markYOff>
+	<textcolor>ffffffff</textcolor>
+	<textureCheckmark>settings_checkmark_checked.png</textureCheckmark>
+    	<textureCheckmarkNoFocus>settings_checkmark_unchecked.png</textureCheckmarkNoFocus>      
+      </control>
+      <control>
+        <description>My Films</description>
+        <type>checkbutton</type>
+        <id>5</id>        
+        <label>My Films</label>        
+	<width>530</width>				
+	<height>55</height>
+	<textureFocus>listcontrol_item_selected_small.png</textureFocus>
+	<textureNoFocus>-</textureNoFocus>
+	<markWidth>45</markWidth>
+    	<markHeight>28</markHeight>
+	<markXOff>70</markXOff>
+    	<markYOff>10</markYOff>
+	<textcolor>ffffffff</textcolor>
+	<textureCheckmark>settings_checkmark_checked.png</textureCheckmark>
+    	<textureCheckmarkNoFocus>settings_checkmark_unchecked.png</textureCheckmarkNoFocus>      
+      </control>
+      <control>
+        <description>Online Videos</description>
+        <type>checkbutton</type>
+        <id>6</id>        
+        <label>Online Videos</label>        
+	<width>530</width>				
+	<height>55</height>
+	<textureFocus>listcontrol_item_selected_small.png</textureFocus>
+	<textureNoFocus>-</textureNoFocus>
+	<markWidth>45</markWidth>
+    	<markHeight>28</markHeight>
+	<markXOff>70</markXOff>
+    	<markYOff>10</markYOff>
+	<textcolor>ffffffff</textcolor>
+	<textureCheckmark>settings_checkmark_checked.png</textureCheckmark>
+    	<textureCheckmarkNoFocus>settings_checkmark_unchecked.png</textureCheckmarkNoFocus>      
+      </control>
+      <control>
+        <description>My Anime</description>
+        <type>checkbutton</type>
+        <id>7</id>        
+        <label>My Anime</label>
+        <width>530</width>				
+	<height>55</height>
+	<textureFocus>listcontrol_item_selected_small.png</textureFocus>
+	<textureNoFocus>-</textureNoFocus>
+	<markWidth>45</markWidth>
+    	<markHeight>28</markHeight>
+	<markXOff>70</markXOff>
+    	<markYOff>10</markYOff>
+	<textcolor>ffffffff</textcolor>
+	<textureCheckmark>settings_checkmark_checked.png</textureCheckmark>
+    	<textureCheckmarkNoFocus>settings_checkmark_unchecked.png</textureCheckmarkNoFocus>      
+				
+      </control>
+    	
+      <control>
+        <description>My Recorded TV</description>
+        <type>checkbutton</type>
+        <id>8</id>        
+        <label>My TV Recordings</label>
+	<width>530</width>				
+	<height>55</height>
+	<textureFocus>listcontrol_item_selected_small.png</textureFocus>
+	<textureNoFocus>-</textureNoFocus>
+	<markWidth>45</markWidth>
+    	<markHeight>28</markHeight>
+	<markXOff>70</markXOff>
+    	<markYOff>10</markYOff>
+	<textcolor>ffffffff</textcolor>
+	<textureCheckmark>settings_checkmark_checked.png</textureCheckmark>
+    	<textureCheckmarkNoFocus>settings_checkmark_unchecked.png</textureCheckmarkNoFocus>        			
+      </control>
+      <control>
+        <description>4TR Recorded TV</description>
+        <type>checkbutton</type>
+        <id>9</id>        
+        <label>4TR TV Recordings</label>
+        <width>530</width>				
+	<height>55</height>
+	<textureFocus>listcontrol_item_selected_small.png</textureFocus>
+	<textureNoFocus>-</textureNoFocus>
+	<markWidth>45</markWidth>
+    	<markHeight>28</markHeight>
+	<markXOff>70</markXOff>
+    	<markYOff>10</markYOff>
+	<textcolor>ffffffff</textcolor>
+	<textureCheckmark>settings_checkmark_checked.png</textureCheckmark>
+    	<textureCheckmarkNoFocus>settings_checkmark_unchecked.png</textureCheckmarkNoFocus>				
+      </control>
+      <control>  
+        <description>Argus Recorded TV</description>
+        <type>checkbutton</type>
+        <id>12</id>        
+        <label>Argus TV Recordings</label>
+        <width>530</width>				
+	<height>55</height>
+	<textureFocus>listcontrol_item_selected_small.png</textureFocus>
+	<textureNoFocus>-</textureNoFocus>
+	<markWidth>45</markWidth>
+    	<markHeight>28</markHeight>
+	<markXOff>70</markXOff>
+    	<markYOff>10</markYOff>
+	<textcolor>ffffffff</textcolor>
+	<textureCheckmark>settings_checkmark_checked.png</textureCheckmark>
+    	<textureCheckmarkNoFocus>settings_checkmark_unchecked.png</textureCheckmarkNoFocus>      				
+      </control>
+      <control>
+        <description>My Live TV</description>
+        <type>checkbutton</type>
+        <id>10</id>        
+        <label>My Live TV</label>
+        <width>530</width>				
+	<height>55</height>
+	<textureFocus>listcontrol_item_selected_small.png</textureFocus>
+	<textureNoFocus>-</textureNoFocus>
+	<markWidth>45</markWidth>
+    	<markHeight>28</markHeight>
+	<markXOff>70</markXOff>
+    	<markYOff>10</markYOff>
+	<textcolor>ffffffff</textcolor>
+	<textureCheckmark>settings_checkmark_checked.png</textureCheckmark>
+    	<textureCheckmarkNoFocus>settings_checkmark_unchecked.png</textureCheckmarkNoFocus>      
+      </control>
+      <control>
+        <description>4TR Live TV</description>
+        <type>checkbutton</type>
+        <id>11</id>        
+        <label>4TR Live TV</label>
+        <width>530</width>				
+	<height>55</height>
+	<textureFocus>listcontrol_item_selected_small.png</textureFocus>
+	<textureNoFocus>-</textureNoFocus>
+	<markWidth>45</markWidth>
+    	<markHeight>28</markHeight>
+	<markXOff>70</markXOff>
+    	<markYOff>10</markYOff>
+	<textcolor>ffffffff</textcolor>
+	<textureCheckmark>settings_checkmark_checked.png</textureCheckmark>
+    	<textureCheckmarkNoFocus>settings_checkmark_unchecked.png</textureCheckmarkNoFocus>      
+      </control>
+      <control>
+        <description>Argus Live TV</description>
+        <type>checkbutton</type>
+        <id>13</id>        
+        <label>Argus Live TV</label>
+        <width>530</width>				
+	<height>55</height>
+	<textureFocus>listcontrol_item_selected_small.png</textureFocus>
+	<textureNoFocus>-</textureNoFocus>
+	<markWidth>45</markWidth>
+    	<markHeight>28</markHeight>
+	<markXOff>70</markXOff>
+    	<markYOff>10</markYOff>
+	<textcolor>ffffffff</textcolor>
+	<textureCheckmark>settings_checkmark_checked.png</textureCheckmark>
+    	<textureCheckmarkNoFocus>settings_checkmark_unchecked.png</textureCheckmarkNoFocus>      
+      </control>
+    </control>
+	<import>common.time.xml</import>
+  </controls>
+</window>

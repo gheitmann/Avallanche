@@ -1,0 +1,199 @@
+<?xml version="1.0" encoding="utf-8"?>
+<window>
+<controls>
+
+	<!--            :: LIST ::            -->
+	
+	<control>
+		<description>Selected item Label</description>
+		<type>fadelabel</type>
+		<id>1</id>
+		<posX>1832</posX>
+		<posY>956</posY>
+		<width>1170</width>
+		<label>#selecteditem</label>
+		<font>font16</font>
+		<align>right</align>
+		<visible>[facadeview.list | facadeview.album | facadeview.smallicons | facadeview.largeicons] + control.isvisible(50)</visible>
+		<animation effect="fade" start="0" end="100" time="300" delay="350">WindowOpen</animation>
+		<animation effect="fade" start="100" end="0" time="0" delay="0">WindowClose</animation>
+		<animation effect="fade" start="0" end="100" time="300" delay="350" reversible="false">visible</animation>
+	</control>    	
+	
+	<!--            :: Info Labels ::            -->
+	
+	<control Style="BlueColor">
+		<animation effect="fade" start="0" end="100" time="300" delay="350">WindowOpen</animation>
+		<animation effect="fade" start="100" end="0" time="0" delay="0">WindowClose</animation>
+		<animation effect="fade" start="0" end="100" time="300" delay="250" reversible="false">visible</animation>
+		<description>Year / Runtime / Genre</description>
+		<type>fadelabel</type>
+		<label>#myfilms.db.year.value - #myfilms.db.length.value #Avallanche.Minutes - #myfilms.db.category.value</label>
+		<id>0</id>
+		<posX>1832</posX>
+		<posY>1006</posY>
+		<width>1475</width>
+		<align>right</align>
+		<font>font12</font>
+		<visible>[facadeview.list | facadeview.album|facadeview.smallicons|facadeview.largeicons]+Control.IsVisible(50)+string.equals(#myfilms.db.year.value)+!Control.HasFocus(80)</visible>
+	</control>
+	
+	<control Style="BlueColor">
+		<animation effect="fade" start="0" end="100" time="300" delay="350">WindowOpen</animation>
+		<animation effect="fade" start="100" end="0" time="0" delay="0">WindowClose</animation>
+		<animation effect="fade" start="0" end="100" time="300" delay="250" reversible="false">visible</animation>
+		<description>return to movie list</description>
+		<type>label</type>
+		<label>Press left to return to movie list</label>
+		<id>0</id>
+		<posX>1856</posX>
+		<posY>1006</posY>
+		<align>right</align>
+		<font>font12</font>
+		<visible>[facadeview.list | facadeview.album]+Control.HasFocus(80)</visible>
+	</control>
+	
+	<control>
+		<animation effect="fade" start="0" end="100" time="300" delay="350">WindowOpen</animation>
+		<animation effect="fade" start="100" end="0" time="0" delay="0">WindowClose</animation>
+		<animation effect="fade" start="0" end="100" time="350" delay="1000" reversible="false">visible</animation>
+		<animation effect="fade" start="100" end="0" time="0" delay="0">hidden</animation>
+		<type>imagelist</type>
+		<id>1</id>
+		<posX>850</posX>
+		<posY>789</posY>
+		<width>185</width>
+		<height>29</height>
+		<textureWidth>32</textureWidth>
+		<textureHeight>27</textureHeight>
+		<subitems>
+		<subitem>starblue.png</subitem>
+		<subitem>starwhite.png</subitem>
+		</subitems>
+		<orientation>horizontal</orientation>
+		<align>left</align>
+		<imagesToDraw>5</imagesToDraw>
+		<percentage>#myfilms.db.rating.value</percentage>
+		<visible>[facadeview.list | facadeview.album]+Control.IsVisible(50) + string.equals(#Avallanche.hidePoster,no)+!Control.HasFocus(80)+ [Control.isvisible(36)|Control.isvisible(39)]</visible>
+	</control>
+	
+	<!--            :: THUMBVIEW ::            -->
+	
+	<control>
+		<animation effect="fade" start="0" end="100" time="300" delay="350">WindowOpen</animation>
+		<animation effect="fade" start="100" end="0" time="0" delay="0">WindowClose</animation>
+		<animation effect="fade" start="0" end="100" time="300" delay="350" reversible="false">visible</animation>
+		<type>imagelist</type>
+		<id>101</id>
+		<posX>1675</posX>
+		<posY>1042</posY>
+		<width>185</width>
+		<height>29</height>
+		<textureWidth>32</textureWidth>
+		<textureHeight>27</textureHeight>
+		<subitems>
+		<subitem>starblue.png</subitem>
+		<subitem>starwhite.png</subitem>
+		</subitems>
+		<orientation>horizontal</orientation>
+		<align>left</align>
+		<imagesToDraw>5</imagesToDraw>
+		<percentage>#myfilms.db.rating.value</percentage>
+		<visible>[facadeview.smallicons|facadeview.largeicons]+Control.IsVisible(50)</visible>
+	</control>
+	
+	
+	<!--            :: FILMSTRIP VIEW ::            -->
+	
+	<control Style="FacadeTitleColor">
+		<description>Movie Title Label</description>
+		<type>fadelabel</type>
+		<id>1</id>
+		<posX>0</posX>
+		<posY>952</posY>
+		<width>1920</width>
+		<align>center</align>
+		<label>#myfilms.user.mastertitle.value</label>
+		<font>font16</font>
+		<visible>[facadeview.filmstrip | facadeview.coverflow] + Control.IsVisible(50) + !Control.HasThumb(987654) + !Control.HasThumb(987656)</visible>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+		<animation effect="fade" time="450" reversible="false">visible</animation>
+	</control>
+	
+	<control Style="LatestLabel">
+		<animation effect="fade" start="0" end="100" time="300" delay="350">WindowOpen</animation>
+		<animation effect="fade" start="100" end="0" time="0" delay="0">WindowClose</animation>
+		<animation effect="fade" start="0" end="100" time="300" delay="250" reversible="false">visible</animation>
+		<description>Year / Runtime / Genre</description>
+		<type>fadelabel</type>
+		<label>#myfilms.db.year.value - #myfilms.db.length.value #Avallanche.Minutes - #myfilms.db.category.value</label>
+		<id>0</id>
+		<posX>0</posX>
+		<posY>995</posY>
+		<width>1920</width>
+		<align>center</align>
+		<font>font12</font>
+		<visible>facadeview.filmstrip | facadeview.coverflow+Control.IsVisible(50)+!Control.HasFocus(80)</visible>
+	</control>
+	
+	<control>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+		<animation effect="fade" time="450" reversible="false">visible</animation>
+		<type>imagelist</type>
+		<id>101</id>
+		<posX>895</posX>
+		<posY>1020</posY>
+		<width>185</width>
+		<height>29</height>
+		<textureWidth>32</textureWidth>
+		<textureHeight>27</textureHeight>
+		<subitems>
+		<subitem>starblue.png</subitem>
+		<subitem>starwhite.png</subitem>
+		</subitems>
+		<orientation>horizontal</orientation>
+		<align>left</align>
+		<imagesToDraw>5</imagesToDraw>
+		<percentage>#myfilms.db.rating.value</percentage>
+		<visible>facadeview.filmstrip | facadeview.coverflow+Control.IsVisible(50)</visible>
+	</control>
+
+	
+	<!-- ClearArt -->
+
+      		<control>
+        		<description>Clear Logo</description>        
+        		<type>image</type>
+        		<id>987654</id>
+        		<posX>820</posX>
+        		<posY>860</posY>
+        		<width>280</width>
+				<align>center</align>
+        		<keepaspectratio>yes</keepaspectratio>
+        		<texture>..\..\..\Thumbs\ClearLogo\Movies\#(string.trim(#myfilms.db.imdb_id.value)).png</texture> 
+        		<visible>[facadeview.coverflow | facadeview.filmstrip] + Control.IsVisible(50)</visible> 
+        		<animation effect="fade" time="250">WindowOpen</animation>
+				<animation effect="fade" time="250">WindowClose</animation>
+				<animation effect="fade" time="450" reversible="false">visible</animation>
+     		</control>
+	 	<control>
+        		<description>Clear Logo</description>        
+        		<type>image</type>
+        		<id>987655</id>
+        		<posX>70</posX>
+				<posY>930</posY>
+				<width>280</width>
+				<align>center</align>
+        		<keepaspectratio>yes</keepaspectratio>
+        		<texture>..\..\..\Thumbs\ClearLogo\Movies\#(string.trim(#myfilms.db.imdb_id.value)).png</texture> 
+        		<visible>[facadeview.list | facadeview.album | facadeview.smallicons | facadeview.largeicons] + Control.IsVisible(50)+!player.hasvideo+!player.hasaudio</visible>
+        		<animation effect="fade" time="250">WindowOpen</animation>
+				<animation effect="fade" time="250">WindowClose</animation>
+				<animation effect="fade" time="450" reversible="false">visible</animation>
+     		</control>
+
+	
+</controls>
+</window>

@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+  <id>9004</id>
+  <defaultcontrol>20</defaultcontrol>
+  <allowoverlay>no</allowoverlay>
+  <define>#header.label:109004</define>
+  <define>#header.hover:hover_settings.png</define>
+  <!-- cheat a little, we don't use two of the items in the imported file to blank their labels -->
+  <define>#itemcount:-</define>
+  <define>#selecteditem:-</define>
+  <controls>
+    <import>settings_MiniDisplay_Main_menu.xml</import>
+		
+    <control>
+		<description>buttons</description>
+		<type>group</type>
+		<posX>736</posX>
+		<posY>254</posY>
+		<layout>GridLayout(1, 0, 1, 0, 1)</layout>
+      <control Style="SettingsButtonLarge">
+        <description>Use Equalizer</description>
+        <type>checkbutton</type>
+        <id>20</id>        
+        <label>9132</label>
+        <onup>17</onup>
+      </control>
+      <control Style="SettingsButtonLarge">
+        <description>Equalizer Style</description>
+        <type>checkbutton</type>
+        <id>21</id>        
+        <label>9133</label>
+      </control>
+      <control Style="SettingsButtonLarge">
+        <description>Use Equalizer Smoothing</description>
+        <type>checkbutton</type>
+        <id>22</id>        
+        <label>9134</label>
+      </control>
+      <control Style="SettingsButtonLarge">
+        <description>Delay Start</description>
+        <type>checkbutton</type>
+        <id>23</id>       
+        <label>9135</label>
+      </control>
+      <control Style="SettingsButtonLarge">
+        <description>Delay Time</description>
+        <type>selectbutton</type>
+        <id>24</id>       
+        <label>9136</label>
+      </control>
+      <control Style="SettingsButtonLarge">
+        <description>Show Title</description>
+        <type>checkbutton</type>
+        <id>25</id>        
+        <label>9137</label>
+      </control>
+      <control Style="SettingsButtonLarge">
+        <description>Title Time</description>
+        <type>selectbutton</type>
+        <id>26</id>        
+        <label>9138</label>
+      </control>
+      <control Style="SettingsButtonLarge">
+        <description>Title Frequency</description>
+        <type>selectbutton</type>
+        <id>27</id>        
+        <label>9139</label>
+      </control>
+    </control>
+<import>common.time.xml</import>
+<import>avallanche.version.xml</import>
+  </controls>
+</window>

@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<window>
+  <id>155113</id>
+  <defaultcontrol>2</defaultcontrol>
+  <allowoverlay>no</allowoverlay>
+  <controls>
+<import>settings.menu.xml</import>
+	
+	<control Style="BlueColor">
+		<animation effect="fade" start="0" end="100" time="300" delay="350">WindowOpen</animation>
+		<animation effect="fade" start="100" end="0" time="0" delay="0">WindowClose</animation>
+		<type>label</type>
+		<description>Settings label</description>
+		<id>0</id>
+        	<posX>600</posX>
+        	<posY>875</posY>
+		<width>500</width>
+		<label>#Avallanche.SkinSettings | #Avallanche.SkinSettingsTV</label>
+		<align>left</align>
+		<font>font12</font>
+	</control>
+	
+	<control Style="BlueColor">
+		<type>label</type>
+		<id>1</id>
+		<posX>766</posX>
+		<posY>158</posY>
+		<width>500</width>
+		<label>Television</label>
+		<font>font20</font>
+	</control>
+	
+	<control>
+		<type>label</type>
+		<id>1</id>
+		<posX>766</posX>
+		<posY>269</posY>
+		<width>500</width>
+		<label>TV Mini Guide Rows</label>
+		<font>font14</font>
+	</control>
+	
+      <control Style="SettingsButtonLarge">
+        	<description>TVMiniGuide rows</description>
+        	<type>button</type>
+        	<id>2</id>
+		<posX>736</posX>
+		<posY>324</posY>
+        	<onleft>9991</onleft>
+        	<onright>9991</onright>
+        	<onup>9991</onup>
+        	<ondown>9991</ondown>
+		<animation effect="fade" start="0" end="100" time="300" delay="350">WindowOpen</animation>
+		<animation effect="fade" start="100" end="0" time="0" delay="0">WindowClose</animation>
+      </control>
+      
+      
+<import>common.time.xml</import>
+<import>avallanche.version.xml</import>
+  </controls>
+</window>

@@ -1,0 +1,583 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+	<id>28</id>
+	<defaultcontrol>50</defaultcontrol>
+	<allowoverlay>yes</allowoverlay>
+	<define>#header.label:#selecteditem</define>
+ 	<define>#useSelectedFanart:Yes</define>
+<controls>
+
+	
+	
+
+	<!--            :: DUMMY ::            -->
+    <control>
+      <description>Selected item Label</description>
+      <type>label</type>
+      <id>7773</id>
+      <posX>-2000</posX>
+      <posY>100</posY>
+      <label>#title</label>
+      <visible>control.hastext(7773)</visible>
+    </control>
+    <control>
+      <description>dummy poster control</description>
+      <type>label</type>
+      <id>1</id>
+      <posX>-2000</posX>
+      <posY>-2000</posY>
+      <label>#Avallanche.EnablePosterHide</label>
+    </control>
+    
+
+    <import>common.fanart.selected_full.xml</import>
+    <import>myvideo.background.default.xml</import>
+    <import>common.facade.video.xml</import>
+
+    <!--            :: HEADER ::            -->
+    <control Style="HeaderLabels">
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <type>label</type>
+      <id>1</id>
+      <posX>185</posX>
+      <posY>38</posY>
+      <width>500</width>
+      <label>Playlist</label>
+      <font>font22</font>
+      <visible>facadeview.smallicons | facadeview.largeicons | facadeview.playlist</visible>
+    </control>
+
+	
+
+<!--            :: LIST / THUMBVIEW ::            -->
+	
+	<control Style="smallTitle">
+		<description>Selected item Label</description>
+		<type>fadelabel</type>
+		<id>1</id>
+		<posX>684</posX>
+		<posY>810</posY>
+		<label>#selecteditem</label>
+		<visible>facadeview.smallicons | facadeview.largeicons | facadeview.playlist</visible>
+    		<animation effect="fade" start="0" end="100" time="300" delay="350">WindowOpen</animation>
+    		<animation effect="fade" start="100" end="0" time="0" delay="0">WindowClose</animation>
+    		<animation effect="fade" start="0" end="100" time="300" delay="350" reversible="false">visible</animation>
+	</control>
+	
+
+    
+	<!--            :: INFO LABELS ::            -->
+    
+	
+	<control Style="InfoLabel">
+		<description>Release Date Label</description>
+		<type>label</type>
+		<id>0</id>
+		<posX>684</posX>
+		<posY>872</posY>
+		<label>Release date</label>
+		<visible>facadeview.smallicons | facadeview.largeicons | facadeview.playlist</visible>
+    	<animation effect="fade" start="0" end="100" time="300" delay="350">WindowOpen</animation>
+    	<animation effect="fade" start="100" end="0" time="0" delay="0">WindowClose</animation>
+    	<animation effect="fade" start="0" end="100" time="300" delay="350" reversible="false">visible</animation>
+	</control>
+
+	<control Style="InfoValueSmall">
+		<description>Release Date Value</description>
+		<type>label</type>
+		<id>0</id>
+		<posX>882</posX>
+		<posY>872</posY>
+		<label>#(iif(neq(#year,'1900'),#year,'N/A'))</label>
+		<visible>facadeview.smallicons | facadeview.largeicons | facadeview.playlist</visible>
+	    <animation effect="fade" start="0" end="100" time="300" delay="350">WindowOpen</animation>
+    	<animation effect="fade" start="100" end="0" time="0" delay="0">WindowClose</animation>
+    	<animation effect="fade" start="0" end="100" time="300" delay="350" reversible="false">visible</animation>
+    </control>
+
+	<control Style="InfoLabel">
+		<description>Runtime Label</description>
+		<type>label</type>
+		<id>0</id>
+		<posX>684</posX>
+		<posY>912</posY>
+		<label>Runtime</label>
+		<visible>facadeview.smallicons | facadeview.largeicons | facadeview.playlist</visible>
+	    <animation effect="fade" start="0" end="100" time="300" delay="350">WindowOpen</animation>
+    	<animation effect="fade" start="100" end="0" time="0" delay="0">WindowClose</animation>
+    	<animation effect="fade" start="0" end="100" time="300" delay="350" reversible="false">visible</animation>
+    </control>
+	
+	<control Style="InfoValueSmall">
+		<description>Runtime Value</description>
+		<type>label</type>
+		<id>0</id>
+		<posX>882</posX>
+		<posY>912</posY>
+		<width>270</width>
+		<label>#(iif(neq(#runtime,'0'),'#runtime min','N/A'))</label>
+		<visible>facadeview.smallicons | facadeview.largeicons | facadeview.playlist</visible>
+	    <animation effect="fade" start="0" end="100" time="300" delay="350">WindowOpen</animation>
+    	<animation effect="fade" start="100" end="0" time="0" delay="0">WindowClose</animation>
+    	<animation effect="fade" start="0" end="100" time="300" delay="350" reversible="false">visible</animation>
+    </control>
+	
+	<control Style="InfoLabel">
+		<description>Genre Label</description>
+		<type>label</type>
+		<id>0</id>
+		<posX>684</posX>
+		<posY>952</posY>
+		<label>135</label>
+		<visible>facadeview.smallicons | facadeview.largeicons | facadeview.playlist</visible>
+	    <animation effect="fade" start="0" end="100" time="300" delay="350">WindowOpen</animation>
+    	<animation effect="fade" start="100" end="0" time="0" delay="0">WindowClose</animation>
+    	<animation effect="fade" start="0" end="100" time="300" delay="350" reversible="false">visible</animation>
+    </control>
+	
+	<control Style="InfoValueSmall">
+		<description>Genre Value</description>
+		<type>fadelabel</type>
+		<id>0</id>
+		<posX>882</posX>
+		<posY>952</posY>
+		<label>#(iif(neq(#genre,''),#genre,'N/A'))</label>
+		<visible>facadeview.smallicons | facadeview.largeicons | facadeview.playlist</visible>
+	    <animation effect="fade" start="0" end="100" time="300" delay="350">WindowOpen</animation>
+    	<animation effect="fade" start="100" end="0" time="0" delay="0">WindowClose</animation>
+    	<animation effect="fade" start="0" end="100" time="300" delay="350" reversible="false">visible</animation>
+    </control>
+	
+	<control Style="InfoLabel">
+		<description>Director Label</description>
+		<type>label</type>
+		<id>0</id>
+		<posX>684</posX>
+		<posY>990</posY>
+		<label>#(string.rtrim(L(199),':'))</label>
+		<visible>facadeview.smallicons | facadeview.largeicons | facadeview.playlist</visible>
+	    <animation effect="fade" start="0" end="100" time="300" delay="350">WindowOpen</animation>
+    	<animation effect="fade" start="100" end="0" time="0" delay="0">WindowClose</animation>
+    	<animation effect="fade" start="0" end="100" time="300" delay="350" reversible="false">visible</animation>
+    </control>
+	
+	<control Style="InfoValueSmall">
+		<description>Director Value</description>
+		<type>fadelabel</type>
+		<id>0</id>
+		<posX>882</posX>
+		<posY>990</posY>
+		<label>#(iif(neq(#director,''),#director,'N/A'))</label>
+		<visible>facadeview.smallicons | facadeview.largeicons | facadeview.playlist</visible>
+	    <animation effect="fade" start="0" end="100" time="300" delay="350">WindowOpen</animation>
+    	<animation effect="fade" start="100" end="0" time="0" delay="0">WindowClose</animation>
+    	<animation effect="fade" start="0" end="100" time="300" delay="350" reversible="false">visible</animation>
+    </control>
+	
+	<control>
+		<description>Summary (list)</description>
+		<type>textboxscrollup</type>
+		<id>1025</id>
+		<posX>1175</posX>
+		<posY>872</posY>
+		<width>725</width>
+		<height>160</height>
+		<label>#plot</label>
+		<seperator>---------------------------------------------------------------------------------------------------------</seperator>
+		<onleft>1026</onleft>
+		<onright>1026</onright>
+		<onup>1026</onup>
+		<ondown>1026</ondown>
+		<visible>facadeview.smallicons | facadeview.largeicons | facadeview.playlist</visible>
+		<animation effect="fade" start="0" end="100" time="300" delay="350">WindowOpen</animation>
+		<animation effect="fade" start="100" end="0" time="0" delay="0">WindowClose</animation>
+		<animation effect="fade" start="0" end="100" time="300" delay="350" reversible="false">visible</animation>
+	</control>
+    
+	<control>
+		<type>imagelist</type>
+		<id>101</id>
+		<posX>710</posX>
+		<posY>726</posY>
+		<width>185</width>
+		<height>29</height>
+		<textureWidth>32</textureWidth>
+		<textureHeight>27</textureHeight>
+		<subitems>
+		<subitem>starblue.png</subitem>
+		<subitem>starwhite.png</subitem>
+		</subitems>
+		<orientation>horizontal</orientation>
+		<align>left</align>
+		<imagesToDraw>5</imagesToDraw>
+		<percentage>#rating</percentage>
+		<visible>facadeview.smallicons | facadeview.largeicons | facadeview.playlist</visible>
+		<animation effect="fade" start="0" end="100" time="300" delay="350">WindowOpen</animation>
+		<animation effect="fade" start="100" end="0" time="0" delay="0">WindowClose</animation>
+		<animation effect="fade" start="0" end="100" time="300" delay="350" reversible="false">visible</animation>
+	</control>
+	
+	<import>common.time.xml</import>
+
+
+<!--            :: Hidden Menu ::            -->
+
+	<control>
+		<id>1</id>
+		<type>image</type>
+		<posX>0</posX>
+		<posY>440</posY>
+		<width>64</width>
+		<height>199</height>
+		<texture>hiddenmenu_tab.png</texture>
+		<visible>[facadeview.smallicons | facadeview.largeicons | facadeview.playlist] + Control.HasFocus(50)</visible>
+		<animation effect="slide" start="-60,0" end="0,0" tween="quadratic" easing="in" time="250" delay="400">WindowOpen</animation>
+		<animation effect="slide" start="0,0" end="-60,0" tween="quadratic" easing="in" time="250" delay="100">WindowClose</animation>
+	</control>
+	
+	
+	<control>
+		<type>actiongroup</type>
+		<description>action menu</description>
+		<defaultcontrol>2</defaultcontrol>
+		<onexit>50</onexit>
+		<buttonX>0</buttonX>
+		<buttonY>0</buttonY>
+		<buttonwidth>521</buttonwidth>
+		<buttonheight>1080</buttonheight>
+		<dimColor>00ffffff</dimColor>
+		
+		<control>
+			<type>image</type>
+			<id>0</id>
+			<width>1920</width>
+			<height>1080</height>
+			<texture>semi_trans_back_hidden_menu.png</texture>
+			<visible>!Control.HasFocus(50)</visible>
+			<animation effect="fade" time="450">visible</animation>
+			<animation effect="fade" time="400">hidden</animation>
+		</control>
+		
+		
+		<control>
+			<type>image</type>
+			<id>0</id>
+			<posX>0</posX>
+			<posY>15</posY>
+			<width>631</width>
+			<height>1044</height>
+			<texture>menu_bg.png</texture>
+			<visible>!Control.HasFocus(50)</visible>
+			<animation effect="fade" start="100" end="0" time="0">WindowClose</animation>		
+			<animation effect="slide" start="-250,0" end="0,0" time="250" acceleration="-1.4" reversible="false">visible</animation>
+			<animation effect="slide" start="0,0" end="-250,0" time="200" acceleration="1.4" reversible="false">hidden</animation>
+		</control>
+		
+		<control Style="HiddenMenuMenu">
+			<description>Heading text label</description>
+			<type>label</type>
+			<id>1</id>
+			<posX>128</posX>
+			<posY>90</posY>	
+			<label>924</label>
+		</control>
+		
+			<control>
+				<type>group</type>
+				<description>group element</description>
+				<visible>!Control.HasFocus(50)</visible>				
+				<animation effect="fade" start="100" end="0" time="0">WindowClose</animation>		
+				<animation effect="slide" start="-250,0" end="0,0" time="250" acceleration="-1.4" reversible="false">visible</animation>
+				<animation effect="slide" start="0,0" end="-250,0" time="200" acceleration="1.4" reversible="false">hidden</animation>
+				<animation effect="fade" start="100" end="0" time="0">hidden</animation>		
+				<posX>69</posX>
+				<posY>155</posY>
+				<layout>StackLayout(0, Vertical, true)</layout>	
+
+				<control Style="HiddenMenuItems">
+					<description>View-As button</description>
+					<type>menubutton</type>
+					<id>2</id>
+					<label></label>	
+					<mode>dialoglist</mode>				
+					<dialogTitle>792</dialogTitle> 					
+					<valueTextInButton>yes</valueTextInButton>
+					<valuePrefixText>95</valuePrefixText>
+					<onright>50</onright>
+					<onup>17</onup>
+					<ondown>20</ondown>
+					<textureFocus>hiddenmenu_item_selected.png</textureFocus>
+					<textureNoFocus>-</textureNoFocus>
+					<width>497</width>
+					<height>64</height>
+					<textXOff>58</textXOff>
+					<textYOff>14</textYOff>
+				</control>
+
+				<control Style="HiddenMenuItems">
+					<description>Shuffle button</description>
+					<type>button</type>
+					<id>20</id>
+					<label>191</label>
+					<onright>50</onright>
+					<onup>2</onup>
+					<ondown>30</ondown>
+					<textureFocus>hiddenmenu_item_selected.png</textureFocus>
+					<textureNoFocus>-</textureNoFocus>
+					<width>497</width>
+					<height>64</height>
+					<textXOff>58</textXOff>
+					<textYOff>14</textYOff>
+				</control>
+
+				<control Style="HiddenMenuItems">
+					<description>Repeat on/off button</description>
+					<type>checkbutton</type>
+					<id>30</id>
+					<label>486</label>
+					<onright>50</onright>
+					<onup>20</onup>
+					<ondown>21</ondown>
+					<width>279</width>
+					<textureFocus>hiddenmenu_item_selected.png</textureFocus>
+					<textureNoFocus>-</textureNoFocus>
+					<width>497</width>
+					<height>64</height>
+					<textXOff>58</textXOff>
+					<textYOff>14</textYOff>
+				</control>
+
+				<control Style="HiddenMenuItems">
+					<description>Save button</description>
+					<type>button</type>
+					<id>21</id>
+					<label>190</label>
+					<onright>50</onright>
+					<onup>30</onup>
+					<ondown>9</ondown>
+					<textureFocus>hiddenmenu_item_selected.png</textureFocus>
+					<textureNoFocus>-</textureNoFocus>
+					<width>497</width>
+					<height>64</height>
+					<textXOff>58</textXOff>
+					<textYOff>14</textYOff>
+				</control>
+				
+				<control Style="HiddenMenuItems">
+					<description>My Playlists</description>
+					<type>button</type>
+					<id>9</id>
+					<label>983</label>
+					<onright>50</onright>
+					<ondown>22</ondown>
+					<onup>21</onup>
+					<textureFocus>hiddenmenu_item_selected.png</textureFocus>
+					<textureNoFocus>-</textureNoFocus>
+					<width>497</width>
+					<height>64</height>
+					<textXOff>58</textXOff>
+					<textYOff>14</textYOff>
+				</control>
+
+				<control Style="HiddenMenuItems">
+					<description>Clear button</description>
+					<type>button</type>
+					<id>22</id>
+					<label>192</label>
+					<onright>50</onright>
+					<onup>9</onup>
+					<ondown>23</ondown>
+					<textureFocus>hiddenmenu_item_selected.png</textureFocus>
+					<textureNoFocus>-</textureNoFocus>
+					<width>497</width>
+					<height>64</height>
+					<textXOff>58</textXOff>
+					<textYOff>14</textYOff>
+				</control>
+
+				<control Style="HiddenMenuItems">
+					<description>Play button</description>
+					<type>button</type>
+					<id>23</id>
+					<label>208</label>
+					<onright>50</onright>
+					<onup>22</onup>
+					<ondown>24</ondown>
+					<textureFocus>hiddenmenu_item_selected.png</textureFocus>
+					<textureNoFocus>-</textureNoFocus>
+					<width>497</width>
+					<height>64</height>
+					<textXOff>58</textXOff>
+					<textYOff>14</textYOff>
+				</control>
+
+				<control Style="HiddenMenuItems">
+					<description>Next button</description>
+					<type>button</type>
+					<id>24</id>
+					<label>209</label>
+					<onright>50</onright>
+					<onup>23</onup>
+					<ondown>25</ondown>
+					<textureFocus>hiddenmenu_item_selected.png</textureFocus>
+					<textureNoFocus>-</textureNoFocus>
+					<width>497</width>
+					<height>64</height>
+					<textXOff>58</textXOff>
+					<textYOff>14</textYOff>
+				</control>
+
+				<control Style="HiddenMenuItems">
+					<description>Previous button</description>
+					<type>button</type>
+					<id>25</id>
+					<label>210</label>
+					<onright>50</onright>
+					<onup>24</onup>
+					<ondown>2</ondown>
+					<textureFocus>hiddenmenu_item_selected.png</textureFocus>
+					<textureNoFocus>-</textureNoFocus>
+					<width>497</width>
+					<height>64</height>
+					<textXOff>58</textXOff>
+					<textYOff>14</textYOff>
+				</control>
+
+			
+			
+		</control>
+		
+	</control>
+
+ 		
+		<control>
+			<description>background listview poster enabled</description>
+			<type>image</type>
+			<id>1</id>
+			<posX>2</posX>
+			<posY>120</posY>
+			<width>1200</width>
+			<height>590</height>
+			<texture>viewport_poster_short.png</texture>
+			<visible>facadeview.playlist</visible>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>			
+			<animation effect="fade" time="350" delay="250" reversible="false">visible</animation>
+			<animation effect="fade" time="150" reversible="false">hidden</animation>	
+		</control>
+	
+	<control>
+                        <description>Rotating blank disc</description>
+                        <type>image</type>
+                        <id>0</id>
+                        <posX>776</posX>
+                        <posY>226</posY>
+                        <width>378</width>
+                        <height>378</height>
+                        <texture>..\..\..\thumbs\CDArt\Movies\cd.png</texture>
+                        <keepaspectratio>yes</keepaspectratio>
+                        <visible>facadeview.playlist</visible>
+                        <animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+                        <animation effect="rotate" delay="0" end="-360" centre="475,258" time="8000" loop="true" condition="true">Conditional</animation> 
+                        <animation effect="fade" time="350" delay="520" reversible="false">visible</animation>
+               </control>
+
+		
+                <control>
+                        <description>Rotating Movie disc</description>
+                        <type>image</type>
+                        <id>0</id>
+                        <posX>780</posX>
+                        <posY>229</posY>
+                        <width>370</width>
+                        <height>370</height>
+                        <texture mask="cd_mask.png">..\..\..\Thumbs\CDArt\Movies\#(string.trim(#imdbnumber)).png</texture>
+                        <keepaspectratio>yes</keepaspectratio>
+                        <visible>facadeview.playlist</visible>
+                        <animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+                        <animation effect="rotate" delay="0" end="-360" centre="475,258" time="8000" loop="true" condition="true">Conditional</animation> 
+                        <animation effect="fade" time="350" delay="520" reversible="false">visible</animation>
+			                     
+			
+                </control>
+
+		<control>
+			<description>Default Cover Art</description>
+			<type>image</type>
+			<id>0</id>
+			<posX>615</posX>
+			<posY>169</posY>
+			<width>343</width>
+			<height>478</height>			
+			<texture mask="poster_mask.png">defaultVideoBig.png</texture>			
+			<visible>facadeview.playlist + !Control.HasThumb(60)</visible>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>			
+			<animation effect="fade" time="350" delay="250" reversible="false">visible</animation>
+			<animation effect="fade" time="150" reversible="false">hidden</animation>				
+		</control>
+
+		<control>
+			<description>Cover Art</description>
+			<type>image</type>
+			<id>60</id>
+			<posX>615</posX>
+			<posY>169</posY>
+			<width>343</width>
+			<height>478</height>			
+			<texture mask="poster_mask.png">#selectedthumb</texture>			
+			<visible>facadeview.playlist</visible>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>			
+			<animation effect="fade" time="350" delay="250" reversible="false">visible</animation>
+			<animation effect="fade" time="150" reversible="false">hidden</animation>
+		</control>
+
+		<control>
+        		<description>New Overlay</description>
+        		<type>image</type>
+        		<id>0</id>
+       			<posX>835</posX>
+			<posY>171</posY>
+			<width>122</width>
+			<height>122</height>
+			<texture>NewOverlayUnwatched.png</texture>
+        		<visible>facadeview.playlist + string.equals(#iswatched,no) + Control.HasThumb(60)</visible>
+			<animation effect="fade" start="0" end="100" time="300" delay="350">WindowOpen</animation>
+			<animation effect="fade" start="100" end="0" time="0" delay="0">WindowClose</animation>
+			<animation effect="fade" start="0" end="100" time="350" delay="1000" reversible="false">visible</animation>
+			<animation effect="fade" start="100" end="0" time="0" delay="0">hidden</animation>
+    		</control>
+
+		<control>
+			<description>Cover Art Frame</description>
+			<type>image</type>
+			<id>0</id>
+			<posX>573</posX>
+			<posY>164</posY>
+			<width>390</width>
+			<height>490</height>
+			<texture mask="poster_mask.png">video_filmstrip_frame.png</texture>
+			<visible>facadeview.playlist</visible>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>			
+			<animation effect="fade" time="350" delay="250" reversible="false">visible</animation>
+			<animation effect="fade" time="150" reversible="false">hidden</animation>
+		</control>
+
+		
+
+		
+	
+	
+	
+	
+	
+
+
+	
+</controls>
+</window>

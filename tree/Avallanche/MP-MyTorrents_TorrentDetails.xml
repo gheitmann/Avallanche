@@ -1,0 +1,197 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<window>
+  <defaultcontrol>502</defaultcontrol>
+  <controls>
+    
+    <control Style="smallTitle">
+      <description>Selected item Label</description>
+      <type>fadelabel</type>
+      <id>1</id>
+      <posX>684</posX>
+      <posY>810</posY>
+      <width>1500</width>
+      <label>#MyTorrents.Details.Name</label>      
+      <visible>string.equals(#MyTorrents.TorrentDetails.Visible,yes)</visible>
+      <animation effect="fade" time="250" delay="400">Visible</animation>
+      <animation effect="fade" time="250">Hidden</animation>
+    </control>
+    <control Style="InfoLabel">
+      <description>text label</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>684</posX>
+    	<posY>952</posY>
+      <label>ETA: </label>      
+      <visible>string.equals(#MyTorrents.TorrentDetails.Visible,yes)</visible>
+      <animation effect="fade" time="250" delay="400">Visible</animation>
+      <animation effect="fade" time="250">Hidden</animation>
+    </control>
+    <control Style="InfoValueSmall">
+      <description>text Value</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>900</posX>
+    	<posY>952</posY>
+      <label>#MyTorrents.Details.ETA</label>      
+      <visible>string.equals(#MyTorrents.TorrentDetails.Visible,yes)</visible>
+      <animation effect="fade" time="250" delay="400">Visible</animation>
+      <animation effect="fade" time="250">Hidden</animation>
+    </control>
+    <control Style="InfoLabel">
+      <description>text label</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>684</posX>
+    	<posY>990</posY>
+      <label>Downloading: </label>      
+      <visible>string.equals(#MyTorrents.TorrentDetails.Visible,yes)</visible>
+      <animation effect="fade" time="250" delay="400">Visible</animation>
+      <animation effect="fade" time="250">Hidden</animation>
+    </control>
+    <control Style="InfoValueSmall">
+      <description>text Value</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>900</posX>
+    	<posY>990</posY>
+      <label>#MyTorrents.Details.DownloadSpeed</label>      
+      <visible>string.equals(#MyTorrents.TorrentDetails.Visible,yes)</visible>
+      <animation effect="fade" time="250" delay="400">Visible</animation>
+      <animation effect="fade" time="250">Hidden</animation>
+    </control>
+    <control Style="InfoLabel">
+      <description>text label</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>684</posX>
+    	<posY>912</posY>
+      <label>Uploading: </label>      
+      <visible>string.equals(#MyTorrents.TorrentDetails.Visible,yes)</visible>
+      <animation effect="fade" time="250" delay="400">Visible</animation>
+      <animation effect="fade" time="250">Hidden</animation>
+    </control>
+    <control Style="InfoValueSmall">
+      <description>text Value</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>900</posX>
+      <posY>912</posY>
+      <label>#MyTorrents.Details.UploadSpeed</label>      
+      <visible>string.equals(#MyTorrents.TorrentDetails.Visible,yes)</visible>
+      <animation effect="fade" time="250" delay="400">Visible</animation>
+      <animation effect="fade" time="250">Hidden</animation>
+    </control>
+    <control Style="InfoLabel">
+      <description>text label</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>684</posX>
+        <posY>872</posY>
+      <label>Size: </label>      
+      <visible>string.equals(#MyTorrents.TorrentDetails.Visible,yes)</visible>
+      <animation effect="fade" time="250" delay="400">Visible</animation>
+      <animation effect="fade" time="250">Hidden</animation>
+    </control>
+    <control Style="InfoValueSmall">
+      <description>text Value</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>900</posX>
+        <posY>872</posY>
+      <label>#MyTorrents.Details.Size</label>      
+      <visible>string.equals(#MyTorrents.TorrentDetails.Visible,yes)</visible>
+      <animation effect="fade" time="250" delay="400">Visible</animation>
+      <animation effect="fade" time="250">Hidden</animation>
+    </control>
+    <control Style="InfoLabel">
+      <description>text label</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>1184</posX>
+    	<posY>952</posY>
+      <label>Peers: </label>      
+      <visible>string.equals(#MyTorrents.TorrentDetails.Visible,yes)</visible>
+      <animation effect="fade" time="250" delay="400">Visible</animation>
+      <animation effect="fade" time="250">Hidden</animation>
+    </control>
+    <control Style="InfoValueSmall">
+      <description>text Value</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>1400</posX>
+    	<posY>952</posY>
+      <label>#MyTorrents.Details.Peers</label>      
+      <visible>string.equals(#MyTorrents.TorrentDetails.Visible,yes)</visible>
+      <animation effect="fade" time="250" delay="400">Visible</animation>
+      <animation effect="fade" time="250">Hidden</animation>
+    </control>
+    <control Style="InfoLabel">
+      <description>text label</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>1184</posX>
+        <posY>872</posY>
+      <label>Seeds: </label>      
+      <visible>string.equals(#MyTorrents.TorrentDetails.Visible,yes)</visible>
+      <animation effect="fade" time="250" delay="400">Visible</animation>
+      <animation effect="fade" time="250">Hidden</animation>
+    </control>
+    <control Style="InfoValueSmall">
+      <description>text Value</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>1400</posX>
+        <posY>872</posY>
+      <label>#MyTorrents.Details.Seeds</label>      
+      <visible>string.equals(#MyTorrents.TorrentDetails.Visible,yes)</visible>
+      <animation effect="fade" time="250" delay="400">Visible</animation>
+      <animation effect="fade" time="250">Hidden</animation>
+    </control>
+    <control Style="InfoLabel">
+      <description>text label</description>
+      <type>label</type>
+      <id>0</id>
+     <posX>1184</posX>
+    	<posY>912</posY>
+      <label>Progress: </label>      
+      <visible>string.equals(#MyTorrents.TorrentDetails.Visible,yes)</visible>
+      <animation effect="fade" time="250" delay="400">Visible</animation>
+      <animation effect="fade" time="250">Hidden</animation>
+    </control>
+    <control Style="InfoValueSmall">
+      <description>text Value</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>1400</posX>
+    	<posY>912</posY>
+      <label>#MyTorrents.Details.Progress%</label>      
+      <visible>string.equals(#MyTorrents.TorrentDetails.Visible,yes)</visible>
+      <animation effect="fade" time="250" delay="400">Visible</animation>
+      <animation effect="fade" time="250">Hidden</animation>
+    </control>
+    <control>
+      <type>listcontrol</type>
+      <id>502</id>
+      <scrollOffset>1</scrollOffset>
+      <posX>677</posX>
+      <posY>160</posY>
+      <height>800</height>
+      <width>1250</width>
+      <textXOff>50</textXOff>
+      <textXOff2>1160</textXOff2>
+      <dimColor>ffffffff</dimColor>
+      <textureFocus>listcontrol_item_selected_small.png</textureFocus>
+      <textureNoFocus>-</textureNoFocus>
+      <spinPosX>1828</spinPosX>
+      <spinPosY>1000</spinPosY>
+      <onup>502</onup>
+      <ondown>502</ondown>
+      <onleft>502</onleft>
+      <onright>502</onright>
+      <visible>string.equals(#MyTorrents.TorrentDetails.Visible,yes)</visible>
+      <animation effect="fade" time="250" delay="400">Visible</animation>
+      <animation effect="fade" time="250">Hidden</animation>
+    </control>
+  </controls>
+</window>
+<!--Checksum:3d9a32f18bd014dda9002d40c3d11090-->

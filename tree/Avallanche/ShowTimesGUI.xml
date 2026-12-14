@@ -1,0 +1,417 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<window>
+	<id>7111992</id>
+	<defaultcontrol>2</defaultcontrol>
+	<allowoverlay>no</allowoverlay>
+	
+
+	<controls>
+
+	
+
+
+
+		<control>
+			<description>Default Background</description>
+			<type>image</type>
+			<id>1</id>
+		    <posX>0</posX>
+		    <posY>0</posY>
+		    <width>1920</width>
+		    <height>1080</height>
+			<texture>background.png</texture>
+			<shouldCache>true</shouldCache>
+		</control>
+		<control>
+			<description>Default Background</description>
+			<type>image</type>
+			<id>1</id>
+			<posY>0</posY>
+			<posX>0</posX>
+			<width>1920</width>
+			<height>1080</height>
+			<texture>BasicHomeBG\movies_default.jpg</texture>
+			<visible>!Control.IsVisible(24)</visible>
+			<shouldCache>true</shouldCache>
+		</control>
+		<control>
+			<description>Default Background</description>
+			<type>image</type>
+			<id>1</id>
+		    <posX>0</posX>
+		    <posY>0</posY>
+		    <width>1920</width>
+		    <height>1080</height>
+			<texture>BasicHomeBG\movies_default.jpg</texture>
+			<visible>Control.IsVisible(24)</visible>
+			<shouldCache>true</shouldCache>
+		</control>
+		<control>
+			<description>Fan Art</description>
+			<type>image</type>
+			<id>1</id>
+			<posY>0</posY>
+			<posX>0</posX>
+			<width>1920</width>
+			<height>1080</height>
+			<texture>#st_backdrop</texture>
+			<visible>!Control.IsVisible(24)</visible>
+		</control>
+		<control>
+			<description>Fan Art</description>
+			<type>image</type>
+			<id>1</id>
+		    <posX>0</posX>
+		    <posY>0</posY>
+		    <width>1920</width>
+		    <height>1080</height>
+			<texture>#st_backdrop</texture>
+			<visible>Control.IsVisible(24)</visible>
+		</control>
+	<control>
+            <id>0</id>
+            <description>logo</description>
+            <type>image</type>
+            <posX>20</posX>
+            <posY>18</posY>
+            <texture>logo.png</texture>
+	    <visible>!Control.IsVisible(24)</visible>
+	 </control>		
+        <control>
+            <id>0</id>
+            <description>top seperator</description>
+            <type>image</type>
+            <posX>160</posX>
+            <posY>33</posY>
+            <texture>top_separator.png</texture>
+	    <visible>!Control.IsVisible(24)</visible>			
+        </control>
+
+		<control Style="HeaderLabels">
+		  <animation effect="fade" time="250">WindowOpen</animation>
+		  <animation effect="fade" time="250">WindowClose</animation>
+		  <type>label</type>
+		  <id>1</id>
+		  <posX>185</posX>
+		  <posY>38</posY>
+		  <width>500</width>
+		  <label>ShowTimes</label>
+		  <font>font22</font>
+		  <visible>!Control.IsVisible(24)</visible>
+		</control>
+		<!-- Overlays -->
+	<import>ShowTimesGUI.background.xml</import>
+	
+		<!-- Title Bar Controls -->
+		<control Style="wideTitle">
+			<description>Selected Item</description>
+			<type>label</type>
+			<id>0</id>
+			<posX>714</posX>
+			<posY>810</posY>
+			<label>#selecteditem</label>
+			<animation effect="fade" start="0" end="100" time="300" delay="350">WindowOpen</animation>
+			<animation effect="fade" start="100" end="0" time="0" delay="0">WindowClose</animation>
+			<animation effect="fade" start="0" end="100" time="300" delay="350" reversible="false">visible</animation>
+			<visible>[control.hasfocus(50) | control.hasfocus(2) | control.hasfocus(3) | control.hasfocus(4) | control.hasfocus(5)]+!player.hasmedia+!Control.IsVisible(24)+string.equals(#itemcount)</visible>
+		</control>
+		<control>
+			<type>fadelabel</type>
+			<description>Theater</description>
+			<id>44</id>
+			<posX>586</posX>
+			<posY>820</posY>
+			<width>1800</width>
+			<align>left</align>
+			<label>#st_theater | #st_moviedate @ #st_showtimes</label>
+			<visible>Control.HasText(46) + !Control.hasfocus(50) + !Control.hasfocus(2) + !Control.hasfocus(3) + !Control.hasfocus(4) + !Control.hasfocus(5)</visible>
+			<animation effect="fade" time="250">visiblechange</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+<control>
+			<type>fadelabel</type>
+			<description>Theater</description>
+			<id>44</id>
+			<posX>714</posX>
+			<posY>770</posY>
+			<width>1800</width>
+			<align>left</align>
+			<label>#st_theater  #st_moviedate  #st_showtimes</label>
+			<visible>Control.hasfocus(50)</visible>
+			<animation effect="fade" time="250">visiblechange</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+		
+
+
+
+    	<import>ShowTimesGUI.hiddenmenu.xml</import>
+	<control>
+            <id>0</id>
+            <description>logo</description>
+            <type>image</type>
+            <posX>20</posX>
+            <posY>18</posY>
+            <texture>logo.png</texture>
+	    <visible>!Control.IsVisible(24)</visible>
+	 </control>		
+        <control>
+            <id>0</id>
+            <description>top seperator</description>
+            <type>image</type>
+            <posX>160</posX>
+            <posY>33</posY>
+            <texture>top_separator.png</texture>
+	    <visible>!Control.IsVisible(24)</visible>			
+        </control>
+
+	<control>
+            <id>0</id>
+            <type>label</type>
+            <posX>1644</posX>
+            <posY>37</posY>
+            <width>555</width>
+            <font>font22</font>
+            <label>#time</label>
+	    <align>right</align>
+	    <visible>!Control.IsVisible(24)</visible>	
+        </control>
+        <control>
+            <id>0</id>
+            <type>label</type>
+            <posX>1644</posX>
+            <posY>50</posY>
+            <width>555</width>
+            <font>font16</font>
+	    <textcolor>ff7A7575</textcolor>	
+            <label>/#WorldWeather.TodayTemperature</label>
+	    <align>left</align>
+	    <visible>!Control.IsVisible(24)</visible>	
+        </control>
+        <control>
+            <id>0</id>
+            <type>label</type>
+            <posX>1644</posX>
+            <posY>50</posY>
+            <width>555</width>
+            <font>font16</font>
+	    <textcolor>ff7A7575</textcolor>	
+            <label>/#infoservice.weather.today.temp</label>
+	    <align>left</align>
+	    <visible>!Control.IsVisible(24)</visible>	
+        </control>		
+    	<control>
+			<description>Weather image</description>
+			<type>image</type>
+			<id>0</id>
+			<posX>1752</posX>
+			<posY>10</posY>
+			<height>100</height>
+			<width>100</width>
+			<texture>#WorldWeather.TodayIconImage</texture>
+			<visible>!Control.IsVisible(24)</visible>
+		</control>
+		
+		<control>
+			<description>Weather image</description>
+			<type>image</type>
+			<id>0</id>
+			<posX>1752</posX>
+			<posY>10</posY>
+			<height>100</height>
+			<width>100</width>
+			<texture>Weather/128x128/#infoservice.weather.today.img.small.filenamewithext</texture>
+			<visible>!Control.IsVisible(24)</visible>
+		</control>	
+            <!-- Information in List View Only-->   
+             	
+    	
+    	
+    	<control>
+    		<type>image</type>
+    		<id>0</id>
+    		<posX>764</posX>
+    		<posY>173</posY>
+    		<width>326</width>
+    		<height>488</height>
+    		<texture mask="poster_mask.png">#st_poster</texture>
+    		<visible>facadeview.list+Control.IsVisible(50)+!Control.IsVisible(24)</visible>		
+    	</control>
+
+		<control>
+			<description>Cover Art Frame</description>
+			<type>image</type>
+			<id>0</id>
+			<posX>723</posX>
+			<posY>169</posY>
+			<width>370</width>
+			<height>500</height>
+			<texture mask="poster_mask.png">video_filmstrip_frame.png</texture>
+			<visible>facadeview.list+Control.IsVisible(50)+!Control.IsVisible(24)</visible>			
+		</control>
+		<control>
+			<description>Director Label</description>
+			<type>label</type>
+			<id>0</id>
+			<label>#(L(199))</label>
+			<posX>714</posX>
+			<posY>990</posY>
+			<width>240</width>
+			<align>left</align>
+			<font>font12</font>
+			<visible>[facadeview.list | facadeview.smallicons | facadeview.largeicons | facadeview.filmstrip | facadeview.coverflow]+!Control.IsVisible(24)+string.equals(#itemcount)</visible>
+			<animation effect="fade" time="0">WindowClose</animation>
+		</control>
+		<control>
+			<description>Director Value</description>
+			<type>label</type>
+			<label>#st_director</label>
+			<id>0</id>
+			<posX>1150</posX>
+			<posY>990</posY>
+			<width>260</width>
+			<align>right</align>
+			<font>font12</font>
+			<textcolor>666666</textcolor>
+			<visible>[facadeview.list | facadeview.smallicons | facadeview.largeicons | facadeview.filmstrip | facadeview.coverflow]+!Control.IsVisible(24)+string.equals(#itemcount)</visible>
+			<animation effect="fade" time="0">WindowClose</animation>
+		</control>
+		<control>
+			<description>Genre Label</description>
+			<type>label</type>
+			<label>174</label>
+			<id>0</id>
+			<posX>714</posX>
+			<posY>952</posY>
+			<width>240</width>
+			<align>left</align>
+			<font>font12</font>
+			<visible>[facadeview.list | facadeview.smallicons | facadeview.largeicons | facadeview.filmstrip | facadeview.coverflow]+!Control.IsVisible(24)+string.equals(#itemcount)</visible>
+			<animation effect="fade" time="0">WindowClose</animation>
+		</control>
+		<control>
+			<description>Genre Value</description>
+			<type>fadelabel</type>
+			<label>#st_genre</label>
+			<id>0</id>
+			<posX>1150</posX>
+			<posY>952</posY>
+			<width>260</width>
+			<align>right</align>
+			<font>font12</font>
+			<textcolor>666666</textcolor>
+			<visible>[facadeview.list | facadeview.smallicons | facadeview.largeicons | facadeview.filmstrip | facadeview.coverflow]+!Control.IsVisible(24)+string.equals(#itemcount)</visible>
+			<animation effect="fade" time="0">WindowClose</animation>
+		</control>
+		<control>
+			<description>Year Label</description>
+			<type>label</type>
+			<label>#Avallanche.ReleaseDate:</label>
+			<id>0</id>
+			<posX>714</posX>
+			<posY>872</posY>
+			<width>240</width>
+			<align>left</align>
+			<font>font12</font>
+			<visible>[facadeview.list | facadeview.smallicons | facadeview.largeicons | facadeview.filmstrip | facadeview.coverflow]+!Control.IsVisible(24)+string.equals(#itemcount)</visible>
+			<animation effect="fade" time="0">WindowClose</animation>
+		</control>
+		<control>
+			<description>Year Value</description>
+			<type>label</type>
+			<label>#st_releasedate</label>
+			<id>0</id>
+			<posX>1150</posX>
+			<posY>872</posY>
+			<width>260</width>
+			<align>right</align>
+			<font>font12</font>
+			<textcolor>666666</textcolor>
+			<visible>[facadeview.list | facadeview.smallicons | facadeview.largeicons | facadeview.filmstrip | facadeview.coverflow]+!Control.IsVisible(24)+string.equals(#itemcount)</visible>
+			<animation effect="fade" time="0">WindowClose</animation>
+		</control>
+		<control>
+			<description>Runtime Label</description>
+			<type>label</type>
+			<label>#Avallanche.Runtime:</label>
+			<id>0</id>
+			<posX>714</posX>
+			<posY>912</posY>
+			<width>240</width>
+			<align>left</align>
+			<font>font12</font>
+			<visible>[facadeview.list | facadeview.smallicons | facadeview.largeicons | facadeview.filmstrip | facadeview.coverflow]+!Control.IsVisible(24)+string.equals(#itemcount)</visible>
+			<animation effect="fade" time="0">WindowClose</animation>
+		</control>
+		<control>
+			<description>Runtime Value</description>
+			<type>label</type>
+			<id>0</id>
+			<label>#st_runtime</label>
+			<posX>1150</posX>
+			<posY>912</posY>
+			<width>260</width>
+			<align>right</align>
+			<font>font12</font>
+			<textcolor>666666</textcolor>
+			<visible>[facadeview.list | facadeview.smallicons | facadeview.largeicons | facadeview.filmstrip | facadeview.coverflow]+!Control.IsVisible(24)+string.equals(#itemcount)</visible>
+			<animation effect="fade" time="250">visiblechange</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+		<control>
+			<description>Summary</description>
+			<type>textboxscrollup</type>
+			<id>0</id>
+			<posX>1175</posX>
+			<posY>872</posY>
+			<width>725</width>
+			<height>160</height>
+			<seperator>-----------------------------------------------------------------------------------</seperator>
+			<label>#st_plot</label>
+			<visible>[facadeview.list | facadeview.smallicons | facadeview.largeicons | facadeview.filmstrip | facadeview.coverflow]+!Control.IsVisible(24)+string.equals(#itemcount)</visible>
+			<animation effect="fade" start="100" end="0" time="0" delay="0">WindowClose</animation>
+		</control>
+	<import>ShowTimesGUI.details.xml</import>
+		<!-- Dummy Labels -->
+		<control>
+			<description>showtimes label</description>
+			<type>fadelabel</type>
+			<id>46</id>
+			<posX>2000</posX>
+			<posY>10</posY>
+		</control>
+		<control>
+			<description>theatre label</description>
+			<type>fadelabel</type>
+			<id>47</id>
+			<posX>2000</posX>
+			<posY>10</posY>
+		</control>
+	<control>
+		<animation effect="slide" start="-60,0" end="0,0" tween="quadratic" easing="in" time="250" delay="400">WindowOpen</animation>
+		<animation effect="slide" start="0,0" end="-60,0" tween="quadratic" easing="in" time="250" delay="100">WindowClose</animation>
+		<id>1</id>
+		<type>image</type>
+		<posX>0</posX>
+		<posY>440</posY>
+		<width>64</width>
+		<height>199</height>
+		<texture>hiddenmenu_tab.png</texture>
+		<visible>[facadeview.list | facadeview.smallicons | facadeview.largeicons]+Control.HasFocus(50) + !string.contains(#Avallanche.HiddenMenu, false)</visible>
+	</control>
+	
+	<control>
+		<animation effect="slide" start="0,-60" end="0,0" tween="quadratic" easing="in" time="250" delay="400">WindowOpen</animation>
+		<animation effect="slide" start="0,0" end="0,-60" tween="quadratic" easing="in" time="250" delay="100">WindowClose</animation>
+		<id>1</id>
+		<type>image</type>
+		<posX>858</posX>
+		<posY>0</posY>
+		<texture>hiddenmenu_tab_up.png</texture>
+		<visible>[facadeview.filmstrip | facadeview.coverflow]+Control.HasFocus(50) + !string.contains(#Avallanche.HiddenMenu, false)</visible>
+	</control>
+	<import>common.time.xml</import>	
+	<import>ShowTimesGUI.facade.xml</import>
+	
+	</controls>
+</window>

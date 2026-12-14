@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+	<controls>
+
+	<!-- Videocodec -->
+	<control>
+      <description>Video resolution</description>
+      <type>image</type>
+      <id>0</id>
+	<posX>300</posX>
+	<posY>975</posY>
+    	
+    	<height>38</height>
+      <texture>Logos\resolution\#Play.Current.VideoResolution.png</texture>
+      <keepaspectratio>yes</keepaspectratio>
+      
+    </control>
+		<control>
+    	<description>Video codec</description>
+      <type>image</type>
+      <id>0</id>
+	<posX>370</posX>
+	<posY>975</posY>
+    	
+    	<height>38</height>
+      <texture>Logos\video\#Play.Current.VideoCodec.Texture.png</texture>
+      <keepaspectratio>yes</keepaspectratio>
+      
+    </control>
+    <control>
+      <description>Audio codec</description>
+      <type>image</type>
+      <id>0</id>
+	<posX>450</posX>
+	<posY>975</posY>
+    	
+    	<height>38</height>
+      <texture>Logos\audio\#Play.Current.AudioCodec.Texture.png</texture>
+      <keepaspectratio>yes</keepaspectratio>
+      
+    </control>
+    <control>
+      <description>Audio channels</description>
+      <type>image</type>
+      <id>0</id>
+	<posX>530</posX>
+	<posY>975</posY>
+    	
+    	<height>38</height>
+      <texture>Logos\audio\#Play.Current.AudioChannels.png</texture>
+      <keepaspectratio>yes</keepaspectratio>
+      
+    </control>
+	<!-- Source -->
+	<control>
+		<description>BluRay</description>
+		<type>image</type>
+		<id>0</id>
+		<posX>600</posX>
+		<posY>980</posY>
+		<height>34</height>
+		<keepaspectratio>yes</keepaspectratio>
+		<texture>Logos\source\bluray.png</texture>
+		<visible>[[string.contains(#Play.Current.VideoResolution,720p)|string.contains(#Play.Current.VideoResolution,1080p)]] + !control.hasfocus(995121)</visible>
+	</control>
+	
+	<control>
+		<description>DVD</description>
+		<type>image</type>
+		<id>0</id>
+		<posX>600</posX>
+		<posY>980</posY>
+		<height>34</height>
+		<keepaspectratio>yes</keepaspectratio>
+		<texture>Logos\source\dvd.png</texture>
+		<visible>[[string.contains(#Play.Current.VideoResolution,SD)]] + !control.hasfocus(995121)</visible>
+	</control>
+
+	</controls>
+</window>

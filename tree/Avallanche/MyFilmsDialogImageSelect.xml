@@ -1,0 +1,103 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+  <id>7997</id>
+  <defaultcontrol>3</defaultcontrol>
+  <allowoverlay>control.isvisible(13371337)</allowoverlay>
+  <animation effect="fade" time="250">WindowClose</animation>	
+  <animation effect="fade" time="250">WindowOpen</animation>
+
+  <controls>
+    <control>
+      <description>Overlay to darken background</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>350</posX>
+      <posY>350</posY>
+      <width>1280</width>
+      <height>720</height>
+      <texture>dialog_background.png</texture>
+      <colordiffuse>efffffff</colordiffuse>
+      <animation effect="fade" time="50">WindowClose</animation>
+      <animation effect="fade" time="500">WindowOpen</animation>
+    </control>
+    <control>
+      <description>current active main cover</description>
+      <id>0</id>
+      <type>image</type>
+      <posX>500</posX>
+      <posY>500</posY>
+      <width>250</width>
+      <height>350</height>
+      <visible>true</visible>
+      <keepaspectratio>yes</keepaspectratio>
+      <centered>yes</centered>
+      <zoom>yes</zoom>
+      <texture flipY="true" mask="poster_mask.png" diffuse="Thumb_Mask.png">#myfilms.dialogimageselect.selectedthumb</texture>
+      <animation effect="fade" time="50">WindowClose</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+    </control>
+    
+    <control>
+      <description>Heading text label</description>
+      <type>label</type>
+      <id>4</id>
+      <posX>590</posX>
+      <posY>450</posY>
+      <label>181</label>
+      <align>center</align>
+      <font>font20</font>
+      <width>820</width>
+      <textcolor>ff666666</textcolor>
+      <animation effect="fade" time="500" reversible="false">WindowOpen</animation>
+    </control>
+    
+    <control>
+      <type>image</type>
+      <id>0</id>
+      <posX>590</posX>
+      <posY>470</posY>
+      <width>800</width>
+      <height>4</height>
+      <texture>scrollbar_bg.png</texture>
+      <colordiffuse>77ffffff</colordiffuse>
+      <animation effect="fade" time="500" reversible="false">WindowOpen</animation>
+    </control>
+    <control>
+      <type>group</type>
+      <description>group element</description>
+      <control>
+        <description>options listcontrol</description>
+        <type>listcontrol</type>
+        <id>3</id>
+        <posX>850</posX>
+        <posY>500</posY>
+        <width>600</width>
+        <height>480</height>
+        <onleft>2</onleft>
+        <onright>2</onright>
+        <spinPosX>1500</spinPosX>
+        <spinPosY>930</spinPosY>
+        <textXOff>30</textXOff>
+        <textYOff>32</textYOff>
+        <textXOff2>745</textXOff2>
+        <textYOff2>7</textYOff2>
+        <PinIconXOff>823</PinIconXOff>
+        <PinIconYOff>13</PinIconYOff>
+        <IconXOff>16</IconXOff>
+        <IconYOff>6</IconYOff>
+        <itemWidth>66</itemWidth>
+        <itemHeight>94</itemHeight>
+        <keepaspectratio>yes</keepaspectratio>
+        
+        
+        <textureHeight>110</textureHeight>
+        <font>font14</font>
+        <spaceBetweenItems>0</spaceBetweenItems>
+        <remoteColor>#ColorOffline</remoteColor>
+        <playedColor>#ColorPlayed</playedColor>
+        <downloadColor>ff707070</downloadColor>
+        <animation effect="fade" time="500" reversible="false">WindowOpen</animation>
+      </control>
+    </control>
+  </controls>
+</window>

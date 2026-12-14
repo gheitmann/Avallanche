@@ -1,0 +1,172 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+	<id>9000</id>
+	<defaultcontrol>5</defaultcontrol>
+	<allowoverlay>no</allowoverlay>
+	
+	<controls>
+
+		<control>
+			<description>background image</description>
+			<type>image</type>
+			<id>1</id>
+			<width>1920</width>
+			<height>1080</height>
+			<texture>background.png</texture>
+		</control>
+
+
+		<control>
+			<description>BG</description>
+			<type>image</type>
+			<id>1</id>
+			<width>1920</width>
+			<height>1080</height>
+			<texture>hover_settings.png</texture>
+		</control>
+		
+		
+			<!--            :: Overlays ::            -->	
+			
+		<control>
+			<description>background listview</description>
+			<type>image</type>
+			<id>1</id>
+			<posX>0</posX>
+	    		<posY>0</posY>
+			<width>1920</width>
+			<height>1080</height>
+			<texture>overlay_long.png</texture>
+		</control>
+	
+	<control>
+		<description>viewport list</description>
+		<type>image</type>
+		<id>0</id>
+		<posX>0</posX>
+		<posY>92</posY>
+		<width>1893</width>
+		<height>795</height>
+		<texture>viewport_settings.png</texture>
+	</control>
+	
+	<control>
+		<description>RSS background</description>
+		<type>image</type>
+		<id>0</id>
+		<posX>15</posX>
+		<posY>829</posY>
+		<width>1848</width>
+		<height>96</height>
+		<texture>basichome_rss_bg.png</texture>
+	</control>
+	
+	<control Style="HeaderLabels">
+		<type>label</type>
+		<description>Settings label</description>
+		<id>121</id>
+		<posX>185</posX>
+		<posY>38</posY>
+		<width>500</width>
+		<label>109000</label>
+		<font>font22</font>
+	</control>
+
+	<control>
+		<description>buttons</description>
+		<type>group</type>
+		<posX>130</posX>
+		<posY>156</posY>
+		<width>385</width>
+			<height>64</height>
+		<layout>StackLayout</layout>
+		
+		<control>
+			<description>Plugin is not configured.</description>
+			<type>label</type>
+			<id>3</id>
+			
+			<posX>497</posX>
+			<posY>206</posY>
+			<label>9101</label>
+		</control>
+		<control>
+			<description>Please run configure.exe first!</description>
+			<type>label</type>
+			<id>4</id>
+			
+			<posX>497</posX>
+			<posY>256</posY>
+			<label>9102</label>
+		</control>
+		
+			<control>
+				<description>Keypad Options</description>
+				<type>button</type>
+				<id>5</id>				
+				<label>9103</label>
+				<hyperlink>9005</hyperlink>
+				<onup>17</onup>
+			</control>
+			<control>
+				<description>Display Options</description>
+				<type>button</type>
+				<id>6</id>				
+				<label>9104</label>
+				<hyperlink>9003</hyperlink>
+				<onup>17</onup>
+			</control>
+			<control>
+				<description>Display Control Options</description>
+				<type>button</type>
+				<id>7</id>				
+				<label>9105</label>
+				<hyperlink>9002</hyperlink>
+			</control>
+			<control>
+				<description>Equalizer Options</description>
+				<type>button</type>
+				<id>8</id>				
+				<label>9106</label>
+				<hyperlink>9004</hyperlink>
+			</control>
+			<control>
+				<description>Backlight Options</description>
+				<type>button</type>
+				<id>9</id>				
+				<label>9107</label>
+				<hyperlink>9001</hyperlink>
+			</control>
+			<control>
+				<description>Remote Options</description>
+				<type>button</type>
+				<id>10</id>				
+				<label>9108</label>
+				<hyperlink>9006</hyperlink>
+			</control>
+			<control Style="SettingsButtonLarge">
+				<description>Monitor Power States</description>
+				<type>checkbutton</type>
+				<width>385</width>
+				<height>64</height>
+				<id>11</id>				
+				<label>9109</label>
+			</control>
+			<control>
+				<description>Contrast</description>
+				<type>selectbutton</type>
+				<id>12</id>				
+				<label>9110</label>
+			</control>
+			<control>
+				<description>Brightness</description>
+				<type>selectbutton</type>
+				<id>13</id>				
+				<label>9111</label>
+			</control>
+		</control>
+
+<import>common.time.xml</import>
+<import>avallanche.version.xml</import>
+	</controls>
+</window>

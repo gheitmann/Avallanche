@@ -1,0 +1,791 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+    <allowoverlay>yes</allowoverlay>
+    <controls>
+        <!--*** Facade Overlay ***-->
+        <control>
+            <id>0</id>
+            <description>Facade Overlay</description>
+            <type>image</type>
+            <visible>string.equals(#WorldWeather.View,Calendar)</visible>
+            <width>1920</width>
+            <height>1080</height>
+            <texture>weather_bg_transparent_facade.png</texture>
+            <animation effect="fade" time="700">visiblechange</animation>
+        </control>
+
+
+
+        <control>
+			<description>BG</description>
+			<type>image</type>
+			<id>1</id>
+			<posX>0</posX>
+			<posY>93</posY>
+			<width>1890</width>
+			<height>798</height>
+			<texture>weather_overlay_large.png</texture>
+			<visible>string.equals(#WorldWeather.View,Calendar)+!control.hasfocus(20)</visible>
+			<shouldCache>true</shouldCache>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+			<animation effect="slide" time="250" start="-1890,0">WindowOpen</animation>
+			<animation effect="slide" time="250" end="-1890,0">WindowClose</animation>
+		</control>
+        
+        <!-- *** logo *** -->
+        <control>
+            <description>WorldWeather logo</description>
+            <type>image</type>
+            <id>0</id>
+            <posX>60</posX>
+            <posY>910</posY>
+            <width>200</width>
+            <height>200</height>
+            <align>left</align>
+            <keepaspectratio>yes</keepaspectratio>
+            <texture>worldweather.png</texture>
+            <visible>string.equals(#WorldWeather.View,Calendar)</visible>
+            <shouldCache>true</shouldCache>
+            <animation effect="fade" time="700">visiblechange</animation>
+        </control>
+        
+        
+        
+        <control>
+            <description>Header label</description>
+            <type>label</type>
+            <id>0</id>
+            <posX>1832</posX>
+            <posY>958</posY>
+            <width>1170</width>
+            <visible>string.equals(#WorldWeather.View,Calendar)</visible>
+            <font>font16</font>
+            <align>right</align>
+            <label>#WorldWeather.TranslationHoliday/#WorldWeather.TranslationSeason</label>
+            <animation effect="fade" time="700">visiblechange</animation>
+        </control>
+        <control>
+            <description>Holiday Week</description>
+            <type>label</type>
+            <id>0</id>
+            <posX>0</posX>
+            <posY>1035</posY>
+            <width>1720</width>
+            <align>CENTER</align>
+            <font>font12</font>
+            <label>6050</label>
+	    <visible>string.equals(#WorldWeather.View,Calendar)</visible>
+            <animation effect="fade" time="700">visiblechange</animation>
+        </control>
+        
+        
+        <control>
+            <description>Holiday Week</description>
+            <type>label</type>
+            <id>0</id>
+            <posX>20</posX>
+            <posY>1035</posY>
+            <width>1920</width>
+            <align>CENTER</align>
+            <font>font12</font>
+            <label>: #WorldWeather.CalendarWeek</label>
+	    <visible>string.equals(#WorldWeather.View,Calendar)</visible>
+            <animation effect="fade" time="700">visiblechange</animation>
+        </control>
+
+	<!-- **************************  Separator lines   ***************************-->>
+<control>
+      <description>divider horizontal</description>
+      <type>image</type>
+      <id>0</id>
+      
+      <width>1400</width>
+      <height>1</height>
+	<posX>300</posX>
+      	<posY>260</posY>
+      <texture>weather_horizontal_bar_blue.png</texture>
+      <colordiffuse>60ffffff</colordiffuse>
+      <visible>string.equals(#WorldWeather.View,Calendar)</visible>
+    </control>
+
+    <control>
+      <description>divider horizontal</description>
+      <type>image</type>
+      <id>0</id>
+      
+      <width>1400</width>
+      <height>1</height>
+	<posX>300</posX>
+      	<posY>310</posY>
+      <texture>weather_horizontal_bar_blue.png</texture>
+      <colordiffuse>60ffffff</colordiffuse>
+      <visible>string.equals(#WorldWeather.View,Calendar)</visible>
+    </control>
+    <control>
+      <description>divider horizontal</description>
+      <type>image</type>
+      <id>0</id>
+      
+      <width>1400</width>
+      <height>1</height>
+	<posX>300</posX>
+      	<posY>360</posY>
+      <texture>weather_horizontal_bar_blue.png</texture>
+      <colordiffuse>60ffffff</colordiffuse>
+      <visible>string.equals(#WorldWeather.View,Calendar)</visible>
+    </control>
+    <control>
+      <description>divider horizontal</description>
+      <type>image</type>
+      <id>0</id>
+      
+      <width>1400</width>
+      <height>1</height>
+	<posX>300</posX>
+      	<posY>410</posY>
+      <texture>weather_horizontal_bar_blue.png</texture>
+      <colordiffuse>60ffffff</colordiffuse>
+      <visible>string.equals(#WorldWeather.View,Calendar)</visible>
+    </control>
+    <control>
+      <description>divider horizontal</description>
+      <type>image</type>
+      <id>0</id>
+      
+      <width>1400</width>
+      <height>1</height>
+	<posX>300</posX>
+      	<posY>460</posY>
+      <texture>weather_horizontal_bar_blue.png</texture>
+      <colordiffuse>60ffffff</colordiffuse>
+      <visible>string.equals(#WorldWeather.View,Calendar)</visible>
+    </control>
+    <control>
+      <description>divider horizontal</description>
+      <type>image</type>
+      <id>0</id>
+      
+      <width>1400</width>
+      <height>1</height>
+	<posX>300</posX>
+      	<posY>510</posY>
+      <texture>weather_horizontal_bar_blue.png</texture>
+      <colordiffuse>60ffffff</colordiffuse>
+      <visible>string.equals(#WorldWeather.View,Calendar)</visible>
+    </control>
+    <control>
+      <description>divider horizontal</description>
+      <type>image</type>
+      <id>0</id>
+      
+      <width>1400</width>
+      <height>1</height>
+	<posX>300</posX>
+      	<posY>560</posY>
+      <texture>weather_horizontal_bar_blue.png</texture>
+      <colordiffuse>60ffffff</colordiffuse>
+      <visible>string.equals(#WorldWeather.View,Calendar)</visible>
+    </control>
+    <control>
+      <description>divider horizontal</description>
+      <type>image</type>
+      <id>0</id>      
+      <width>1400</width>
+      <height>1</height>
+	<posX>300</posX>
+      	<posY>610</posY>
+      <texture>weather_horizontal_bar_blue.png</texture>
+      <colordiffuse>60ffffff</colordiffuse>
+      <visible>string.equals(#WorldWeather.View,Calendar)</visible>
+    </control>
+
+   <control>
+      <description>divider horizontal</description>
+      <type>image</type>
+      <id>0</id>      
+      <width>1400</width>
+      <height>1</height>
+	<posX>300</posX>
+      	<posY>660</posY>
+      <texture>weather_horizontal_bar_blue.png</texture>
+      <colordiffuse>60ffffff</colordiffuse>
+      <visible>string.equals(#WorldWeather.View,Calendar)</visible>
+    </control>
+
+    <control>
+      <description>divider horizontal</description>
+      <type>image</type>
+      <id>0</id>      
+      <width>1400</width>
+      <height>1</height>
+	<posX>300</posX>
+      	<posY>710</posY>
+      <texture>weather_horizontal_bar_blue.png</texture>
+      <colordiffuse>60ffffff</colordiffuse>
+      <visible>string.equals(#WorldWeather.View,Calendar)</visible>
+    </control>
+
+    <control>
+      <description>divider horizontal</description>
+      <type>image</type>
+      <id>0</id>      
+      <width>1400</width>
+      <height>1</height>
+	<posX>300</posX>
+      	<posY>760</posY>
+      <texture>weather_horizontal_bar_blue.png</texture>
+      <colordiffuse>60ffffff</colordiffuse>
+      <visible>string.equals(#WorldWeather.View,Calendar)</visible>
+    </control>
+
+   <control>
+      <description>divider horizontal</description>
+      <type>image</type>
+      <id>0</id>      
+      <width>1400</width>
+      <height>1</height>
+	<posX>300</posX>
+      	<posY>810</posY>
+      <texture>weather_horizontal_bar_blue.png</texture>
+      <colordiffuse>60ffffff</colordiffuse>
+      <visible>string.equals(#WorldWeather.View,Calendar)</visible>
+    </control>
+
+
+
+
+        
+        
+        <control>
+            <description>Current NewYear static label</description>
+            <type>label</type>
+            <id>0</id>
+            <posX>300</posX>
+            <posY>220</posY>
+	    <visible>string.equals(#WorldWeather.View,Calendar)</visible>
+            <font>font14</font>
+            <textcolor>6aa5cb</textcolor>
+	    <label>#WorldWeather.TranslationNewYear:</label>
+            <animation effect="fade" time="700">visiblechange</animation>
+        </control>
+        <control Style="RealWhiteColor">
+            <description>current NewYear label</description>
+            <type>label</type>
+            <id>0</id>
+            <posX>650</posX>
+            <posY>225</posY>
+            <visible>string.equals(#WorldWeather.View,Calendar)</visible>
+            <font>font12</font>
+            <label>#WorldWeather.CalendarNewYearWeekDay, #WorldWeather.CalendarNewYear</label>
+            <animation effect="fade" time="700">visiblechange</animation>
+        </control>
+        
+        
+        <control>
+            <description>current epiphany static label</description>
+            <type>label</type>
+            <id>0</id>
+            <posX>300</posX>
+            <posY>270</posY>
+            <visible>string.equals(#WorldWeather.View,Calendar)</visible>
+            <font>font14</font>
+            <textcolor>6aa5cb</textcolor>
+            <label>#WorldWeather.TranslationEpiphany:</label>
+            <animation effect="fade" time="700">visiblechange</animation>
+        </control>
+        <control Style="RealWhiteColor">
+            <description>current Epiphany label</description>
+            <type>label</type>
+            <id>0</id>
+            <posX>650</posX>
+            <posY>275</posY>
+            <visible>string.equals(#WorldWeather.View,Calendar)</visible>
+            <font>font12</font>
+            <label>#WorldWeather.CalendarEpiphanyWeekDay, #WorldWeather.CalendarEpiphany</label>
+            <animation effect="fade" time="700">visiblechange</animation>
+        </control>
+        
+        
+        <control>
+            <description>current HolyThursday static label</description>
+            <type>label</type>
+            <id>0</id>
+            <posX>300</posX>
+            <posY>320</posY>
+            <visible>string.equals(#WorldWeather.View,Calendar)</visible>
+            <font>font14</font>
+            <textcolor>6aa5cb</textcolor>
+            <label>#WorldWeather.TranslationHolyThursday:</label>
+            <animation effect="fade" time="700">visiblechange</animation>
+        </control>
+        <control Style="RealWhiteColor">
+            <description>current HolyThursday label</description>
+            <type>label</type>
+            <id>0</id>
+            <posX>650</posX>
+            <posY>325</posY>
+            <visible>string.equals(#WorldWeather.View,Calendar)</visible>
+            <font>font12</font>
+            <label>#WorldWeather.CalendarHolyThursdayWeekDay, #WorldWeather.CalendarHolyThursday</label>
+            <animation effect="fade" time="700">visiblechange</animation>
+        </control>
+        
+        
+        <control>
+            <description>current GoodFriday static label</description>
+            <type>label</type>
+            <id>0</id>
+            <posX>300</posX>
+            <posY>370</posY>
+            <visible>string.equals(#WorldWeather.View,Calendar)</visible>
+            <font>font14</font>
+            <textcolor>6aa5cb</textcolor>
+            <label>#WorldWeather.TranslationGoodFriday:</label>
+            <animation effect="fade" time="700">visiblechange</animation>
+        </control>
+        <control Style="RealWhiteColor">
+            <description>current GoodFriday label</description>
+            <type>label</type>
+            <id>0</id>
+            <posX>650</posX>
+            <posY>375</posY>
+            <visible>string.equals(#WorldWeather.View,Calendar)</visible>
+            <font>font12</font>
+            <label>#WorldWeather.CalendarGoodFridayWeekDay, #WorldWeather.CalendarGoodFriday</label>
+            <animation effect="fade" time="700">visiblechange</animation>
+        </control>
+        
+        
+        <control>
+            <description>current EasterSunday static label</description>
+            <type>label</type>
+            <id>0</id>
+            <posX>300</posX>
+            <posY>420</posY>
+            <visible>string.equals(#WorldWeather.View,Calendar)</visible>
+            <font>font14</font>
+            <textcolor>6aa5cb</textcolor>
+            <label>#WorldWeather.TranslationEasterSunday:</label>
+            <animation effect="fade" time="700">visiblechange</animation>
+        </control>
+        <control Style="RealWhiteColor">
+            <description>current EasterSunday label</description>
+            <type>label</type>
+            <id>0</id>
+            <posX>650</posX>
+            <posY>425</posY>
+            <visible>string.equals(#WorldWeather.View,Calendar)</visible>
+            <font>font12</font>
+            <label>#WorldWeather.CalendarEasterSundayWeekDay, #WorldWeather.CalendarEasterSunday</label>
+            <animation effect="fade" time="700">visiblechange</animation>
+        </control>
+        
+        
+        <control>
+            <description>current AscensionDay static label</description>
+            <type>label</type>
+            <id>0</id>
+            <posX>300</posX>
+            <posY>470</posY>
+            <visible>string.equals(#WorldWeather.View,Calendar)</visible>
+            <font>font14</font>
+            <textcolor>6aa5cb</textcolor>
+            <label>#WorldWeather.TranslationAscensionDay:</label>
+            <animation effect="fade" time="700">visiblechange</animation>
+        </control>
+        <control Style="RealWhiteColor">
+            <description>current AscensionDay label</description>
+            <type>label</type>
+            <id>0</id>
+            <posX>650</posX>
+            <posY>475</posY>
+            <visible>string.equals(#WorldWeather.View,Calendar)</visible>
+            <font>font12</font>
+            <label>#WorldWeather.CalendarAscensionDayWeekDay, #WorldWeather.CalendarAscensionDay</label>
+            <animation effect="fade" time="700">visiblechange</animation>
+        </control>
+        
+        
+        <control>
+            <description>current WhitSunday static label</description>
+            <type>label</type>
+            <id>0</id>
+            <posX>300</posX>
+            <posY>520</posY>
+            <visible>string.equals(#WorldWeather.View,Calendar)</visible>
+            <font>font14</font>
+            <textcolor>6aa5cb</textcolor>
+            <label>#WorldWeather.TranslationWhitSunday:</label>
+            <animation effect="fade" time="700">visiblechange</animation>
+        </control>
+        <control Style="RealWhiteColor">
+            <description>current WhitSunday label</description>
+            <type>label</type>
+            <id>0</id>
+            <posX>650</posX>
+            <posY>525</posY>
+            <visible>string.equals(#WorldWeather.View,Calendar)</visible>
+            <font>font12</font>
+            <label>#WorldWeather.CalendarWhitSundayWeekDay, #WorldWeather.CalendarWhitSunday</label>
+            <animation effect="fade" time="700">visiblechange</animation>
+        </control>
+        
+        
+        <control>
+            <description>current CorpusChristi static label</description>
+            <type>label</type>
+            <id>0</id>
+            <posX>300</posX>
+            <posY>570</posY>
+            <visible>string.equals(#WorldWeather.View,Calendar)</visible>
+            <font>font14</font>
+            <textcolor>6aa5cb</textcolor>
+            <label>#WorldWeather.TranslationCorpusChristi:</label>
+            <animation effect="fade" time="700">visiblechange</animation>
+        </control>
+        <control Style="RealWhiteColor">
+            <description>current CorpusChristi label</description>
+            <type>label</type>
+            <id>0</id>
+            <posX>650</posX>
+            <posY>575</posY>
+            <visible>string.equals(#WorldWeather.View,Calendar)</visible>
+            <font>font12</font>
+            <label>#WorldWeather.CalendarCorpusChristiWeekDay, #WorldWeather.CalendarCorpusChristi</label>
+            <animation effect="fade" time="700">visiblechange</animation>
+        </control>
+        
+        
+        <control>
+            <description>current AssumptionDay static label</description>
+            <type>label</type>
+            <id>0</id>
+            <posX>300</posX>
+            <posY>620</posY>
+            <visible>string.equals(#WorldWeather.View,Calendar)</visible>
+            <font>font14</font>
+            <textcolor>6aa5cb</textcolor>
+            <label>#WorldWeather.TranslationAssumptionDay:</label>
+            <animation effect="fade" time="700">visiblechange</animation>
+        </control>
+        <control Style="RealWhiteColor">
+            <description>current AssumptionDay label</description>
+            <type>label</type>
+            <id>0</id>
+            <posX>650</posX>
+            <posY>625</posY>
+            <visible>string.equals(#WorldWeather.View,Calendar)</visible>
+            <font>font12</font>
+            <label>#WorldWeather.CalendarAssumptionDayWeekDay, #WorldWeather.CalendarAssumptionDay</label>
+            <animation effect="fade" time="700">visiblechange</animation>
+        </control>
+        
+        
+        <control>
+            <description>current ReformationDay static label</description>
+            <type>label</type>
+            <id>0</id>
+            <posX>300</posX>
+            <posY>670</posY>
+            <visible>string.equals(#WorldWeather.View,Calendar)</visible>
+            <font>font14</font>
+            <textcolor>6aa5cb</textcolor>
+            <label>#WorldWeather.TranslationReformationDay:</label>
+            <animation effect="fade" time="700">visiblechange</animation>
+        </control>
+        <control Style="RealWhiteColor">
+            <description>current ReformationDay label</description>
+            <type>label</type>
+            <id>0</id>
+            <posX>650</posX>
+            <posY>675</posY>
+            <visible>string.equals(#WorldWeather.View,Calendar)</visible>
+            <font>font12</font>
+            <label>#WorldWeather.CalendarReformationDayWeekDay, #WorldWeather.CalendarReformationDay</label>
+            <animation effect="fade" time="700">visiblechange</animation>
+        </control>
+        
+        
+        <control>
+            <description>current AllSaintsDay static label</description>
+            <type>label</type>
+            <id>0</id>
+            <posX>300</posX>
+            <posY>720</posY>
+            <visible>string.equals(#WorldWeather.View,Calendar)</visible>
+            <font>font14</font>
+            <textcolor>6aa5cb</textcolor>
+            <label>#WorldWeather.TranslationAllSaintsDay:</label>
+            <animation effect="fade" time="700">visiblechange</animation>
+        </control>
+        <control Style="RealWhiteColor">
+            <description>current AllSaintsDay label</description>
+            <type>label</type>
+            <id>0</id>
+            <posX>650</posX>
+            <posY>725</posY>
+            <visible>string.equals(#WorldWeather.View,Calendar)</visible>
+            <font>font12</font>
+            <label>#WorldWeather.CalendarAllSaintsDayWeekDay, #WorldWeather.CalendarAllSaintsDay</label>
+            <animation effect="fade" time="700">visiblechange</animation>
+        </control>
+
+<control>
+            <description>current Christmas static label</description>
+            <type>label</type>
+            <id>0</id>
+            <posX>300</posX>
+            <posY>770</posY>
+            <visible>string.equals(#WorldWeather.View,Calendar)</visible>
+            <font>font14</font>
+            <textcolor>6aa5cb</textcolor>
+            <label>#WorldWeather.TranslationChristmasDay:</label>
+            <animation effect="fade" time="700">visiblechange</animation>
+        </control>
+        <control Style="RealWhiteColor">
+            <description>current Christmas label</description>
+            <type>label</type>
+            <id>0</id>
+            <posX>650</posX>
+            <posY>775</posY>
+            <visible>string.equals(#WorldWeather.View,Calendar)</visible>
+            <font>font12</font>
+            <label>#WorldWeather.CalendarChristmasDayWeekDay, #WorldWeather.CalendarChristmasDay</label>
+            <animation effect="fade" time="700">visiblechange</animation>
+        </control>
+        
+        
+        <control>
+            <description>current SpringSeason static label</description>
+            <type>label</type>
+            <id>0</id>
+            <posX>1050</posX>
+            <posY>220</posY>
+            <visible>string.equals(#WorldWeather.View,Calendar)</visible>
+            <font>font14</font>
+            <textcolor>6aa5cb</textcolor>
+            <label>#WorldWeather.TranslationSpringSeason:</label>
+            <animation effect="fade" time="700">visiblechange</animation>
+        </control>
+        <control Style="RealWhiteColor">
+            <description>current SpringSeason label</description>
+            <type>label</type>
+            <id>0</id>
+            <posX>1510</posX>
+            <posY>225</posY>
+            <visible>string.equals(#WorldWeather.View,Calendar)</visible>
+            <font>font12</font>
+            <label>#WorldWeather.CalendarSpringSeason</label>
+            <animation effect="fade" time="700">visiblechange</animation>
+        </control>
+        
+        
+        <control>
+            <description>current SummerSeason static label</description>
+            <type>label</type>
+            <id>0</id>
+            <posX>1050</posX>
+            <posY>270</posY>
+            <visible>string.equals(#WorldWeather.View,Calendar)</visible>
+            <font>font14</font>
+            <textcolor>6aa5cb</textcolor>
+            <label>#WorldWeather.TranslationSummerSeason:</label>
+            <animation effect="fade" time="700">visiblechange</animation>
+        </control>
+        <control Style="RealWhiteColor">
+            <description>current SummerSeason label</description>
+            <type>label</type>
+            <id>0</id>
+            <posX>1510</posX>
+            <posY>275</posY>
+            <visible>string.equals(#WorldWeather.View,Calendar)</visible>
+            <font>font12</font>
+            <label>#WorldWeather.CalendarSummerSeason</label>
+            <animation effect="fade" time="700">visiblechange</animation>
+        </control>
+        
+        
+        <control>
+            <description>current AutumnSeason static label</description>
+            <type>label</type>
+            <id>0</id>
+            <posX>1050</posX>
+            <posY>320</posY>
+            <visible>string.equals(#WorldWeather.View,Calendar)</visible>
+            <font>font14</font>
+            <textcolor>6aa5cb</textcolor>
+            <label>#WorldWeather.TranslationAutumnSeason:</label>
+            <animation effect="fade" time="700">visiblechange</animation>
+        </control>
+        <control Style="RealWhiteColor">
+            <description>current AutumnSeason label</description>
+            <type>label</type>
+            <id>0</id>
+            <posX>1510</posX>
+            <posY>325</posY>
+            <visible>string.equals(#WorldWeather.View,Calendar)</visible>
+            <font>font12</font>
+            <label>#WorldWeather.CalendarAutumnSeason</label>
+            <animation effect="fade" time="700">visiblechange</animation>
+        </control>
+        
+        
+        <control>
+            <description>current WinterSeason static label</description>
+            <type>label</type>
+            <id>0</id>
+            <posX>1050</posX>
+            <posY>370</posY>
+            <visible>string.equals(#WorldWeather.View,Calendar)</visible>
+            <font>font14</font>
+            <textcolor>6aa5cb</textcolor>
+            <label>#WorldWeather.TranslationWinterSeason:</label>
+            <animation effect="fade" time="700">visiblechange</animation>
+        </control>
+        <control Style="RealWhiteColor">
+            <description>current WinterSeason label</description>
+            <type>label</type>
+            <id>0</id>
+            <posX>1510</posX>
+            <posY>375</posY>
+            <visible>string.equals(#WorldWeather.View,Calendar)</visible>
+            <font>font12</font>
+            <label>#WorldWeather.CalendarWinterSeason</label>
+            <animation effect="fade" time="700">visiblechange</animation>
+        </control>
+        
+        <!-- *** Self-defined labels *** -->
+        
+        
+        <control>
+            <description>Self-defined0 static label</description>
+            <type>label</type>
+            <id>0</id>
+            <posX>1300</posX>
+            <posY>520</posY>
+            <visible>string.equals(#WorldWeather.View,Calendar)+!string.equals(#WorldWeather.CalendarSelfDefined0DayDescription, )</visible>
+            <font>font14</font>
+            <textcolor>ffffffff</textcolor>
+            <label>#WorldWeather.CalendarSelfDefined0DayDescription:</label>
+            <animation effect="fade" time="700">visiblechange</animation>
+        </control>
+        <control>
+            <description>Self-defined0 label</description>
+            <type>label</type>
+            <id>0</id>
+            <posX>1670</posX>
+            <posY>525</posY>
+            <visible>string.equals(#WorldWeather.View,Calendar)+!string.equals(#WorldWeather.CalendarSelfDefined0DayDescription, )</visible>
+            <font>font12</font>
+            <textcolor>6aa5cb</textcolor>
+            <label>#WorldWeather.CalendarSelfDefined0Day</label>
+            <animation effect="fade" time="700">visiblechange</animation>
+        </control>
+        
+        
+        <control>
+            <description>Self-defined1 static label</description>
+            <type>label</type>
+            <id>0</id>
+            <posX>1300</posX>
+            <posY>570</posY>
+            <visible>string.equals(#WorldWeather.View,Calendar)+!string.equals(#WorldWeather.CalendarSelfDefined1DayDescription, )</visible>
+            <font>font14</font>
+            <textcolor>ffffffff</textcolor>
+            <label>#WorldWeather.CalendarSelfDefined1DayDescription:</label>
+            <animation effect="fade" time="700">visiblechange</animation>
+        </control>
+        <control>
+            <description>Self-defined1 label</description>
+            <type>label</type>
+            <id>0</id>
+            <posX>1670</posX>
+            <posY>575</posY>
+            <visible>string.equals(#WorldWeather.View,Calendar)+!string.equals(#WorldWeather.CalendarSelfDefined1DayDescription, )</visible>
+            <font>font12</font>
+            <textcolor>6aa5cb</textcolor>
+            <label>#WorldWeather.CalendarSelfDefined1Day</label>
+            <animation effect="fade" time="700">visiblechange</animation>
+        </control>
+        
+        
+        <control>
+            <description>Self-defined2 static label</description>
+            <type>label</type>
+            <id>0</id>
+            <posX>1300</posX>
+            <posY>620</posY>
+            <visible>string.equals(#WorldWeather.View,Calendar)+!string.equals(#WorldWeather.CalendarSelfDefined2DayDescription, )</visible>
+            <font>font14</font>
+            <textcolor>ffffffff</textcolor>
+            <label>#WorldWeather.CalendarSelfDefined2DayDescription:</label>
+            <animation effect="fade" time="700">visiblechange</animation>
+        </control>
+        <control>
+            <description>Self-defined2 label</description>
+            <type>label</type>
+            <id>0</id>
+            <posX>1670</posX>
+            <posY>625</posY>
+            <visible>string.equals(#WorldWeather.View,Calendar)+!string.equals(#WorldWeather.CalendarSelfDefined2DayDescription, )</visible>
+            <font>font12</font>
+            <textcolor>6aa5cb</textcolor>
+            <label>#WorldWeather.CalendarSelfDefined2Day</label>
+            <animation effect="fade" time="700">visiblechange</animation>
+        </control>
+        
+        
+        <control>
+            <description>Self-defined3 static label</description>
+            <type>label</type>
+            <id>0</id>
+            <posX>1300</posX>
+            <posY>670</posY>
+            <visible>string.equals(#WorldWeather.View,Calendar)+!string.equals(#WorldWeather.CalendarSelfDefined3DayDescription, )</visible>
+            <font>font14</font>
+            <textcolor>ffffffff</textcolor>
+            <label>#WorldWeather.CalendarSelfDefined3DayDescription:</label>
+            <animation effect="fade" time="700">visiblechange</animation>
+        </control>
+        <control>
+            <description>Self-defined3 label</description>
+            <type>label</type>
+            <id>0</id>
+            <posX>1670</posX>
+            <posY>675</posY>
+            <visible>string.equals(#WorldWeather.View,Calendar)+!string.equals(#WorldWeather.CalendarSelfDefined3DayDescription, )</visible>
+            <font>font12</font>
+            <textcolor>6aa5cb</textcolor>
+            <label>#WorldWeather.CalendarSelfDefined3Day</label>
+            <animation effect="fade" time="700">visiblechange</animation>
+        </control>
+        
+        
+        <control>
+            <description>Self-defined4 static label</description>
+            <type>label</type>
+            <id>0</id>
+            <posX>1300</posX>
+            <posY>720</posY>
+            <visible>string.equals(#WorldWeather.View,Calendar)+!string.equals(#WorldWeather.CalendarSelfDefined4DayDescription, )</visible>
+            <font>font14</font>
+            <textcolor>ffffffff</textcolor>
+            <label>#WorldWeather.CalendarSelfDefined4DayDescription:</label>
+            <animation effect="fade" time="700">visiblechange</animation>
+        </control>
+        <control>
+            <description>Self-defined4 label</description>
+            <type>label</type>
+            <id>0</id>
+            <posX>1670</posX>
+            <posY>725</posY>
+            <visible>string.equals(#WorldWeather.View,Calendar)+!string.equals(#WorldWeather.CalendarSelfDefined4DayDescription, )</visible>
+            <font>font12</font>
+            <textcolor>6aa5cb</textcolor>
+            <label>#WorldWeather.CalendarSelfDefined4Day</label>
+            <animation effect="fade" time="700">visiblechange</animation>
+        </control>
+        
+    </controls>
+</window>

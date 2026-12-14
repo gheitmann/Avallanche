@@ -1,0 +1,188 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<window>
+  <controls>
+
+    <control>
+      <description>VIEWPORT</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>50</posX>
+      <posY>90</posY>
+      <width>1753</width>
+      <height>780</height>
+      <texture>panel_now_playing_info.png</texture>
+
+      <visible>string.equals(#MyTorrents.SeriesInfo,yes)</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="fade" time="250" delay="400">Visible</animation>
+      <animation effect="fade" time="250" delay="150">Hidden</animation>
+    </control>
+    <control>
+      <id>0</id>
+      <type>image</type>
+      <posX>10</posX>
+      <posY>844</posY>
+      <width>1904</width>
+      <height>198</height>
+      <texture>panel_now_playing_info.png</texture>
+      <visible>string.equals(#MyTorrents.SeriesInfo,yes)</visible>
+      <animation effect="zoom" start="100,400" end="100,100" time="370" center="1920,1000">Visible</animation>
+      <animation effect="zoom" start="100,100" end="100,400" time="370" center="1920,1000"  delay="300">Hidden</animation>
+      <!--animation effect="slide" start="0,-250" end="0,0" time="300"  delay="300">Visible</animation-->
+    </control>
+    <control>
+      <id>0</id>
+      <type>image</type>
+      <posX>52</posX>
+      <posY>957</posY>
+      <width>1821</width>
+      <height>85</height>
+      <texture>info_bar.png</texture>
+      <visible>string.equals(#MyTorrents.SeriesInfo,yes)</visible>
+      <animation effect="fade" time="250" delay="400">Visible</animation>
+      <animation effect="fade" time="250">Hidden</animation>
+      <!--animation effect="slide" start="0,-250" end="0,0" time="300"  delay="300">Visible</animation-->
+    </control>
+
+    <control>
+      <type>image</type>
+      <posX>151</posX>
+      <posY>200</posY>
+      <width>958</width>
+      <height>200</height>
+      <texture>#MyTorrents.SeriesInfo.SeriesPoster</texture>
+      <colorDiffuse>fffffffff</colorDiffuse>
+      <visible>string.equals(#MyTorrents.SeriesInfo,yes)</visible>
+    </control>
+    <control>
+      <type>label</type>
+      <posX>275</posX>
+      <posY>430</posY>
+      <label>#MyTorrents.SeriesInfo.SeriesName</label>
+      <font>font14</font>
+      <textcolor>ivory</textcolor>
+      <visible>string.equals(#MyTorrents.SeriesInfo,yes)</visible>
+    </control>
+    <control>
+      <type>textboxscrollup</type>
+      <posX>305</posX>
+      <posY>520</posY>
+      <label>#MyTorrents.SeriesInfo.SeriesInfo</label>
+      <font>font12</font>
+      <height>160</height>
+      <witdh>1100</witdh>
+      <visible>string.equals(#MyTorrents.SeriesInfo,yes)</visible>
+    </control>
+    <control>
+      <type>label</type>
+      <posX>855</posX>
+      <posY>440</posY>
+      <font>font11</font>
+      <textcolor>ivory</textcolor>
+      <label>Rating: #MyTorrents.SeriesInfo.SeriesRating / 10</label>
+      <visible>string.equals(#MyTorrents.SeriesInfo,yes)</visible>
+    </control>
+    <control>
+      <type>label</type>
+      <posX>275</posX>
+      <posY>470</posY>
+      <font>font11</font>
+      <textcolor>ivory</textcolor>
+      <label>#MyTorrents.SeriesInfo.SeriesGenres</label>
+      <visible>string.equals(#MyTorrents.SeriesInfo,yes)</visible>
+    </control>
+    <control>
+      <description>Quality</description>
+      <type>button</type>
+      <id>302</id>
+      <posX>1300</posX>
+      <posY>200</posY>
+      <label>Quality: #MyTorrents.SeriesInfo.Quality</label>
+      <onup>307</onup>
+      <ondown>303</ondown>
+      <textalign>left</textalign>
+      <font>font12</font>
+      <textcolor>FF000000</textcolor>
+      <textcolorNoFocus>ffffffff</textcolorNoFocus>
+      <visible>string.equals(#MyTorrents.SeriesInfo,yes)</visible>
+    </control>   
+    <control>
+      <description>Source</description>
+      <type>button</type>
+      <id>303</id>
+      <posX>1300</posX>
+      <posY>270</posY>
+      <label>Source: #MyTorrents.SeriesInfo.Source</label>
+      <onup>302</onup>
+      <ondown>304</ondown>
+      <textalign>left</textalign>
+      <font>font12</font>
+      <textcolor>FF000000</textcolor>
+      <textcolorNoFocus>ffffffff</textcolorNoFocus>
+      <visible>string.equals(#MyTorrents.SeriesInfo,yes)</visible>
+    </control>
+     <control>
+      <description>Tracker</description>
+      <type>button</type>
+      <id>304</id>
+      <posX>1300</posX>
+      <posY>340</posY>
+      <label>Tracker: #MyTorrents.SeriesInfo.Tracker</label>
+      <onup>303</onup>
+      <ondown>305</ondown>
+      <textalign>left</textalign>
+      <font>font12</font>
+      <textcolor>FF000000</textcolor>
+      <textcolorNoFocus>ffffffff</textcolorNoFocus>
+      <visible>string.equals(#MyTorrents.SeriesInfo,yes)</visible>
+    </control>
+    <control>
+      <description>Type</description>
+      <type>button</type>
+      <id>305</id>
+      <posX>1300</posX>
+      <posY>410</posY>
+      <label>Watch type: #MyTorrents.SeriesInfo.Type</label>
+      <onup>304</onup>
+      <ondown>306</ondown>
+      <textalign>left</textalign>
+      <font>font12</font>
+      <textcolor>FF000000</textcolor>
+      <textcolorNoFocus>ffffffff</textcolorNoFocus>
+      <visible>string.equals(#MyTorrents.SeriesInfo,yes)</visible>
+    </control>
+    <control>
+      <description>Specials</description>
+      <type>checkbutton</type>
+      <id>306</id>
+      <posX>1300</posX>
+      <posY>480</posY>
+      <label>Include Specials: #MyTorrents.SeriesInfo.Specials</label>
+      <onup>305</onup>
+      <ondown>307</ondown>
+      <textalign>left</textalign>
+      <font>font12</font>
+      <textcolor>FF000000</textcolor>
+      <textcolorNoFocus>ffffffff</textcolorNoFocus>
+      <visible>string.equals(#MyTorrents.SeriesInfo,yes)</visible>
+    </control>
+    <control>
+      <description>Folder</description>
+      <type>button</type>
+      <id>307</id>
+      <posX>1300</posX>
+      <posY>550</posY>
+      <label>Folder: #MyTorrents.SeriesInfo.Folder</label>
+      <onup>306</onup>
+      <ondown>302</ondown>
+      <textalign>left</textalign>
+      <font>font12</font>
+      <textcolor>FF000000</textcolor>
+      <textcolorNoFocus>ffffffff</textcolorNoFocus>
+      <visible>string.equals(#MyTorrents.SeriesInfo,yes)</visible>
+    </control>
+  </controls>
+ 
+</window>
+<!--Checksum:7a972dbda8f77f213aeb066daa2a2dfb-->

@@ -1,0 +1,67 @@
+# Avallanche for MediaPortal 1.39
+
+Unofficial port of the **Avallanche** skin (sweborn; based on Avalon) to
+MediaPortal 1.39, x86 and x64. Avallanche is a light, clean 1920x1080 skin with
+fanart home layouts and a BasicHome editor.
+
+## Status
+
+| Item | Value |
+|---|---|
+| Version | **1.6.1** (port of Avallanche 1.6.0.9, 18.07.2014) |
+| Package | `dist/Avallanche-1.6.1.0-MP139.mpe1` - 2131 files, 184 MB |
+| Resolution | 1920x1080 (`references.xml`, skin engine 1.4.0.0) - no scaling needed |
+| Verified in | MediaPortal 1.39 x64 and x86 (`Main: Skin is Avallanche using theme Skin default`) |
+
+## What the port changes
+
+- **13 undefined font names** (`mediastream10/11c/11tc/13/12tcb/16tcb`, `Font8`,
+  `Font20`, `fontB16`, `font13tvg`, `font18bold`, `AvalonLight16`, `menu`, `-`)
+  added to `fonts.xml` as aliases of the Avallanche font.
+- **About 100 missing textures** mapped to Avallanche's own artwork (dialogs,
+  settings panel, list/checkbox textures, progress backgrounds, topbar buttons,
+  toggles, playlist buttons). The media-control icons of `topbar.xml`
+  (`back_*`, `play_*`, `pause_*`, `stop_*`, `rew_*`, `fastforward_*`, `skipback_*`,
+  `skipforward_*`, `exit_*`, `minimize_*`, `nav_refresh_*`, `background_bar--`)
+  were mapped to the `topbar_*` artwork of the sister skin Avalon 1.5.3
+  (13 PNGs copied from `gheitmann/Avalon`). `hover_rockstar.png` was scaled from
+  1980x1080 to 1920x1047.
+- Dead imports removed (`Anime3_Notification.xml`, `common.overlay.weather.xml`);
+  `common.time.settings.xml` added from Avalon. Empty `Themes/Themes.xml` removed.
+- Weather blocks in `common.time*.xml` and `BasicHome.weather.xml` are bound to
+  `plugin.isenabled(World Weather)` so "World Weather Lite" (1.39) does not show
+  raw `#WorldWeather.*` tokens.
+- **AvallancheConfig.dll is not installed** - like Avalon's config plugin it looks
+  for `Documents\Team MediaPortal\MediaPortalDirs.xml` and shows a modal message
+  box on MediaPortal 1.39 (which uses "Team Media Portal"), freezing the client.
+  Its 106 `#Avallanche.*` labels were baked in from `Language/Avallanche/en.xml`.
+- The BasicHome menu comes from `AvallancheEditor.dll` (process plugin, AnyCPU)
+  and the default `%Config%\Avallanche.xml` shipped in the package.
+- The bundled old copies of FanartHandler and LatestMediaHandler are not shipped.
+- `%Thumbs%\CDArt` images (CD art placeholders) stay in the package; the skin
+  refers to them with relative paths.
+
+## Included binaries (all AnyCPU)
+
+| File | Destination |
+|---|---|
+| `AvallancheEditor.dll` | `%Plugins%\process` |
+| `Avallanche.xml` | `%Config%` |
+| `CDArt\Movies\cd.png`, `CDArt\Music\CD.png` | `%Thumbs%` |
+
+## Verification
+
+| Check | Result |
+|---|---|
+| Static audit against 1.39 | 570 XML, 0 parse errors, 0 unknown fonts, 1531 images, 0 images > 1920 px, 0 missing imports, 62 unresolved texture names (plugin windows: Trakt, Clickfinder, Argus, MyFilms, mvCentral, TVSeries, MediaBrowser, MyTorrents, Anime3, BBCWeather, youtube, CDArt paths) |
+| Client x64 | `Main: Skin is Avallanche using theme Skin default`, Basic Home with menu (Music, Weather, OnlineVideo, LiveTV, Video), 0 `SKIN: Missing`, 0 `[Error]` |
+| Client x86 | same, 0 `SKIN: Missing` |
+
+Note: with LatestMediaHandler enabled but no TV recordings present, the
+LatestMediaHandler recording widgets in BasicHome show the raw
+`#latestMediaHandler.tvrecordings.*` tokens - that is a property-data gap in the
+test client, not a skin defect.
+
+Credits: Avallanche by sweborn, based on Avalon by Team Maya (joostzilla, ncoh,
+dlarge500). Port and fixes by gheitmann. MediaPortal is a trademark of its
+respective owners.

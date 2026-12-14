@@ -1,0 +1,148 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+<controls>
+	 
+	
+	<!-- FFW labels -->
+    <control>
+		<description>2x label</description>
+		<type>label</type>
+		<posX>0</posX>
+		<posY>991</posY>
+		<height>30</height>
+		<width>1920</width>
+		<font>font12</font>
+		<align>center</align>
+		<visible>player.forwarding2x + !control.hasthumb(17)</visible>
+		<label>FFW 2x</label>
+		<animation effect="fade" time="250">visiblechange</animation>
+    </control>
+	
+    <control>
+		<description>4x label</description>
+		<type>label</type>
+		<posX>0</posX>
+		<posY>991</posY>
+		<height>30</height>
+		<width>1920</width>
+		<font>font12</font>
+		<align>center</align>
+		<visible>player.forwarding4x + !control.hasthumb(18)</visible>
+		<label>FFW 4x</label>
+		<animation effect="fade" time="250">visiblechange</animation>
+    </control>
+	
+    <control>
+		<description>8x label</description>
+		<type>label</type>
+		<posX>0</posX>
+		<posY>991</posY>
+		<height>30</height>
+		<width>1920</width>
+		<font>font12</font>
+		<align>center</align>
+		<visible>player.forwarding8x + !control.hasthumb(19)</visible>
+		<label>FFW 8x</label>
+		<animation effect="fade" time="250">visiblechange</animation>
+    </control>
+	
+    <control>
+		<description>16x label</description>
+		<type>label</type>
+		<posX>0</posX>
+		<posY>991</posY>
+		<height>30</height>
+		<width>1920</width>
+		<font>font12</font>
+		<align>center</align>
+		<visible>player.forwarding16x + !control.hasthumb(20)</visible>
+		<label>FFW 16x</label>
+		<animation effect="fade" time="250">visiblechange</animation>
+    </control>
+	
+    <control>
+		<description>32x label</description>
+		<type>label</type>
+		<posX>0</posX>
+		<posY>991</posY>
+		<height>30</height>
+		<width>1920</width>
+		<font>font12</font>
+		<align>center</align>
+		<visible>player.forwarding32x + !control.hasthumb(21)</visible>
+		<label>FFW 32x</label>
+		<animation effect="fade" time="250">visiblechange</animation>
+    </control>
+	
+	<!-- REW labels -->
+    <control>
+		<description>2x label</description>
+		<type>label</type>
+		<posX>0</posX>
+		<posY>991</posY>
+		<height>30</height>
+		<width>1920</width>
+		<font>font12</font>
+		<align>center</align>
+		<visible>player.rewinding2x + !control.hasthumb(23)</visible>
+		<label>REW 2x</label>
+		<animation effect="fade" time="250">visiblechange</animation>
+    </control>
+	
+    <control>
+		<description>4x label</description>
+		<type>label</type>
+		<posX>0</posX>
+		<posY>991</posY>
+		<height>30</height>
+		<width>1920</width>
+		<font>font12</font>
+		<align>center</align>
+		<visible>player.rewinding4x + !control.hasthumb(24)</visible>
+		<label>REW 4x</label>
+		<animation effect="fade" time="250">visiblechange</animation>
+    </control>
+	
+    <control>
+		<description>8x label</description>
+		<type>label</type>
+		<posX>0</posX>
+		<posY>991</posY>
+		<height>30</height>
+		<width>1920</width>
+		<font>font12</font>
+		<align>center</align>
+		<visible>player.rewinding8x + !control.hasthumb(25)</visible>
+		<label>REW 8x</label>
+		<animation effect="fade" time="250">visiblechange</animation>
+    </control>
+	
+    <control>
+		<description>16x label</description>
+		<type>label</type>
+		<posX>0</posX>
+		<posY>991</posY>
+		<height>30</height>
+		<width>1920</width>
+		<font>font12</font>
+		<align>center</align>
+		<visible>player.rewinding16x + !control.hasthumb(26)</visible>
+		<label>REW 16x</label>
+		<animation effect="fade" time="250">visiblechange</animation>
+    </control>
+	
+    <control>
+		<description>32x label</description>
+		<type>label</type>
+		<posX>0</posX>
+		<posY>991</posY>
+		<height>30</height>
+		<width>1920</width>
+		<font>font12</font>
+		<align>center</align>
+		<visible>player.rewinding32x + !control.hasthumb(27)</visible>
+		<label>REW 32x</label>
+		<animation effect="fade" time="250">visiblechange</animation>
+    </control>
+</controls>
+</window>

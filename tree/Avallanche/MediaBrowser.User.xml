@@ -1,0 +1,84 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+  <controls>
+
+    
+
+    <control>
+      <description>Client Version</description>
+      <type>label</type>
+      <label>#MediaBrowser.Translation.Client.Label #MediaBrowser.Version.String</label>
+      <id>0</id>
+      <posX>110</posX>
+      <posY>728</posY>
+      <align>left</align>
+      <textcolor>666666</textcolor>
+      <font>font8</font>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+
+
+    <control>
+      <id>0</id>
+      <type>label</type>
+      <posX>110</posX>
+      <posY>710</posY>
+      <width>500</width>
+      <font>Font8</font>
+      <textcolor>666666</textcolor>
+      <label>#MediaBrowser.User.Name</label>
+      <align>left</align>
+      <visible></visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+
+    <control>
+      <id>0</id>
+      <type>label</type>
+      <posX>110</posX>
+      <posY>750</posY>
+      <width>500</width>
+      <font>font8</font>
+      <textcolor>666666</textcolor>
+      <label>#MediaBrowser.Translation.Server.Label #MediaBrowser.System.Version</label>
+      <align>left</align>
+      <visible></visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+
+    <control>
+      <description>Default User Image</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>40</posX>
+      <posY>711</posY>
+      <width>60</width>
+      <height>60</height>
+      <texture>alpha\m.png</texture>
+      <keepaspectratio>no</keepaspectratio>
+      <visible>!Control.HasThumb(201)</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    
+    <control>
+      <description>MediaBrowser.Image.User</description>
+      <type>image</type>
+      <id>201</id>
+      <posX>40</posX>
+      <posY>711</posY>
+      <width>60</width>
+      <height>60</height>
+      <texture>#MediaBrowser.Image.User</texture>
+      <keepaspectratio>no</keepaspectratio>
+      <visible>string.equals(#MediaBrowser.User.HasPrimaryImage,True)</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="fade" time="250">Visible</animation>
+    </control>   
+
+  </controls>
+</window>

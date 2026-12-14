@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+	<controls>
+
+
+		<!--            :: Fanart ::            -->	
+
+		<control>
+			<description>DUMMY CONTROLL FOR FANART VISIBILITY CONDITION</description>
+			<type>label</type>
+			<id>91919291</id>
+			<posX>0</posX>
+			<posY>0</posY>
+			<width>1</width>
+		</control>
+
+		<control>
+			<description>DUMMY CONTROLL FOR FANART VISIBILITY CONDITION</description>
+			<type>label</type>
+			<id>91919292</id>
+			<posX>0</posX>
+			<posY>0</posY>
+			<width>1</width>
+		</control>
+
+		<control>
+			<description>DUMMY CONTROLL FOR FANART AVAILABILITY CONDITION</description>
+			<type>label</type>
+			<id>91919293</id>
+			<posX>0</posX>
+			<posY>0</posY>
+			<width>1</width>
+			<visible>no</visible>
+		</control>	
+
+		<control>
+			<description>FANART BACKGROUND</description>
+			<id>897686</id>
+			<type>image</type>
+			<posX>0</posX>
+			<posY>0</posY>
+			<width>1920</width>
+			<height>1080</height>
+			<keepaspectratio>no</keepaspectratio>
+			<centered>yes</centered>
+			<zoom>yes</zoom>
+			<texture>#fanarthandler.movie.backdrop1.selected</texture>  
+			<visible>[facadeview.list | facadeview.smallicons | facadeview.largeicons|facadeview.filmstrip|facadeview.coverflow | facadeview.playlist] + [control.isvisible(91919291)+control.isvisible(91919293)]</visible>	
+			<animation effect="fade" time="300">visible</animation>
+			<animation effect="fade" time="300" delay="150">hidden</animation>
+			<animation effect="zoom" start="105,105" end="120,120" time="45000" tween="cubic" easing="inout" condition="!string.contains(#Avallanche.BackgroundAnimation, false)" pulse="true">Conditional</animation>
+			<animation effect="slide" start="0,0" end="5,5" time="6000" tween="sine" easing="inout" condition="!string.contains(#Avallanche.BackgroundAnimation, false)" pulse="true">Conditional</animation>
+			
+		</control>
+
+		<control>
+			<description>FANART BACKGROUND 2 (filmstrip)</description>
+			<id>897687</id>
+			<type>image</type>
+			<posX>0</posX>
+			<posY>0</posY>
+			<width>1920</width>
+			<height>1080</height>
+			<keepaspectratio>no</keepaspectratio>
+			<centered>yes</centered>
+			<zoom>yes</zoom>
+			<texture>#fanarthandler.movie.backdrop2.selected</texture>  
+			<visible>[facadeview.list | facadeview.smallicons | facadeview.largeicons|facadeview.filmstrip|facadeview.coverflow | facadeview.playlist] + [control.isvisible(91919292)+control.isvisible(91919293)]</visible>
+			<animation effect="fade" time="300">visible</animation>
+			<animation effect="fade" time="300" delay="150">hidden</animation>
+			<animation effect="zoom" start="105,105" end="120,120" time="45000" tween="cubic" easing="inout" condition="!string.contains(#Avallanche.BackgroundAnimation, false)" pulse="true">Conditional</animation>
+			<animation effect="slide" start="0,0" end="5,5" time="6000" tween="sine" easing="inout" condition="!string.contains(#Avallanche.BackgroundAnimation, false)" pulse="true">Conditional</animation>
+			
+		</control>	
+
+		<control>
+			<description>NO FANART BACKGROUND</description>
+			<id>0</id>
+			<type>image</type>
+			<posX>0</posX>
+			<posY>0</posY>
+			<width>1920</width>
+			<height>1080</height>
+			<keepaspectratio>no</keepaspectratio>
+			<centered>yes</centered>
+			<zoom>yes</zoom>
+			<texture>hover_my videos.png</texture>
+			<visible>[facadeview.list | facadeview.smallicons | facadeview.largeicons|facadeview.filmstrip|facadeview.coverflow | facadeview.playlist] + !control.isvisible(91919293)</visible>
+			<animation effect="fade" time="300">visible</animation>
+			<animation effect="fade" time="300" delay="150">hidden</animation>
+			<animation effect="zoom" start="105,105" end="120,120" time="45000" tween="cubic" easing="inout" condition="!string.contains(#Avallanche.BackgroundAnimation, false)" pulse="true">Conditional</animation>
+			<animation effect="slide" start="0,0" end="5,5" time="6000" tween="sine" easing="inout" condition="!string.contains(#Avallanche.BackgroundAnimation, false)" pulse="true">Conditional</animation>
+			
+		</control>
+	</controls>
+</window>

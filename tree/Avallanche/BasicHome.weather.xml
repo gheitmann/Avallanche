@@ -1,0 +1,357 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<window>
+    
+	<controls>
+        						
+			<control>
+			<description>GROUP: BasicHome 5 Day Weather Forecast</description>
+			<type>group</type>
+			<dimColor>0xffffffff</dimColor>
+			<visible>plugin.isenabled(World Weather) + !string.contains(#Avallanche.5DayWeather, false)</visible>
+			<animation effect="fade" start="0" end="100" time="300" delay="350">WindowOpen</animation>
+			<animation effect="fade" start="100" end="0" time="0" delay="0">WindowClose</animation>
+       
+<!-- *** Weather Background*** -->	
+			<control>
+				<description>Weather BG</description>
+				<type>image</type>
+				<id>0</id>
+				<posX>1170</posX>
+				<posY>916</posY>
+				
+				<shouldCache>true</shouldCache>
+				<texture>basichome_weather-no.recordings.png</texture>
+				<visible>string.equals(#latestMediaHandler.tvrecordings.scheduled1.title,)</visible>
+			</control>		
+			
+			<control>
+				<description>Weather BG</description>
+				<type>image</type>
+				<id>0</id>
+				<posX>1170</posX>
+				<posY>916</posY>
+				<width>700</width>
+				<height>137</height>
+				<shouldCache>true</shouldCache>
+				<texture>basichome_weather_bg-1.2.recordingsmid.png</texture>
+				<visible>!string.equals(#latestMediaHandler.tvrecordings.scheduled1.title,) + string.equals(#latestMediaHandler.tvrecordings.scheduled3.title,)</visible>
+			</control>		
+			
+			<control>
+				<description>Weather BG</description>
+				<type>image</type>
+				<id>0</id>
+				<posX>1170</posX>
+				<posY>916</posY>
+				<width>700</width>
+				<height>137</height>
+				<shouldCache>true</shouldCache>
+				<texture>basichome_weather_bg-3.recordings-top.png</texture>
+				<visible>!string.equals(#latestMediaHandler.tvrecordings.scheduled3.title,)</visible>
+			</control>
+<!-- *** Weather Background End*** -->	
+
+<!-- *** Today *** -->
+			<control Style="BlueColor">
+				<description>Weather today name</description>
+				<type>label</type>
+				<id>0</id>
+				<posX>1185</posX>
+				<posY>920</posY>
+				<align>left</align>
+                		<font>font16</font>                			
+				<label>6030</label>
+			</control>
+            
+			<control>
+				<description>Weather today image</description>
+				<type>image</type>
+				<id>0</id>
+				<posX>1175</posX>
+				<posY>935</posY>
+				<height>140</height>
+				<width>140</width>
+				<shouldCache>true</shouldCache>
+				<texture>#WorldWeather.TodayIconImage</texture>
+			</control>
+
+			<control>
+				<description>Weather today condition</description>
+				<type>fadelabel</type>
+				<id>0</id>
+				<posX>1422</posX>
+				<posY>960</posY>
+				<width>237</width>
+				<align>right</align>
+                			<font>font11</font>
+                			<label>#WorldWeather.TodayCondition</label>
+			</control>
+
+			<control>
+				<description>Weather today max value</description>
+				<type>label</type>
+				<id>0</id>
+				<posX>1422</posX>
+				<posY>993</posY>
+				<align>right</align>                			
+				<label>#WorldWeather.ForecastDay0High</label>
+				<font>font11</font>
+			</control>
+
+			<control>
+				<description>Weather today min value</description>
+				<type>label</type>
+				<id>0</id>
+				<posX>1422</posX>
+				<posY>1020</posY>
+				<align>right</align>
+                		<textcolor>FF666666</textcolor>
+				<label>#WorldWeather.ForecastDay0Low</label>
+				<font>font11</font>
+			</control>	
+            
+            			            
+<!-- *** Current wind label *** -->
+            			<control>
+                			<description>current wind static label</description>
+                			<type>label</type>
+                			<id>0</id>
+                			<posX>1440</posX>
+                			<posY>917</posY>
+				<align>left</align>
+				<textcolor>FF6aa5cb</textcolor>
+                			<label>#WorldWeather.TranslationWind</label>
+                			<font>font6</font>                			
+                 		</control>
+            
+            			<control>
+                			<description>current wind label</description>
+                			<type>label</type>
+                			<id>0</id>
+                			<posX>1640</posX>
+                			<posY>917</posY>
+                			<align>right</align>					
+                			<label>#WorldWeather.TodayWindSpeed - #WorldWeather.TodayWindDirection</label>
+                			<font>font6</font>
+                		</control>
+            
+<!-- *** Current feels like label *** -->
+           			<control>
+                			<description>current feels like static label</description>
+                			<type>label</type>
+                			<id>0</id>
+                			<posX>1440</posX>
+                			<posY>937</posY>
+				<align>left</align>
+				<textcolor>FF6aa5cb</textcolor>
+                			<label>#WorldWeather.TranslationTemperatureFeelsLike</label>
+                			<font>font6</font>                			
+            			</control>
+            
+            			<control>
+                			<description>current feels like label</description>
+                			<type>fadelabel</type>
+                			<id>0</id>
+                			<posX>1640</posX>
+                			<posY>937</posY>
+				<align>right</align>					
+                			<label>#WorldWeather.TodayTemperatureFeelsLike</label>
+                			<font>font6</font>
+                	            	</control>
+            
+
+<!-- *** Sunrise *** -->
+           			<control>
+                			<description>sunrise static label</description>
+                			<type>label</type>
+                			<id>0</id>
+                			<posX>1660</posX>
+                			<posY>917</posY>
+				<align>left</align>
+				<textcolor>FF6aa5cb</textcolor>
+                			<label>#WorldWeather.TranslationSunrise</label>
+                			<font>font6</font>
+                			
+            			</control>
+            
+            			<control>
+                			<description>sunrise label</description>
+                			<type>label</type>
+                			<id>0</id>
+                			<posX>1847</posX>
+                			<posY>917</posY>
+				<align>right</align>					
+                			<label>#WorldWeather.LocationSunriseTime</label>
+                			<font>font6</font>
+                	            	</control>
+
+<!-- *** Sunset *** -->
+           			<control>
+                			<description>sunset static label</description>
+                			<type>label</type>
+                			<id>0</id>
+                			<posX>1660</posX>
+                			<posY>937</posY>
+				<align>left</align>
+				<textcolor>FF6aa5cb</textcolor>
+                			<label>#WorldWeather.TranslationSunset</label>
+                			<font>font6</font>                			
+            			</control>
+            
+            			<control>
+                			<description>sunset label</description>
+                			<type>label</type>
+                			<id>0</id>
+                			<posX>1847</posX>
+                			<posY>937</posY>
+				<align>right</align>					
+                			<label>#WorldWeather.LocationSunsetTime</label>
+                			<font>font6</font>
+                	            	</control>
+
+
+<!-- *** 1st day *** -->
+			<control>
+				<description>Weather 1st day image</description>
+				<type>image</type>
+				<id>0</id>
+				<posX>1465</posX>
+				<posY>960</posY>
+				<height>90</height>
+				<width>90</width>
+				<shouldCache>true</shouldCache>
+				<texture>#WorldWeather.ForecastDay1IconImage</texture>
+			</control>			
+
+			<control Style="BlueColor">
+				<description>Weather 1st day name</description>
+				<type>label</type>
+				<id>0</id>
+				<posX>1510</posX>
+				<posY>978</posY>
+                			<align>center</align>
+                			<label>#WorldWeather.ForecastDay1Day</label>
+				<font>font11</font>
+			</control>
+
+			<control>
+				<description>Weather 1st day min value</description>
+				<type>label</type>
+				<id>0</id>
+				<posX>1510</posX>
+				<posY>1033</posY>
+				<align>left</align>
+                			<textcolor>FF666666</textcolor>
+				<label> #WorldWeather.ForecastDay1Low</label>
+				<font>font6</font>
+			</control>			
+
+			<control>
+				<description>Weather 1st day max value</description>
+				<type>label</type>
+				<id>0</id>
+				<posX>1510</posX>
+				<posY>1033</posY>
+				<align>right</align>                			
+				<label>#WorldWeather.ForecastDay1High </label>
+				<font>font6</font>
+			</control>
+
+<!-- *** 2nd day *** -->
+			<control>
+				<description>Weather 2nd day image</description>
+				<type>image</type>
+				<id>0</id>
+				<posX>1608</posX>
+				<posY>960</posY>
+				<height>90</height>
+				<width>90</width>
+				<shouldCache>true</shouldCache>
+				<texture>#WorldWeather.ForecastDay2IconImage</texture>
+			</control>			
+
+			<control Style="BlueColor">
+				<description>Weather 2nd day name</description>
+				<type>label</type>
+				<id>0</id>
+				<posX>1653</posX>
+				<posY>978</posY>
+                			<align>center</align>
+                			<label>#WorldWeather.ForecastDay2Day</label>
+				<font>font11</font>
+			</control>
+
+			<control>
+				<description>Weather 2nd day min value</description>
+				<type>label</type>
+				<id>0</id>
+				<posX>1653</posX>
+				<posY>1033</posY>
+				<align>left</align>
+                			<textcolor>FF666666</textcolor>
+				<label> #WorldWeather.ForecastDay2Low</label>
+				<font>font6</font>
+			</control>			
+
+			<control>
+				<description>Weather 2nd day max value</description>
+				<type>label</type>
+				<id>0</id>
+				<posX>1653</posX>
+				<posY>1033</posY>
+				<align>right</align>                			
+				<label>#WorldWeather.ForecastDay2High </label>
+				<font>font6</font>
+			</control>
+
+<!-- *** 3rd day *** -->
+			<control>
+				<description>Weather 3rd day image</description>
+				<type>image</type>
+				<id>0</id>
+				<posX>1750</posX>
+				<posY>960</posY>
+				<height>90</height>
+				<width>90</width>
+				<shouldCache>true</shouldCache>
+				<texture>#WorldWeather.ForecastDay3IconImage</texture>
+			</control>			
+
+			<control Style="BlueColor">
+				<description>Weather 3rd day name</description>
+				<type>label</type>
+				<id>0</id>
+				<posX>1795</posX>
+				<posY>978</posY>
+                			<align>center</align>
+                			<label>#WorldWeather.ForecastDay3Day</label>
+				<font>font11</font>
+			</control>
+
+			<control>
+				<description>Weather 3rd day min value</description>
+				<type>label</type>
+				<id>0</id>
+				<posX>1795</posX>
+				<posY>1033</posY>
+				<align>left</align>
+                			<textcolor>FF666666</textcolor>
+				<label> #WorldWeather.ForecastDay3Low</label>
+				<font>font6</font>
+			</control>			
+
+			<control>
+				<description>Weather 3r day max value</description>
+				<type>label</type>
+				<id>0</id>
+				<posX>1795</posX>
+				<posY>1033</posY>
+				<align>right</align>                			
+				<label>#WorldWeather.ForecastDay3High </label>
+				<font>font6</font>
+			</control>
+
+		</control>		
+	
+	</controls>
+</window>

@@ -1,0 +1,528 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+<id>2005</id>
+<defaultcontrol>995122</defaultcontrol>
+<allowoverlay>no</allowoverlay>
+<controls>
+
+        <control>
+          <description>background image (not used!)</description>
+          <type>image</type>
+          <id>105</id>
+          <posX>2180</posX>
+          <posY>628</posY>
+          <width>1000</width>
+          <height>89</height>
+          <texture>blue.png</texture>
+          <visible>window.ispauseosdvisible|player.rewinding|player.forwarding</visible>
+        </control>
+
+		<control>
+			<description>background image when pause, forward, rewind</description>
+			<type>image</type>
+			<id>111</id>
+    			<posX>0</posX>
+    			<posY>960</posY>
+    			<width>1920</width>
+    			<height>105</height>
+    			<texture>osd_pause_bg.png</texture>
+			<visible>!window.isosdvisible+window.ispauseosdvisible+player.paused|player.rewinding|player.forwarding|control.isVisible(10)|control.isVisible(11)|control.isVisible(12)</visible>
+			<animation effect="fade" time="0" condition="![control.IsVisible(333)|control.IsVisible(992)|control.IsVisible(432)]">Conditional</animation>
+		</control>
+
+    
+
+
+
+
+
+
+
+
+
+
+
+
+
+<control>
+    		<type>label</type>
+    		<id>1</id>
+    		<description>Clock</description>
+		<type>fadelabel</type>
+		<width>390</width>
+		<height>24</height>
+    		<posX>1840</posX>
+    		<posY>970</posY>    	
+    		<font>font16</font>
+    		<align>right</align>
+    		<label>#time</label>
+		<visible>!window.isosdvisible+window.ispauseosdvisible+player.paused|player.rewinding|player.forwarding|control.isVisible(10)|control.isVisible(11)|control.isVisible(12)</visible>
+		<animation effect="fade" time="0" condition="![control.IsVisible(333)|control.IsVisible(992)|control.IsVisible(432)]">Conditional</animation>
+    	</control>
+  	    	   	
+  		<control>
+			<description>Movie Name</description>
+			<id>36</id>
+			<type>fadelabel</type>
+			<width>1600</width>
+			<height>24</height>
+			<posX>90</posX>
+			<posY>970</posY>
+			<font>font16</font>
+			<align>left</align>
+			<label>#Play.Current.Title</label>
+			<visible>!window.isosdvisible+window.ispauseosdvisible+player.paused|player.rewinding|player.forwarding|control.isVisible(10)|control.isVisible(11)|control.isVisible(12)</visible>
+			<animation effect="fade" time="0" condition="![control.IsVisible(333)|control.IsVisible(992)|control.IsVisible(432)]">Conditional</animation>
+		</control>
+    	
+    	
+
+    	<control>
+		<description>panel bg</description>
+		<type>image</type>
+		<id>16</id>
+		<posX>740</posX>
+    		<posY>925</posY>
+    		<width>436</width>
+    		<height>49</height>
+		<visible>!window.isosdvisible+window.ispauseosdvisible+player.paused|player.rewinding|player.forwarding|control.isVisible(10)|control.isVisible(11)|control.isVisible(12)</visible>
+		<texture>osd_panel.png</texture>
+		<animation effect="fade" time="0" condition="![control.IsVisible(333)|control.IsVisible(992)|control.IsVisible(432)]">Conditional</animation>
+	</control>
+
+	<control>
+    		<description>pause button</description>
+    		<type>image</type>
+    		<id>1</id>
+    		<posX>740</posX>
+    		<posY>929</posY>
+    		<width>436</width>
+    		<height>49</height>
+    		<texture>osd_pause.png</texture>
+    		<visible>!window.isosdvisible+window.ispauseosdvisible+player.paused</visible>
+    	</control>
+
+		<control>
+			<description>Progress Bar</description>
+			<type>progress</type>
+			<id>105</id>
+    			<posX>48</posX>
+			<posY>1013</posY>
+			<onlymidtexture>yes</onlymidtexture>
+      			<midwidth>1820</midwidth>
+      			<midheight>12</midheight>
+      			<midoffsetX>3</midoffsetX>
+      			<midoffsetY>3</midoffsetY>
+      			<midtexture>osd_progress.png</midtexture>
+			<label>#percentage</label>
+			<visible>control.isVisible(111)|control.isVisible(10)|control.isVisible(11)|control.isVisible(12)</visible>
+		</control>
+
+	<control>
+		<description>Remaining time</description>
+		<type>label</type>
+		<id>102</id>
+    		<posX>1840</posX>
+    		<posY>1025</posY>
+    		<label>#currentremaining</label>
+    		<align>right</align>
+    		<font>font10</font>
+		<visible>control.isVisible(111)|control.isVisible(10)|control.isVisible(11)|control.isVisible(12)</visible>
+	</control>
+
+	<control>
+		<description>Start Time Info</description>
+		<type>label</type>
+		<id>101</id>
+    		<posX>90</posX>
+    		<posY>1025</posY>
+    		<label>#currentplaytime</label>
+    		<align>left</align>
+    		<font>font10</font>
+		<visible>control.isVisible(111)|control.isVisible(10)|control.isVisible(11)|control.isVisible(12)</visible>
+		</control>
+
+    	<control>
+    		<description>row 1 label</description>
+    		<type>label</type>
+    		<id>10</id>
+    		<posX>720</posX>
+    		<posY>955</posY>
+    		<width>444</width>
+    		<font>font14</font>
+    		<align>center</align>
+    		<label>-</label>
+    	</control>
+    
+    	<control>
+    		<description>row 2 label</description>
+    		<type>label</type>
+    		<id>11</id>
+    		<posX>720</posX>
+    		<posY>955</posY>
+    		<width>444</width>
+    		<font>font14</font>
+    		<align>center</align>
+    		<label>-</label>
+    	</control>
+    
+    	<control>
+    		<description>row 3 label</description>
+    		<type>label</type>
+    		<id>12</id>
+    		<posX>720</posX>
+    		<posY>955</posY>
+    		<width>444</width>
+    		<font>font14</font>
+    		<align>center</align>
+    		<label>-</label>
+    	</control>
+
+	<control>
+		<description>2x image</description>
+		<type>image</type>
+		<id>17</id>
+		<posX>910</posX>
+		<posY>940</posY>
+		<width>111</width>
+		<height>26</height>
+		<visible>no</visible>
+		<texture>video+2x.png</texture>
+		<colordiffuse>White</colordiffuse>
+		<animation effect="fade" time="0" condition="![control.IsVisible(333)|control.IsVisible(992)|control.IsVisible(432)]">Conditional</animation>		
+	</control>
+
+	<control>
+		<description>4x image</description>
+		<type>image</type>
+		<id>18</id>
+		<posX>910</posX>
+		<posY>940</posY>
+		<width>111</width>
+		<height>26</height>
+		<visible>no</visible>
+		<texture>video+4x.png</texture>
+		<colordiffuse>White</colordiffuse>
+		<animation effect="fade" time="0" condition="![control.IsVisible(333)|control.IsVisible(992)|control.IsVisible(432)]">Conditional</animation>		
+	</control>
+
+	<control>
+		<description>8x image</description>
+		<type>image</type>
+		<id>19</id>
+		<posX>910</posX>
+		<posY>940</posY>
+		<width>111</width>
+		<height>26</height>
+		<visible>no</visible>
+		<texture>video+8x.png</texture>
+		<colordiffuse>White</colordiffuse>
+		<animation effect="fade" time="0" condition="![control.IsVisible(333)|control.IsVisible(992)|control.IsVisible(432)]">Conditional</animation>		
+	</control>
+
+	<control>
+		<description>16x image</description>
+		<type>image</type>
+		<id>20</id>
+		<posX>910</posX>
+		<posY>940</posY>
+		<width>111</width>
+		<height>26</height>
+		<visible>no</visible>
+		<texture>video+16x.png</texture>
+		<colordiffuse>White</colordiffuse>
+		<animation effect="fade" time="0" condition="![control.IsVisible(333)|control.IsVisible(992)|control.IsVisible(432)]">Conditional</animation>		
+	</control>
+
+	<control>
+		<description>32x image</description>
+		<type>image</type>
+		<id>21</id>
+		<posX>910</posX>
+		<posY>940</posY>
+		<width>111</width>
+		<height>26</height>
+		<visible>no</visible>
+		<texture>video+32x.png</texture>
+		<colordiffuse>White</colordiffuse>
+		<animation effect="fade" time="0" condition="![control.IsVisible(333)|control.IsVisible(992)|control.IsVisible(432)]">Conditional</animation>		
+	</control>
+
+	<control>
+		<description>- 2x image</description>
+		<type>image</type>
+		<id>23</id>
+		<posX>910</posX>
+		<posY>940</posY>
+		<width>111</width>
+		<height>26</height>
+		<visible>no</visible>
+		<texture>video-2x.png</texture>
+		<colordiffuse>White</colordiffuse>
+		<animation effect="fade" time="0" condition="![control.IsVisible(333)|control.IsVisible(992)|control.IsVisible(432)]">Conditional</animation>		
+	</control>
+
+	<control>
+		<description>- 4x image</description>
+		<type>image</type>
+		<id>24</id>
+		<posX>910</posX>
+		<posY>940</posY>
+		<width>111</width>
+		<height>26</height>
+		<visible>no</visible>
+		<texture>video-4x.png</texture>
+		<colordiffuse>White</colordiffuse>
+		<animation effect="fade" time="0" condition="![control.IsVisible(333)|control.IsVisible(992)|control.IsVisible(432)]">Conditional</animation>		
+	</control>
+
+	<control>
+		<description>- 8x image</description>
+		<type>image</type>
+		<id>25</id>
+		<posX>910</posX>
+		<posY>940</posY>
+		<width>111</width>
+		<height>26</height>
+		<visible>no</visible>
+		<texture>video-8x.png</texture>
+		<colordiffuse>White</colordiffuse>
+		<animation effect="fade" time="0" condition="![control.IsVisible(333)|control.IsVisible(992)|control.IsVisible(432)]">Conditional</animation>		
+	</control>
+
+	<control>
+		<description>- 16x image</description>
+		<type>image</type>
+		<id>26</id>
+		<posX>910</posX>
+		<posY>940</posY>
+		<width>111</width>
+		<height>26</height>
+		<visible>no</visible>
+		<texture>video-16x.png</texture>
+		<colordiffuse>White</colordiffuse>
+		<animation effect="fade" time="0" condition="![control.IsVisible(333)|control.IsVisible(992)|control.IsVisible(432)]">Conditional</animation>		
+	</control>
+
+	<control>
+		<description>- 32x image</description>
+		<type>image</type>
+		<id>27</id>
+		<posX>910</posX>
+		<posY>940</posY>
+		<width>111</width>
+		<height>26</height>
+		<visible>no</visible>
+		<texture>video-32x.png</texture>
+		<colordiffuse>White</colordiffuse>
+		<animation effect="fade" time="0" condition="![control.IsVisible(333)|control.IsVisible(992)|control.IsVisible(432)]">Conditional</animation>		
+	</control>
+
+	<control>
+		<type>image</type>
+		<id>500</id>
+		<posX>977</posX>
+		<posY>18</posY>
+		<width>32</width>
+		<height>32</height>
+		<texture>osdaudiomutenf.png</texture>
+		<colordiffuse>White</colordiffuse>
+		<visible>no</visible>
+		<animation effect="fade" time="0" condition="![control.IsVisible(333)|control.IsVisible(992)|control.IsVisible(432)]">Conditional</animation>		
+	</control>
+
+	<control>
+		<type>volumebar</type>
+		<id>501</id>
+		<posX>1062</posX>
+		<posY>60</posY>
+		<align>right</align>
+		<height>13</height>
+		<imageHeight>3</imageHeight>
+		<texture>volume.states.png</texture>
+		<colordiffuse>White</colordiffuse>
+		<visible>no</visible>
+		<animation effect="fade" time="0" condition="![control.IsVisible(333)|control.IsVisible(992)|control.IsVisible(432)]">Conditional</animation>		
+	</control>
+
+	<control>
+		<type>image</type>
+		<id>502</id>
+		<posX>1110</posX>
+		<posY>18</posY>
+		<width>48</width>
+		<height>48</height>
+		<texture>video.action.forbidden.png</texture>
+		<colordiffuse>White</colordiffuse>
+		<visible>no</visible>
+		<animation effect="fade" time="0" condition="![control.IsVisible(333)|control.IsVisible(992)|control.IsVisible(432)]">Conditional</animation>		
+	</control>
+
+<!-- Clear Art/Logo MePoTools-->
+
+    	<control>
+    		<description>DUMMY CONTROL FOR CLearArt/Logo VISIBILITY CONDITION</description>
+    		<type>label</type>
+    		<id>456852159</id>
+    		<posX>0</posX>
+    		<posY>0</posY>
+    		<width>1</width>
+    		<visible>!window.isosdvisible+window.ispauseosdvisible+player.paused|player.rewinding|player.forwarding|control.isVisible(10)|control.isVisible(11)|control.isVisible(12)</visible>
+    	</control>
+
+     	<control>
+     		<description>Series ClearArt</description>
+     		<type>image</type>
+     		<id>753951</id>
+     	    	<posX>1450</posX>
+      		<posY>762</posY>
+      		<width>407</width>
+      		<height>212</height>
+     		<texture>#TVSeries.Play.ClearArt</texture>
+     		<keepaspectratio>yes</keepaspectratio>
+     		<centered>yes</centered>
+       		<align>center</align>
+     		<zoom>no</zoom>
+     		<valign>top</valign>
+     		<visible>control.isVisible(456852159)</visible>
+     	</control>
+
+     	<control>
+     		<description>Series ClearLogo</description>
+     		<type>image</type>
+     		<id>753953</id>
+     	    	<posX>1450</posX>
+      		<posY>815</posY>
+      		<width>400</width>
+      		<height>155</height>
+     		<texture>#TVSeries.Play.ClearLogo</texture>     		
+     		<centered>yes</centered>
+       		<align>center</align>     		
+     		<valign>bottom</valign>
+     		<visible>control.isVisible(456852159) + !control.hasthumb(753951)</visible>
+     	</control>
+
+     	<control>
+     		<description>Moving Pictures/MyMovies ClearArt</description>
+     		<type>image</type>
+     		<id>3579515</id>
+     	    	<posX>1450</posX>
+      		<posY>762</posY>
+      		<width>407</width>
+      		<height>212</height>
+    		<texture>..\..\..\Thumbs\ClearArt\Movies\#Play.Current.IMDBNumber.png</texture>
+     		<keepaspectratio>yes</keepaspectratio>
+     		<centered>yes</centered>
+       		<align>center</align>
+     		<zoom>no</zoom>
+     		<valign>top</valign>
+     		<visible>control.isVisible(456852159)</visible>
+     	</control>
+
+     	<control>
+     		<description>Moving Pictures/MyMovies ClearLogo</description>
+     		<type>image</type>
+     		<id>1122</id>
+     	    	<posX>1450</posX>
+      		<posY>815</posY>
+      		<width>400</width>
+      		<height>155</height>
+    		<texture>..\..\..\Thumbs\ClearLogo\Movies\#Play.Current.IMDBNumber.png</texture>     		
+     		<centered>yes</centered>
+       		<align>center</align>     		
+     		<valign>bottom</valign>
+     		<visible>!control.hasthumb(3579515) + control.isVisible(456852159)</visible>
+     	</control>
+  	
+     	<control>
+     		<description>mvCentral ClearArt</description>
+     		<type>image</type>
+     		<id>0</id>
+     	    	<posX>1450</posX>
+      		<posY>815</posY>
+      		<width>407</width>
+      		<height>212</height>
+    		<texture>..\..\..\Thumbs\ClearArt\Music\#Play.Current.mvArtist.png</texture>
+     		<keepaspectratio>yes</keepaspectratio>
+     		<centered>yes</centered>
+       		<align>center</align>
+     		<valign>top</valign>
+     		<valign>top</valign>
+     		<visible>!string.equals(#Play.Current.mvArtist,)+control.isVisible(456852159)</visible>
+     	</control>
+
+     	<!-- ClearArt/ClearLogo DVDArt-->
+
+			<control>
+     		<description>Series ClearArt</description>
+     		<type>image</type>
+     		<id>753952</id>
+     	    	<posX>1450</posX>
+      		<posY>762</posY>
+      		<width>407</width>
+      		<height>212</height>
+     		<texture>#TVSeries.Play.DVDArt.ClearArt</texture>
+     		<keepaspectratio>yes</keepaspectratio>
+     		<centered>yes</centered>
+       		<align>center</align>
+     		<zoom>no</zoom>
+     		<valign>top</valign>
+     		<visible>control.isVisible(456852159) + ![control.hasthumb(753951) | control.hasthumb(753953)]</visible>
+     	</control>
+		
+		<control>
+     		<description>Series ClearLogo</description>
+     		<type>image</type>
+     		<id>0</id>
+     	    	<posX>1450</posX>
+      		<posY>815</posY>
+      		<width>400</width>
+      		<height>155</height>
+     		<texture>#TVSeries.Play.DVDArt.ClearLogo</texture>     		
+     		<centered>yes</centered>
+       		<align>center</align>     		
+     		<valign>bottom</valign>
+     		<visible>control.isVisible(456852159) + ![control.hasthumb(753951) | control.hasthumb(753952) | control.hasthumb(753953)]</visible>
+     	</control>
+
+	<control>
+     		<description>Moving Pictures/MyMovies ClearArt</description>
+     		<type>image</type>
+     		<id>3579526</id>
+     	    	<posX>1450</posX>
+      		<posY>762</posY>
+      		<width>407</width>
+      		<height>212</height>
+    		<texture>#MovingPictures.ClearArt\#Play.Current.IMDBNumber.png</texture>
+     		<keepaspectratio>yes</keepaspectratio>
+     		<centered>yes</centered>
+       		<align>center</align>
+     		<zoom>no</zoom>
+     		<valign>top</valign>
+     		<visible>control.isVisible(456852159) + ![control.hasthumb(3579515) | control.hasthumb(753951) | control.hasthumb(159352) | control.hasthumb(753953) | control.hasthumb(753952) | control.hasthumb(1122)]</visible>
+     	</control>
+
+     	<control>
+     		<description>Moving Pictures/MyMovies ClearLogo</description>
+     		<type>image</type>
+     		<id>0</id>
+     	    	<posX>1450</posX>
+      		<posY>815</posY>
+      		<width>400</width>
+      		<height>155</height>
+    		<texture>#MovingPictures.ClearLogo\#Play.Current.IMDBNumber.png</texture>     		
+     		<centered>yes</centered>
+       		<align>center</align>     		
+     		<valign>bottom</valign>
+     		<visible>control.isVisible(456852159) + ![control.hasthumb(3579515) | control.hasthumb(753951) | control.hasthumb(3579526) | control.hasthumb(159352) | control.hasthumb(753953) | control.hasthumb(753952) | control.hasthumb(1122)] + !control.isVisible(10)</visible>
+     	</control>
+
+		
+
+     				
+	
+	<import>mvCentral.PlayStart.xml</import>
+	
+	
+</controls>
+</window>

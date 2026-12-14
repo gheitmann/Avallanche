@@ -1,0 +1,231 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<window>
+  <controls>
+
+
+    <!--            :: BACKGROUNDS ::           	 -->
+
+		 <control>
+			<description>background listview</description>
+			<type>image</type>
+			<id>1</id>
+			<posX>0</posX>
+			<posY>0</posY>
+			<width>1920</width>
+			<height>1080</height>
+			<texture>overlay.png</texture>
+			<visible>[facadeview.list | facadeview.smallicons | facadeview.largeicons] + Control.IsVisible(50)</visible>	  		
+		</control>
+	
+		<control>
+			<description>background listview poster enabled</description>
+			<type>image</type>
+			<id>1</id>
+			<posX>8</posX>
+			<posY>120</posY>
+			<width>1200</width>
+			<height>590</height>
+			<texture>viewport_poster_short.png</texture>
+			<visible>[facadeview.list | facadeview.playlist] + Control.IsVisible(50)+Control.HasThumb(60)</visible>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="0">WindowClose</animation>
+			<animation effect="slide" time="250" start="-1890,0">WindowOpen</animation>
+			<animation effect="slide" time="250" end="-1890,0">WindowClose</animation>
+				
+				
+		</control>
+		
+<!--            :: Cover with CDArt ::           	 -->
+
+		
+
+		<control>			
+			<description>Cover Art Frame Back</description>
+			<type>image</type>
+			<id>123</id>
+			<posX>593</posX>
+			<posY>188</posY>
+			<width>390</width>
+			<height>490</height>
+			<texture mask="poster_mask.png">video_filmstrip_frame_back.png</texture>
+			<visible>facadeview.list+Control.IsVisible(50)+Control.HasThumb(60)+control.HasThumb(564)</visible>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+			<animation effect="slide" time="250" start="-1890,0">WindowOpen</animation>
+			<animation effect="slide" time="250" end="-1890,0">WindowClose</animation>
+			
+ 		</control>
+
+		<control>
+                        <description>Rotating blank disc</description>
+                        <type>image</type>
+                        <id>0</id>
+                        <posX>781</posX>
+                        <posY>246</posY>
+                        <width>378</width>
+                        <height>378</height>
+                        <texture>..\..\..\thumbs\CDArt\Movies\cd.png</texture>
+                        <keepaspectratio>yes</keepaspectratio>
+                        <visible>facadeview.list+Control.IsVisible(50)+control.HasThumb(564)</visible>
+			<animation effect="slide" start="-150" end="0" time="2900" delay="1900" tween="back" condition="Control.IsVisible(123)" reversible="false">conditional</animation>
+			<animation effect="slide" start="0" end="800" time="150" delay="4000" reversible="false">hidden</animation>			
+			<animation effect="rotate" delay="0" end="-360" centre="475,258" time="9000" loop="true" condition="true">Conditional</animation>                       
+			<animation effect="fade" start="100" end="0" time="0" condition="![facadeview.list+Control.IsVisible(50)+control.HasThumb(564)]" reversible="false">conditional</animation>
+			
+               </control>      
+		
+		    	    
+               					
+                <control>
+                        <description>Rotating Movie disc</description>
+                        <type>image</type>
+                        <id>564</id>
+                        <posX>785</posX>
+                        <posY>249</posY>
+                        <width>370</width>
+                        <height>370</height>
+                        <texture mask="cd_mask.png">..\..\..\thumbs\Emulators 2\Games\CDArt\#Emulators2.CurrentItem.title.jpg</texture>
+                        <keepaspectratio>yes</keepaspectratio>
+                        <visible>facadeview.list+Control.IsVisible(50)</visible>
+			<animation effect="slide" start="-150" end="0" time="2900" delay="1900" tween="back" condition="Control.IsVisible(123)" reversible="false">conditional</animation>
+			<animation effect="slide" start="0" end="800" time="150" delay="4000" reversible="false">hidden</animation>			
+			<animation effect="rotate" delay="0" end="-360" centre="475,258" time="9000" loop="true" condition="true">Conditional</animation>                       
+			<animation effect="fade" start="100" end="0" time="0" condition="![facadeview.list+Control.IsVisible(50)]" reversible="false">conditional</animation>
+			
+				       
+                </control>		
+
+		<control>
+			<description>Cover Art</description>
+			<type>image</type>
+			<id>60</id>
+			<posX>635</posX>
+			<posY>189</posY>
+			<width>343</width>
+			<height>478</height>			
+			<texture mask="poster_mask.png">#Emulators2.CurrentItem.coverpath</texture>			
+			<visible>facadeview.list+Control.IsVisible(50)+control.HasThumb(564)</visible>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+			<animation effect="slide" time="250" start="-1890,0">WindowOpen</animation>
+			<animation effect="slide" time="250" end="-1890,0">WindowClose</animation>
+      			<animation effect="rotatey" start="0" end="20" center="500,-25" ease="easeout" time="1700" delay="350" condition="Control.IsVisible(123)" reversible="false">conditional</animation>
+			
+		</control>
+		
+		<control>			
+			<description>Cover Art Frame</description>
+			<type>image</type>
+			<id>0</id>
+			<posX>593</posX>
+			<posY>184</posY>
+			<width>390</width>
+			<height>490</height>
+			<texture mask="poster_mask.png">video_filmstrip_frame.png</texture>
+			<visible>facadeview.list+Control.IsVisible(50)+Control.HasThumb(60)+control.HasThumb(564)</visible>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+			<animation effect="slide" time="250" start="-1890,0">WindowOpen</animation>
+			<animation effect="slide" time="250" end="-1890,0">WindowClose</animation>				
+      			<animation effect="rotatey" start="0" end="20" center="500,-25" ease="easeout" time="1700" delay="350" condition="Control.IsVisible(123)" reversible="false">conditional</animation>
+			
+		</control>
+
+
+ <!--            :: Cover without CDArt ::           	 -->  
+
+		<control>
+			<description>Cover Art</description>
+			<type>image</type>
+			<id>61</id>
+			<posX>635</posX>
+			<posY>189</posY>
+			<width>343</width>
+			<height>478</height>			
+			<texture mask="poster_mask.png">#Emulators2.CurrentItem.coverpath</texture>			
+			<visible>facadeview.list+Control.IsVisible(50)+!control.HasThumb(564)</visible>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+			<animation effect="slide" time="250" start="-1890,0">WindowOpen</animation>
+			<animation effect="slide" time="250" end="-1890,0">WindowClose</animation>
+      			
+			
+		</control>
+		
+		
+
+		<control>			
+			<description>Cover Art Frame</description>
+			<type>image</type>
+			<id>0</id>
+			<posX>593</posX>
+			<posY>184</posY>
+			<width>390</width>
+			<height>490</height>
+			<texture mask="poster_mask.png">video_filmstrip_frame.png</texture>
+			<visible>facadeview.list+Control.IsVisible(50)+Control.HasThumb(61)+!control.HasThumb(564)</visible>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+			<animation effect="slide" time="250" start="-1890,0">WindowOpen</animation>
+			<animation effect="slide" time="250" end="-1890,0">WindowClose</animation>				
+      			
+			
+		</control> 
+
+
+		<control>
+			<description>background listview</description>
+			<type>image</type>
+			<id>2020</id>
+			<posX>-2</posX>
+			<posY>92</posY>
+			<width>1893</width>
+			<height>645</height>
+			<texture>viewport_noposter_short.png</texture>
+			<visible>facadeview.list + Control.IsVisible(50)</visible>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+			<animation effect="slide" time="250" start="-1890,0">WindowOpen</animation>
+			<animation effect="slide" time="250" end="-1890,0">WindowClose</animation>
+			
+		</control>
+
+		
+
+		<control>
+			<description>viewport thumbs</description>
+			<type>image</type>
+			<id>2021</id>
+			<posX>1</posX>
+			<posY>92</posY>
+			<width>1893</width>
+			<height>645</height>
+			<texture>viewport_thumbs_short.png</texture>
+			<visible>[facadeview.smallicons | facadeview.largeicons] + Control.IsVisible(50)</visible>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+			<animation effect="slide" time="250" start="-1890,0">WindowOpen</animation>
+			<animation effect="slide" time="250" end="-1890,0">WindowClose</animation>
+		</control>
+
+		<control>
+			<description>filmstrip overlay</description>
+			<type>image</type>
+			<id>1</id>
+			<posX>0</posX>
+			<posY>0</posY>
+			<width>1920</width>
+			<height>1080</height>
+			<texture>filmstrip_fanart_overlay.png</texture>
+			<visible>[facadeview.coverflow | facadeview.filmstrip] + Control.IsVisible(50)</visible> 
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+			<animation effect="slide" time="250" start="-1890,0">WindowOpen</animation>
+			<animation effect="slide" time="250" end="-1890,0">WindowClose</animation>		
+		</control>
+			
+		
+
+				
+	</controls>
+</window>

@@ -1,0 +1,439 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+	<controls>
+
+		<control>
+			<description>DUMMY CONTROLL FOR FANART 1 RANDOM VISIBILITY CONDITION</description>
+			<type>label</type>
+			<id>91919297</id>
+			<posX>0</posX>
+			<posY>0</posY>
+			<width>1</width>
+		</control>
+
+		<control>
+			<description>DUMMY CONTROLL FOR FANART 2 RANDOM VISIBILITY CONDITION</description>
+			<type>label</type>
+			<id>91919298</id>
+			<posX>0</posX>
+			<posY>0</posY>
+			<width>1</width>
+		</control>
+
+		<!--            :: Series ::            -->
+
+		<control>
+			<description>FanartHandler Series 1</description>
+			<type>image</type>
+			<id>0</id>
+			<posX>0</posX>
+			<posY>170</posY>
+			<width>1860</width>
+			<height>1051</height>
+			<visible>control.isvisible(91919297) + string.contains(#bgimage,series) + [!control.isvisible(1188773341) | string.equals(#Avallanche.basichomeHide,yes)]</visible>
+			<animation effect="fade" start="30" end="100" time="450" reversible="false">Visible</animation>
+			<animation effect="fade" start="100" end="0" time="0"  reversible="false">Hidden</animation>									
+			<animation effect="zoom" start="105,105" end="120,120" time="45000" tween="cubic" easing="inout" condition="!string.contains(#Avallanche.BackgroundAnimation, false)" pulse="true">Conditional</animation>
+			<animation effect="slide" start="0,0" end="5,5" time="6000" tween="sine" easing="inout" condition="!string.contains(#Avallanche.BackgroundAnimation, false)" pulse="true">Conditional</animation>
+					
+			<texture>#fanarthandler.tvseries.backdrop1.any</texture>
+		</control>
+
+		<control>
+			<description>FanartHandler Series 2</description>
+			<type>image</type>
+			<id>0</id>
+			<posX>0</posX>
+			<posY>170</posY>
+			<width>1860</width>
+			<height>1051</height>
+			<visible>control.isvisible(91919298) + string.contains(#bgimage,series) + [!control.isvisible(1188773341) | string.equals(#Avallanche.basichomeHide,yes)]</visible>
+			<animation effect="fade" start="30" end="100" time="450" reversible="false">Visible</animation>
+			<animation effect="fade" start="100" end="0" time="0"  reversible="false">Hidden</animation>									
+			<animation effect="zoom" start="105,105" end="120,120" time="45000" tween="cubic" easing="inout" condition="!string.contains(#Avallanche.BackgroundAnimation, false)" pulse="true">Conditional</animation>
+			<animation effect="slide" start="0,0" end="5,5" time="6000" tween="sine" easing="inout" condition="!string.contains(#Avallanche.BackgroundAnimation, false)" pulse="true">Conditional</animation>
+					
+			<texture>#fanarthandler.tvseries.backdrop2.any</texture>
+		</control> 
+
+		<!--            :: MovingPictures ::            -->
+		
+		<control>
+			<description>FanartHandler MovingPictures 1</description>
+			<type>image</type>
+			<id>0</id>
+			<posX>0</posX>
+			<posY>170</posY>
+			<width>1860</width>
+			<height>1051</height>
+			<visible>control.isvisible(91919297) + string.contains(#bgimage,movingpicture) + [!control.isvisible(1188773341) | string.equals(#Avallanche.basichomeHide,yes)]</visible>
+			<animation effect="fade" start="30" end="100" time="450" reversible="false">Visible</animation>
+			<animation effect="fade" start="100" end="0" time="0"  reversible="false">Hidden</animation>									
+			<animation effect="zoom" start="105,105" end="120,120" time="45000" tween="cubic" easing="inout" condition="!string.contains(#Avallanche.BackgroundAnimation, false)" pulse="true">Conditional</animation>
+			<animation effect="slide" start="0,0" end="5,5" time="6000" tween="sine" easing="inout" condition="!string.contains(#Avallanche.BackgroundAnimation, false)" pulse="true">Conditional</animation>
+			<animation effect="fade" start="0" end="100" time="100">WindowOpen</animation>
+			<animation effect="fade" start="100" end="0" time="0">WindowClose</animation>		
+			<texture>#fanarthandler.movingpicture.backdrop1.any</texture>
+		</control>
+
+		<control>
+			<description>FanartHandler MovingPictures 2</description>
+			<type>image</type>
+			<id>0</id>
+			<posX>0</posX>
+			<posY>170</posY>
+			<width>1860</width>
+			<height>1051</height>
+			<visible>control.isvisible(91919298) + string.contains(#bgimage,movingpicture) + [!control.isvisible(1188773341) | string.equals(#Avallanche.basichomeHide,yes)]</visible>
+			<animation effect="fade" start="30" end="100" time="450" reversible="false">Visible</animation>
+			<animation effect="fade" start="100" end="0" time="0"  reversible="false">Hidden</animation>									
+			<animation effect="zoom" start="105,105" end="120,120" time="45000" tween="cubic" easing="inout" condition="!string.contains(#Avallanche.BackgroundAnimation, false)" pulse="true">Conditional</animation>
+			<animation effect="slide" start="0,0" end="5,5" time="6000" tween="sine" easing="inout" condition="!string.contains(#Avallanche.BackgroundAnimation, false)" pulse="true">Conditional</animation>
+			<animation effect="fade" start="0" end="100" time="100">WindowOpen</animation>
+			<animation effect="fade" start="100" end="0" time="0">WindowClose</animation>		
+			<texture>#fanarthandler.movingpicture.backdrop1.any</texture>
+		</control>
+
+		
+ 
+		
+		<!--            :: Movies ::            -->
+
+		<control>
+			<description>FanartHandler Movies 1</description>
+			<type>image</type>
+			<id>0</id>
+			<posX>0</posX>
+			<posY>170</posY>
+			<width>1860</width>
+			<height>1051</height>
+			<visible>control.isvisible(91919297) + string.contains(#bgimage,movies (user)) + [!control.isvisible(1188773341) | string.equals(#Avallanche.basichomeHide,yes)]</visible>
+			<animation effect="fade" start="30" end="100" time="450" reversible="false">Visible</animation>
+			<animation effect="fade" start="100" end="0" time="0"  reversible="false">Hidden</animation>									
+			<animation effect="zoom" start="105,105" end="120,120" time="45000" tween="cubic" easing="inout" condition="!string.contains(#Avallanche.BackgroundAnimation, false)" pulse="true">Conditional</animation>
+			<animation effect="slide" start="0,0" end="5,5" time="6000" tween="sine" easing="inout" condition="!string.contains(#Avallanche.BackgroundAnimation, false)" pulse="true">Conditional</animation>
+			<animation effect="fade" start="0" end="100" time="100">WindowOpen</animation>
+			<animation effect="fade" start="100" end="0" time="0">WindowClose</animation>		
+			<texture>#fanarthandler.movie.userdef.backdrop1.any</texture>
+		</control>
+
+		<control>
+			<description>FanartHandler Movies 2</description>
+			<type>image</type>
+			<id>0</id>
+			<posX>0</posX>
+			<posY>170</posY>
+			<width>1860</width>
+			<height>1051</height>
+			<visible>control.isvisible(91919298) + string.contains(#bgimage,movies (user)) + [!control.isvisible(1188773341) | string.equals(#Avallanche.basichomeHide,yes)]</visible>
+			<animation effect="fade" start="30" end="100" time="450" reversible="false">Visible</animation>
+			<animation effect="fade" start="100" end="0" time="0"  reversible="false">Hidden</animation>									
+			<animation effect="zoom" start="105,105" end="120,120" time="45000" tween="cubic" easing="inout" condition="!string.contains(#Avallanche.BackgroundAnimation, false)" pulse="true">Conditional</animation>
+			<animation effect="slide" start="0,0" end="5,5" time="6000" tween="sine" easing="inout" condition="!string.contains(#Avallanche.BackgroundAnimation, false)" pulse="true">Conditional</animation>
+			<animation effect="fade" start="0" end="100" time="100">WindowOpen</animation>
+			<animation effect="fade" start="100" end="0" time="0">WindowClose</animation>		
+			<texture>#fanarthandler.movie.userdef.backdrop2.any</texture>
+		</control> 
+
+		<control>
+			<description>FanartHandler Movies 1</description>
+			<type>image</type>
+			<id>0</id>
+			<posX>0</posX>
+			<posY>170</posY>
+			<width>1860</width>
+			<height>1051</height>
+			<visible>control.isvisible(91919297) + string.contains(#bgimage,movies (scraped)) + [!control.isvisible(1188773341) | string.equals(#Avallanche.basichomeHide,yes)]</visible>
+			<animation effect="fade" start="30" end="100" time="450" reversible="false">Visible</animation>
+			<animation effect="fade" start="100" end="0" time="0"  reversible="false">Hidden</animation>									
+			<animation effect="zoom" start="105,105" end="120,120" time="45000" tween="cubic" easing="inout" condition="!string.contains(#Avallanche.BackgroundAnimation, false)" pulse="true">Conditional</animation>
+			<animation effect="slide" start="0,0" end="5,5" time="6000" tween="sine" easing="inout" condition="!string.contains(#Avallanche.BackgroundAnimation, false)" pulse="true">Conditional</animation>
+			<animation effect="fade" start="0" end="100" time="100">WindowOpen</animation>
+			<animation effect="fade" start="100" end="0" time="0">WindowClose</animation>		
+			<texture>#fanarthandler.movie.scraper.backdrop1.any</texture>
+		</control>
+
+		<control>
+			<description>FanartHandler Movies 2</description>
+			<type>image</type>
+			<id>0</id>
+			<posX>0</posX>
+			<posY>170</posY>
+			<width>1860</width>
+			<height>1051</height>
+			<visible>control.isvisible(91919298) + string.contains(#bgimage,movies (scraped)) + [!control.isvisible(1188773341) | string.equals(#Avallanche.basichomeHide,yes)]</visible>
+			<animation effect="fade" start="30" end="100" time="450" reversible="false">Visible</animation>
+			<animation effect="fade" start="100" end="0" time="0"  reversible="false">Hidden</animation>									
+			<animation effect="zoom" start="105,105" end="120,120" time="45000" tween="cubic" easing="inout" condition="!string.contains(#Avallanche.BackgroundAnimation, false)" pulse="true">Conditional</animation>
+			<animation effect="slide" start="0,0" end="5,5" time="6000" tween="sine" easing="inout" condition="!string.contains(#Avallanche.BackgroundAnimation, false)" pulse="true">Conditional</animation>
+			<animation effect="fade" start="0" end="100" time="100">WindowOpen</animation>
+			<animation effect="fade" start="100" end="0" time="0">WindowClose</animation>		
+			<texture>#fanarthandler.movie.scraper.backdrop2.any</texture>
+		</control> 		
+
+		<!--            :: Music ::            -->
+
+		<control>
+			<description>FanartHandler Music 1</description>
+			<type>image</type>
+			<id>0</id>
+			<posX>0</posX>
+			<posY>170</posY>
+			<width>1860</width>
+			<height>1051</height>
+			<visible>control.isvisible(91919297) + string.contains(#bgimage,music (user)) + [!control.isvisible(1188773341) | string.equals(#Avallanche.basichomeHide,yes)]</visible>
+			<animation effect="fade" start="30" end="100" time="450" reversible="false">Visible</animation>
+			<animation effect="fade" start="100" end="0" time="0"  reversible="false">Hidden</animation>									
+			<animation effect="zoom" start="105,105" end="120,120" time="45000" tween="cubic" easing="inout" condition="!string.contains(#Avallanche.BackgroundAnimation, false)" pulse="true">Conditional</animation>
+			<animation effect="slide" start="0,0" end="5,5" time="6000" tween="sine" easing="inout" condition="!string.contains(#Avallanche.BackgroundAnimation, false)" pulse="true">Conditional</animation>
+			<animation effect="fade" start="0" end="100" time="100">WindowOpen</animation>
+			<animation effect="fade" start="100" end="0" time="0">WindowClose</animation>		
+			<texture>#fanarthandler.music.userdef.backdrop1.any</texture>
+		</control>
+
+		<control>
+			<description>FanartHandler Music 2</description>
+			<type>image</type>
+			<id>0</id>
+			<posX>0</posX>
+			<posY>170</posY>
+			<width>1860</width>
+			<height>1051</height>
+			<visible>control.isvisible(91919298) + string.contains(#bgimage,music (user)) + [!control.isvisible(1188773341) | string.equals(#Avallanche.basichomeHide,yes)]</visible>
+			<animation effect="fade" start="30" end="100" time="450" reversible="false">Visible</animation>
+			<animation effect="fade" start="100" end="0" time="0"  reversible="false">Hidden</animation>									
+			<animation effect="zoom" start="105,105" end="120,120" time="45000" tween="cubic" easing="inout" condition="!string.contains(#Avallanche.BackgroundAnimation, false)" pulse="true">Conditional</animation>
+			<animation effect="slide" start="0,0" end="5,5" time="6000" tween="sine" easing="inout" condition="!string.contains(#Avallanche.BackgroundAnimation, false)" pulse="true">Conditional</animation>
+			<animation effect="fade" start="0" end="100" time="100">WindowOpen</animation>
+			<animation effect="fade" start="100" end="0" time="0">WindowClose</animation>		
+			<texture>#fanarthandler.music.userdef.backdrop2.any</texture>
+		</control> 
+
+		<control>
+			<description>FanartHandler Music 1</description>
+			<type>image</type>
+			<id>0</id>
+			<posX>0</posX>
+			<posY>170</posY>
+			<width>1860</width>
+			<height>1051</height>
+			<visible>control.isvisible(91919297) + string.contains(#bgimage,music (scraped)) + [!control.isvisible(1188773341) | string.equals(#Avallanche.basichomeHide,yes)]</visible>
+			<animation effect="fade" start="30" end="100" time="450" reversible="false">Visible</animation>
+			<animation effect="fade" start="100" end="0" time="0"  reversible="false">Hidden</animation>									
+			<animation effect="zoom" start="105,105" end="120,120" time="45000" tween="cubic" easing="inout" condition="!string.contains(#Avallanche.BackgroundAnimation, false)" pulse="true">Conditional</animation>
+			<animation effect="slide" start="0,0" end="5,5" time="6000" tween="sine" easing="inout" condition="!string.contains(#Avallanche.BackgroundAnimation, false)" pulse="true">Conditional</animation>
+			<animation effect="fade" start="0" end="100" time="100">WindowOpen</animation>
+			<animation effect="fade" start="100" end="0" time="0">WindowClose</animation>		
+			<texture>#fanarthandler.music.scraper.backdrop1.any</texture>
+		</control>
+
+		<control>
+			<description>FanartHandler Music 2</description>
+			<type>image</type>
+			<id>0</id>
+			<posX>0</posX>
+			<posY>170</posY>
+			<width>1860</width>
+			<height>1051</height>
+			<visible>control.isvisible(91919298) + string.contains(#bgimage,music (scraped)) + [!control.isvisible(1188773341) | string.equals(#Avallanche.basichomeHide,yes)]</visible>
+			<animation effect="fade" start="30" end="100" time="450" reversible="false">Visible</animation>
+			<animation effect="fade" start="100" end="0" time="0"  reversible="false">Hidden</animation>									
+			<animation effect="zoom" start="105,105" end="120,120" time="45000" tween="cubic" easing="inout" condition="!string.contains(#Avallanche.BackgroundAnimation, false)" pulse="true">Conditional</animation>
+			<animation effect="slide" start="0,0" end="5,5" time="6000" tween="sine" easing="inout" condition="!string.contains(#Avallanche.BackgroundAnimation, false)" pulse="true">Conditional</animation>
+			<animation effect="fade" start="0" end="100" time="100">WindowOpen</animation>
+			<animation effect="fade" start="100" end="0" time="0">WindowClose</animation>		
+			<texture>#fanarthandler.music.scraper.backdrop2.any</texture>
+		</control>		
+
+		<!--            :: TV ::            -->
+
+		<control>
+			<description>FanartHandler TV 1</description>
+			<type>image</type>
+			<id>0</id>
+			<posX>0</posX>
+			<posY>170</posY>
+			<width>1860</width>
+			<height>1051</height>
+			<visible>control.isvisible(91919297) + string.contains(#bgimage,tv) + [!control.isvisible(1188773341) | string.equals(#Avallanche.basichomeHide,yes)]</visible>
+			<animation effect="fade" start="30" end="100" time="450" reversible="false">Visible</animation>
+			<animation effect="fade" start="100" end="0" time="0"  reversible="false">Hidden</animation>									
+			<animation effect="zoom" start="105,105" end="120,120" time="45000" tween="cubic" easing="inout" condition="!string.contains(#Avallanche.BackgroundAnimation, false)" pulse="true">Conditional</animation>
+			<animation effect="slide" start="0,0" end="5,5" time="6000" tween="sine" easing="inout" condition="!string.contains(#Avallanche.BackgroundAnimation, false)" pulse="true">Conditional</animation>
+			<animation effect="fade" start="0" end="100" time="100">WindowOpen</animation>
+			<animation effect="fade" start="100" end="0" time="0">WindowClose</animation>		
+			<texture>#fanarthandler.tv.userdef.backdrop1.any</texture>
+		</control>
+
+		<control>
+			<description>FanartHandler TV 2</description>
+			<type>image</type>
+			<id>0</id>
+			<posX>0</posX>
+			<posY>170</posY>
+			<width>1860</width>
+			<height>1051</height>
+			<visible>control.isvisible(91919298) + string.contains(#bgimage,tv) + [!control.isvisible(1188773341) | string.equals(#Avallanche.basichomeHide,yes)]</visible>
+			<animation effect="fade" start="30" end="100" time="450" reversible="false">Visible</animation>
+			<animation effect="fade" start="100" end="0" time="0"  reversible="false">Hidden</animation>									
+			<animation effect="zoom" start="105,105" end="120,120" time="45000" tween="cubic" easing="inout" condition="!string.contains(#Avallanche.BackgroundAnimation, false)" pulse="true">Conditional</animation>
+			<animation effect="slide" start="0,0" end="5,5" time="6000" tween="sine" easing="inout" condition="!string.contains(#Avallanche.BackgroundAnimation, false)" pulse="true">Conditional</animation>
+			<animation effect="fade" start="0" end="100" time="100">WindowOpen</animation>
+			<animation effect="fade" start="100" end="0" time="0">WindowClose</animation>		
+			<texture>#fanarthandler.tv.userdef.backdrop2.any</texture>
+		</control> 
+
+		<!--            :: Pictures ::            -->
+
+		<control>
+			<description>FanartHandler Pictures 1</description>
+			<type>image</type>
+			<id>0</id>
+			<posX>0</posX>
+			<posY>170</posY>
+			<width>1860</width>
+			<height>1051</height>
+			<visible>control.isvisible(91919297) + string.equals(#bgimage,pictures) + [!control.isvisible(1188773341) | string.equals(#Avallanche.basichomeHide,yes)]</visible>
+			<animation effect="fade" start="30" end="100" time="450" reversible="false">Visible</animation>
+			<animation effect="fade" start="100" end="0" time="0"  reversible="false">Hidden</animation>									
+			<animation effect="zoom" start="105,105" end="120,120" time="45000" tween="cubic" easing="inout" condition="!string.contains(#Avallanche.BackgroundAnimation, false)" pulse="true">Conditional</animation>
+			<animation effect="slide" start="0,0" end="5,5" time="6000" tween="sine" easing="inout" condition="!string.contains(#Avallanche.BackgroundAnimation, false)" pulse="true">Conditional</animation>
+			<animation effect="fade" start="0" end="100" time="100">WindowOpen</animation>
+			<animation effect="fade" start="100" end="0" time="0">WindowClose</animation>		
+			<texture>#fanarthandler.picture.userdef.backdrop1.any</texture>
+		</control>
+
+		<control>
+			<description>FanartHandler Pictures 2</description>
+			<type>image</type>
+			<id>0</id>
+			<posX>0</posX>
+			<posY>170</posY>
+			<width>1860</width>
+			<height>1051</height>
+			<visible>control.isvisible(91919298) + string.equals(#bgimage,pictures) + [!control.isvisible(1188773341) | string.equals(#Avallanche.basichomeHide,yes)]</visible>
+			<animation effect="fade" start="30" end="100" time="450" reversible="false">Visible</animation>
+			<animation effect="fade" start="100" end="0" time="0"  reversible="false">Hidden</animation>									
+			<animation effect="zoom" start="105,105" end="120,120" time="45000" tween="cubic" easing="inout" condition="!string.contains(#Avallanche.BackgroundAnimation, false)" pulse="true">Conditional</animation>
+			<animation effect="slide" start="0,0" end="5,5" time="6000" tween="sine" easing="inout" condition="!string.contains(#Avallanche.BackgroundAnimation, false)" pulse="true">Conditional</animation>
+			<animation effect="fade" start="0" end="100" time="100">WindowOpen</animation>
+			<animation effect="fade" start="100" end="0" time="0">WindowClose</animation>		
+			<texture>#fanarthandler.picture.userdef.backdrop2.any</texture>
+		</control> 
+
+		<!--            :: Plugins ::            -->
+
+		<control>
+			<description>FanartHandler Plugins 1</description>
+			<type>image</type>
+			<id>0</id>
+			<posX>0</posX>
+			<posY>170</posY>
+			<width>1860</width>
+			<height>1051</height>
+			<visible>control.isvisible(91919297) + string.contains(#bgimage,plugins) + [!control.isvisible(1188773341) | string.equals(#Avallanche.basichomeHide,yes)]</visible>
+			<animation effect="fade" start="30" end="100" time="450" reversible="false">Visible</animation>
+			<animation effect="fade" start="100" end="0" time="0"  reversible="false">Hidden</animation>									
+			<animation effect="zoom" start="105,105" end="120,120" time="45000" tween="cubic" easing="inout" condition="!string.contains(#Avallanche.BackgroundAnimation, false)" pulse="true">Conditional</animation>
+			<animation effect="slide" start="0,0" end="5,5" time="6000" tween="sine" easing="inout" condition="!string.contains(#Avallanche.BackgroundAnimation, false)" pulse="true">Conditional</animation>
+			<animation effect="fade" start="0" end="100" time="100">WindowOpen</animation>
+			<animation effect="fade" start="100" end="0" time="0">WindowClose</animation>		
+			<texture>#fanarthandler.plugins.userdef.backdrop1.any</texture>
+		</control>
+
+		<control>
+			<description>FanartHandler Plugins 2</description>
+			<type>image</type>
+			<id>0</id>
+			<posX>0</posX>
+			<posY>170</posY>
+			<width>1860</width>
+			<height>1051</height>
+			<visible>control.isvisible(91919298) + string.contains(#bgimage,plugins) + [!control.isvisible(1188773341) | string.equals(#Avallanche.basichomeHide,yes)]</visible>
+			<animation effect="fade" start="30" end="100" time="450" reversible="false">Visible</animation>
+			<animation effect="fade" start="100" end="0" time="0"  reversible="false">Hidden</animation>									
+			<animation effect="zoom" start="105,105" end="120,120" time="45000" tween="cubic" easing="inout" condition="!string.contains(#Avallanche.BackgroundAnimation, false)" pulse="true">Conditional</animation>
+			<animation effect="slide" start="0,0" end="5,5" time="6000" tween="sine" easing="inout" condition="!string.contains(#Avallanche.BackgroundAnimation, false)" pulse="true">Conditional</animation>
+			<animation effect="fade" start="0" end="100" time="100">WindowOpen</animation>
+			<animation effect="fade" start="100" end="0" time="0">WindowClose</animation>		
+			<texture>#fanarthandler.plugins.userdef.backdrop2.any</texture>
+		</control> 		
+
+		<!--            :: Games ::            -->
+
+		<control>
+			<description>FanartHandler Games 1</description>
+			<type>image</type>
+			<id>0</id>
+			<posX>0</posX>
+			<posY>170</posY>
+			<width>1860</width>
+			<height>1051</height>
+			<visible>control.isvisible(91919297) + string.contains(#bgimage,games) + [!control.isvisible(1188773341) | string.equals(#Avallanche.basichomeHide,yes)]</visible>
+			<animation effect="fade" start="30" end="100" time="450" reversible="false">Visible</animation>
+			<animation effect="fade" start="100" end="0" time="0"  reversible="false">Hidden</animation>									
+			<animation effect="zoom" start="105,105" end="120,120" time="45000" tween="cubic" easing="inout" condition="!string.contains(#Avallanche.BackgroundAnimation, false)" pulse="true">Conditional</animation>
+			<animation effect="slide" start="0,0" end="5,5" time="6000" tween="sine" easing="inout" condition="!string.contains(#Avallanche.BackgroundAnimation, false)" pulse="true">Conditional</animation>
+			<animation effect="fade" start="0" end="100" time="100">WindowOpen</animation>
+			<animation effect="fade" start="100" end="0" time="0">WindowClose</animation>		
+			<texture>#fanarthandler.games.userdef.backdrop1.any</texture>
+		</control>
+
+		<control>
+			<description>FanartHandler Games 2</description>
+			<type>image</type>
+			<id>0</id>
+			<posX>0</posX>
+			<posY>170</posY>
+			<width>1860</width>
+			<height>1051</height>
+			<visible>control.isvisible(91919298) + string.contains(#bgimage,games) + [!control.isvisible(1188773341) | string.equals(#Avallanche.basichomeHide,yes)]</visible>
+			<animation effect="fade" start="30" end="100" time="450" reversible="false">Visible</animation>
+			<animation effect="fade" start="100" end="0" time="0"  reversible="false">Hidden</animation>									
+			<animation effect="zoom" start="105,105" end="120,120" time="45000" tween="cubic" easing="inout" condition="!string.contains(#Avallanche.BackgroundAnimation, false)" pulse="true">Conditional</animation>
+			<animation effect="slide" start="0,0" end="5,5" time="6000" tween="sine" easing="inout" condition="!string.contains(#Avallanche.BackgroundAnimation, false)" pulse="true">Conditional</animation>
+			<animation effect="fade" start="0" end="100" time="100">WindowOpen</animation>
+			<animation effect="fade" start="100" end="0" time="0">WindowClose</animation>		
+			<texture>#fanarthandler.games.userdef.backdrop2.any</texture>
+		</control> 			
+
+		<!--            :: Scorecenter ::            -->
+
+		<control>
+			<description>FanartHandler Scorecenter 1</description>
+			<type>image</type>
+			<id>0</id>
+			<posX>0</posX>
+			<posY>170</posY>
+			<width>1860</width>
+			<height>1051</height>
+			<visible>control.isvisible(91919297) + string.contains(#bgimage,scorecenter) + [!control.isvisible(1188773341) | string.equals(#Avallanche.basichomeHide,yes)]</visible>
+			<animation effect="fade" start="30" end="100" time="450" reversible="false">Visible</animation>
+			<animation effect="fade" start="100" end="0" time="0"  reversible="false">Hidden</animation>									
+			<animation effect="zoom" start="105,105" end="120,120" time="45000" tween="cubic" easing="inout" condition="!string.contains(#Avallanche.BackgroundAnimation, false)" pulse="true">Conditional</animation>
+			<animation effect="slide" start="0,0" end="5,5" time="6000" tween="sine" easing="inout" condition="!string.contains(#Avallanche.BackgroundAnimation, false)" pulse="true">Conditional</animation>
+			<animation effect="fade" start="0" end="100" time="100">WindowOpen</animation>
+			<animation effect="fade" start="100" end="0" time="0">WindowClose</animation>		
+			<texture>#fanarthandler.scorecenter.userdef.backdrop1.any</texture>
+		</control>
+
+		<control>
+			<description>FanartHandler Scorecenter 2</description>
+			<type>image</type>
+			<id>0</id>
+			<posX>0</posX>
+			<posY>170</posY>
+			<width>1860</width>
+			<height>1051</height>
+			<visible>control.isvisible(91919298) + string.contains(#bgimage,scorecenter) + [!control.isvisible(1188773341) | string.equals(#Avallanche.basichomeHide,yes)]</visible>
+			<animation effect="fade" start="30" end="100" time="450" reversible="false">Visible</animation>
+			<animation effect="fade" start="100" end="0" time="0"  reversible="false">Hidden</animation>									
+			<animation effect="zoom" start="105,105" end="120,120" time="45000" tween="cubic" easing="inout" condition="!string.contains(#Avallanche.BackgroundAnimation, false)" pulse="true">Conditional</animation>
+			<animation effect="slide" start="0,0" end="5,5" time="6000" tween="sine" easing="inout" condition="!string.contains(#Avallanche.BackgroundAnimation, false)" pulse="true">Conditional</animation>
+			<animation effect="fade" start="0" end="100" time="100">WindowOpen</animation>
+			<animation effect="fade" start="100" end="0" time="0">WindowClose</animation>	
+			<texture>#fanarthandler.scorecenter.userdef.backdrop2.any</texture>
+		</control> 		
+
+	</controls>
+</window>

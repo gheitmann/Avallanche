@@ -1,0 +1,1072 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+	<id>2901</id>
+	<defaultcontrol>218</defaultcontrol>
+	<allowoverlay>no</allowoverlay>
+	<controls>
+	
+		<control>
+			<description>Adjustment bg</description>
+			<type>image</type>
+			<id>992</id>
+			<posX>0</posX>
+			<posY>0</posY>
+			<width>1920</width>
+			<height>320</height>
+			<texture>osd_adjustment_bg.png</texture>
+			<visible>[Control.HasFocus(995) | Control.IsVisible(850) | Control.IsVisible(750) | Control.IsVisible(550)] + !control.hasfocus(995121)</visible>		
+			<animation effect="slide" start="0,-300" end="0,0" time="400">visible</animation>			
+			<animation effect="slide" start="0,0" end="0,-300" time="400">hidden</animation>  	
+		</control>
+
+		<control>
+			<description>Adjustment bg</description>
+			<type>image</type>
+			<id>333</id>
+			<posX>30</posX>
+			<posY>0</posY>
+			<width>1855</width>
+			<height>56</height>
+			<texture>osd_tab.png</texture>
+			<visible>![Control.HasFocus(995) | Control.IsVisible(850) | Control.IsVisible(750) | Control.IsVisible(550)] + !control.hasfocus(995121)</visible>
+			<animation effect="slide" start="0,-100" end="0,0" time="600" reversible="false">visible</animation>  
+			<animation effect="slide" time="250" start="0,-56">WindowOpen</animation>
+			
+		</control>
+
+			
+
+		
+		<control>
+			<description>OSD Background</description>
+			<type>image</type>
+			<id>0</id>
+			<posX>0</posX>y
+			<posY>850</posY>
+			<width>1920</width>
+			<height>227</height>
+			<texture>osd_bg.png</texture>
+			<visible>!control.hasfocus(995121)</visible>
+		</control>
+
+		<control>
+			<type>label</type>
+			<id>1</id>
+			<description>Clock</description>
+			<posX>1720</posX>
+			<posY>3</posY>
+			<font>font16</font>
+			<align>left</align>
+			<label>#time</label>
+			<visible>Control.IsVisible(333)</visible>
+			<animation effect="slide" start="0,-100" end="0,0" time="600" reversible="false">visible</animation>  
+			<animation effect="slide" time="250" start="0,-56">WindowOpen</animation>				
+		</control>
+
+		
+		<control>
+			<description>Progress Bar</description>
+			<type>progress</type>
+			<id>105</id>
+    			<posX>44</posX>
+			<posY>1024</posY>			
+			<onlymidtexture>yes</onlymidtexture>
+      			<midwidth>1825</midwidth>
+      			<midheight>12</midheight>
+      			<midoffsetX>3</midoffsetX>
+      			<midoffsetY>3</midoffsetY>
+      			<midtexture>osd_progress.png</midtexture>
+			<label>#percentage</label>
+			<visible>!control.hasfocus(995121)</visible>
+		</control>
+
+		<control>
+			<description>Remaining time</description>
+			<type>label</type>
+			<id>102</id>
+			<posX>1850</posX>
+			<posY>1039</posY>
+			<label>#currentremaining</label>
+			<align>right</align>
+			<font>font11</font>
+			<visible>!control.hasfocus(995121)</visible>
+		</control>
+
+		<control>
+			<description>Start Time Info</description>
+			<type>label</type>
+			<id>101</id>
+			<posX>90</posX>
+			<posY>1039</posY>
+			<label>#currentplaytime</label>
+			<align>left</align>
+			<font>font11</font>
+			<visible>!control.hasfocus(995121)</visible>
+		</control>
+
+
+		<!-- MINIMIZE OSD -->
+		
+		<control>
+			<description>background image when pause, forward, rewind</description>
+			<type>image</type>
+			<id>0</id>
+			<posX>0</posX>
+			<posY>0</posY>
+			<width>1920</width>
+			<height>1080</height>
+			<texture>osd_minimized.png</texture>
+			<visible>control.hasfocus(995121)</visible>
+			<animation effect="slide" start="0,-20" end ="0,0" time="200" reversible="false">visible</animation>
+		</control>		
+
+		<control>
+			<description>Progress Bar</description>
+			<type>progress</type>
+			<id>105</id>
+			<posX>144</posX>
+			<posY>1054</posY>
+			<width>1630</width>
+			<height>15</height>
+			<label>#percentage</label>
+			<lefttexture>osd_progress_left.png</lefttexture>
+			<midtexture>osd_progress_mid.png</midtexture>
+			<righttexture>osd_progress_right.png</righttexture>
+			<label>#percentage</label>
+			<visible>control.hasfocus(995121)</visible>
+			<animation effect="slide" start="0,-60" end ="0,0" time="200" reversible="false">visible</animation>
+		</control>		
+
+		
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<control>
+			<description>Start Time Info</description>
+			<type>label</type>
+			<id>0</id>
+			<posX>38</posX>
+			<posY>1045</posY>
+			<label>#currentplaytime</label>
+			<align>left</align>
+			<font>font11</font>
+			<textcolor>ffffffff</textcolor>
+			<visible>control.hasfocus(995121)</visible>
+			<animation effect="slide" start="0,-20" end ="0,0" time="200" reversible="false">visible</animation>
+		</control>
+
+		<control>
+			<description>Remaining time</description>
+			<type>label</type>
+			<id>0</id>
+			<posX>1882</posX>
+			<posY>1045</posY>
+			<label>#currentremaining</label>
+			<align>right</align>
+			<font>font11</font>
+			<textcolor>ffffffff</textcolor>
+			<visible>control.hasfocus(995121)</visible>
+			<animation effect="slide" start="0,-20" end ="0,0" time="200" reversible="false">visible</animation>
+		</control>
+
+		<control>
+			<description>background image when pause, forward, rewind</description>
+			<type>image</type>
+			<id>432</id>
+			<posX>0</posX>
+			<posY>0</posY>
+			<width>1920</width>
+			<height>1080</height>
+			<texture>osd_minimized_glass.png</texture>
+			<visible>control.hasfocus(995121)</visible>
+			<animation effect="slide" start="0,-20" end ="0,0" time="200" reversible="false">visible</animation>
+		</control>		
+
+		<!-- ************************* -->				
+	
+		<control>
+			<description>Info button</description>
+			<posY>863</posY>
+			<posX>1680</posX>
+			<type>button</type>
+			<id>995</id>
+			<label>-</label>
+			<textureFocus>osd_info_button_focus.png</textureFocus>
+			<textureNoFocus>osd_info_button_nofocus.png</textureNoFocus>
+			<onup>995122</onup>
+			<ondown>995122</ondown>
+			<onright>218</onright>
+			<onleft>995122</onleft>
+			<width>51</width>
+			<height>51</height>
+			<visible>!control.hasfocus(995121)</visible>
+		</control>
+
+		
+
+		
+
+		
+		
+		<control>
+			<description>Minimize button</description>
+			<posY>863</posY>
+			<posX>1800</posX>
+			<type>button</type>
+			<id>995121</id>
+			<label>-</label>
+			<textureFocus>osd_minimize_focus.png</textureFocus>
+			<textureNoFocus>osd_minimize_nofocus.png</textureNoFocus>
+			<onup>995</onup>
+			<ondown>995</ondown>
+			<onright>995</onright>
+			<onleft>221</onleft>
+			<width>51</width>
+			<height>51</height>
+			<visible>!control.hasfocus(995121)</visible>
+		</control>		
+
+
+
+
+	<control>
+			<description>Default button</description>
+			<posY>0</posY>
+			<posX>0</posX>
+			<type>button</type>
+			<id>995122</id>
+			<label>-</label>
+			<textureFocus>-</textureFocus>
+			<textureNoFocus>-</textureNoFocus>
+			<onup>995</onup>
+			<ondown>995</ondown>
+			<onright>995</onright>
+			<onleft>995</onleft>
+			<width>51</width>
+			<height>51</height>
+			<visible allowhiddenfocus="true">!control.hasfocus(995121)</visible>
+		</control>
+
+
+		<control>
+			<description>Plot</description>
+			<type>textboxscrollup</type>
+			<id>38</id>
+			<posX>750</posX>
+			<posY>915</posY>
+			<width>1100</width>
+			<height>105</height>
+			<visible>!control.hasfocus(995121)</visible>
+			<seperator>----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------</seperator>
+			<label>#Play.Current.Plot</label>
+			<font>font12</font>
+			<animation effect="fade" start="0" end ="100" time="100" delay="350" reversible="false">WindowOpen</animation>
+			<animation effect="fade" start="0" end ="100" time="100" delay="350" reversible="false">visible</animation>
+			<animation effect="fade" start="100" end ="0" time="30" reversible="false">hidden</animation>			
+		</control>
+		<control>
+			<description>Plot label</description>
+			<type>label</type>
+			<id>0</id>
+			<width>400</width>
+			<posX>100</posX>
+			<posY>265</posY>
+			<label>207</label>
+			<font>font16</font>
+			<visible>Control.HasFocus(995)</visible>
+			<animation effect="fade" time="400" delay="400">visible</animation>			
+			<animation effect="slide" start="0,0" end="0,-300" time="400" delay="2000">WindowClose</animation>	
+		</control>
+		
+		<control>
+			<description>Plot label</description>
+			<type>label</type>
+			<id>0</id>
+			<width>400</width>
+			<posX>100</posX>
+			<posY>3</posY>
+			<label>207</label>
+			<font>font16</font>
+			<visible>Control.Hasfocus(995122)</visible>
+			<animation effect="slide" start="0,-100" end="0,0" time="600" reversible="false">visible</animation>  
+			<animation effect="slide" time="250" start="0,-56">WindowOpen</animation>
+			<animation effect="fade" start="100" end="0" time="0" condition="Control.IsVisible(800) | Control.IsVisible(500)">conditional</animation>				
+		</control>	
+
+		<control>
+			<description>Plot</description>
+			<type>textboxscrollup</type>
+			<id>38</id>
+			<posX>120</posX>
+			<posY>10</posY>
+			<width>1700</width>
+			<height>250</height>
+			<visible>Control.HasFocus(995)</visible>
+			<seperator>----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------</seperator>
+			<label>#Play.Current.Plot</label>
+			<font>font14</font>
+			<animation effect="fade" start="0" end ="100" time="100" delay="350" reversible="false">WindowOpen</animation>
+			<animation effect="fade" start="0" end ="100" time="100" delay="350" reversible="false">visible</animation>
+			<animation effect="fade" start="100" end ="0" time="30" reversible="false">hidden</animation>			
+		</control>
+
+		
+		<control>
+			<animation effect="fade" time="100">WindowOpen</animation>
+			<animation effect="fade" time="100">WindowClose</animation>
+			<description>Series thumb</description>
+			<type>image</type>
+			<id>0</id>
+			<posX>95</posX>
+			<posY>740</posY>
+			<width>173</width>
+			<height>238</height>
+			<texture flipY="true" diffuse="osd_Thumb_Mask.png" mask="poster_mask.png">#TVSeries.SeriesPoster</texture>		
+			<visible>!control.hasfocus(995121)</visible>
+			<animation effect="fade" time="250">Visible</animation>
+			<animation effect="fade" time="0">WindowClose</animation>
+		</control>
+
+		<control>
+			<animation effect="fade" time="100">WindowOpen</animation>
+			<animation effect="fade" time="100">WindowClose</animation>
+			<description>Movie thumb</description>
+			<type>image</type>
+			<id>102</id>
+			<posX>95</posX>
+			<posY>740</posY>
+			<width>173</width>
+			<height>238</height>
+			<texture flipY="true" diffuse="osd_Thumb_Mask.png" mask="poster_mask.png">#Play.Current.Thumb</texture>		
+			<visible>!control.hasfocus(995121)</visible>
+			<animation effect="fade" time="250">Visible</animation>
+			<animation effect="fade" time="0">WindowClose</animation>
+		</control>
+
+		<control>	
+			<animation effect="fade" time="100">WindowOpen</animation>
+			<animation effect="fade" time="100">WindowClose</animation>
+			<description>Cover Frame</description>
+			<type>image</type>
+			<id>0</id>
+			<posX>70</posX>
+			<posY>740</posY>
+			<width>200</width>
+			<height>242</height>			
+			<texture flipY="true" diffuse="osd_Thumb_Mask.png" mask="video_filmstrip_mask.png">video_filmstrip_frame.png</texture>		
+			<visible>!control.hasfocus(995121)</visible>
+			<animation effect="fade" time="250">Visible</animation>
+			<animation effect="fade" time="0">WindowClose</animation>
+		</control>
+
+
+		<control>
+			<description>Movie Name</description>
+			<id>36</id>
+			<type>fadelabel</type>
+			<width>1600</width>
+			<height>24</height>
+			<posX>310</posX>
+			<posY>867</posY>
+			<font>font16</font>
+			<label>#Play.Current.Title</label>
+			<visible>!control.hasfocus(995121)</visible>
+		</control>
+
+		<control>
+			<description>Year/Genre Info</description>
+			<id>0</id>
+			<type>fadelabel</type>
+			<width>400</width>
+			<posX>310</posX>
+			<posY>925</posY>
+			<font>font14</font>
+			<label>#Play.Current.Genre - #Play.Current.Year</label>
+			<visible>!control.hasfocus(995121)</visible>
+		</control>
+
+		
+
+		<control>
+    			<description>panel bg</description>
+    			<type>image</type>
+    			<id>16</id>
+    			<posX>740</posX>
+    			<posY>821</posY>
+    			<width>436</width>
+    			<height>49</height>
+    			<texture>osd_panel.png</texture>
+    			<visible>player.paused + !control.hasfocus(995121)</visible>
+    		</control>
+
+		<control>
+    			<description>pause button</description>
+    			<type>image</type>
+    			<id>1</id>
+    			<posX>740</posX>
+    			<posY>825</posY>
+    			<width>436</width>
+    			<height>49</height>
+    			<texture>osd_pause.png</texture>
+    			<visible>player.paused + !control.hasfocus(995121)</visible>
+    		</control>
+
+		
+
+		
+	<include>videoOSD.mediainfo.xml</include>
+
+		
+
+		
+
+		
+
+		
+				
+
+		<control>
+			<description>Channel Button Down</description>
+			<type>button</type>
+			<id>32</id>
+			<posX>-2000</posX>
+			<posY>694</posY>
+			<width>37</width>
+			<height>37</height>
+			<textureFocus>arrow_round_left_focus.png</textureFocus>
+			<textureNoFocus>arrow_round_left_nofocus.png</textureNoFocus>
+			<label>-</label>
+			<onleft>221</onleft>
+			<onright>31</onright>
+			<onup>33</onup>
+			<ondown>210</ondown>
+			<visible>yes</visible>
+		</control>
+
+		<control>
+			<description>Channel Button Up</description>
+			<type>button</type>
+			<id>31</id>
+			<posX>-2000</posX>
+			<posY>694</posY>
+			<width>37</width>
+			<height>37</height>
+			<textureFocus>arrow_round_right_focus.png</textureFocus>
+			<textureNoFocus>arrow_round_right_nofocus.png</textureNoFocus>
+			<label>-</label>
+			<onleft>32</onleft>
+			<onright>210</onright>
+			<onup>33</onup>
+			<ondown>210</ondown>
+			<visible>yes</visible>
+		</control>
+
+		<control Style="BlueColor">
+			<description>Current channel</description>
+			<type>label</type>
+			<id>35</id>
+			<posX>-2000</posX>
+			<posY>555</posY>
+			<font>font14</font>
+			<label>-</label>
+		</control>
+
+
+
+<!-- Subtitle -->
+
+
+		<control>
+			<description>osd logo subtitles</description>
+			<type>image</type>
+			<id>0</id>
+			<posX>100</posX>
+			<posY>70</posY>
+			<width>187</width>
+			<height>127</height>
+			<texture>osd_logo_subtitles.png</texture>
+			<visible>control.IsVisible(850)</visible>
+			<animation effect="slide" start="0,-300" end="0,0" time="400">visible</animation>			
+			<animation effect="slide" start="0,0" end="0,-300" time="400" delay="2000">WindowClose</animation>
+			<animation effect="fade" start="100" end="0" time="0" condition="Control.HasFocus(995) | !Control.IsVisible(105)">conditional</animation>			
+		</control>
+
+		<control>
+			<description>Subtitle Delay label</description>
+			<type>label</type>
+			<id>850</id>
+			<posX>420</posX>
+			<posY>200</posY>
+			<align>left</align>
+			<font>font12</font>
+			<label>303</label>
+			<textcolor>ff666666</textcolor>
+			<visible>no</visible>
+			<animation effect="slide" start="0,-300" end="0,0" time="400">visible</animation>			
+			<animation effect="slide" start="0,0" end="0,-300" time="400" delay="2000">WindowClose</animation>
+			<animation effect="fade" start="100" end="0" time="0" condition="Control.HasFocus(995) | !Control.IsVisible(105)">conditional</animation>
+		</control>	
+		
+		<control>
+			<description>Subtitles Menu</description>
+			<type>button</type>
+			<id>218</id>
+			<posY>863</posY>
+			<posX>1720</posX>			
+			<width>51</width>
+			<height>51</height>
+			<textureFocus>osd_sub_button_focus.png</textureFocus>
+			<textureNoFocus>osd_sub_button_nofocus.png</textureNoFocus>
+			<label>-</label>
+			<font>-</font>
+			<onup>800</onup>
+			<onleft>995</onleft>
+			<onright>221</onright>			
+			<visible>!control.hasfocus(995121)</visible>
+		</control>
+
+		<control>
+			<description>Subtitle Delay Slider</description>
+			<type>slider</type>
+			<id>800</id>
+			<posX>666</posX>
+			<posY>200</posY>
+			<spintype>float</spintype>
+			<showrange>no</showrange>
+			<textureSliderBar>osd_slider_bg.png</textureSliderBar>
+			<textureSliderNib>osd_slider_nibNF.png</textureSliderNib>
+			<textureSliderNibFocus>osd_slider_nibFO.png</textureSliderNibFocus>
+			<onup>802</onup>
+			<ondown>218</ondown>
+			<onleft>800</onleft>
+			<onright>800</onright>
+			<visible>no</visible>
+			<animation effect="slide" start="0,-300" end="0,0" time="400">visible</animation>			
+			<animation effect="slide" start="0,0" end="0,-300" time="400" delay="2000">WindowClose</animation>
+			<animation effect="fade" start="100" end="0" time="0" condition="Control.HasFocus(995) | !Control.IsVisible(105)">conditional</animation>									
+		</control>	            
+
+		<control>
+			<description>Subtitles On/Off Checkbox</description>
+			<type>checkbutton</type>
+			<id>801</id>
+			<posX>390</posX>
+			<posY>50</posY>
+			<label>305</label>
+			<font>font12</font>
+			<onup>218</onup>
+			<ondown>800</ondown>			
+			<onright>802</onright>
+			<onleft>218</onleft>			
+			<align>right</align>
+			<width>385</width>
+			<height>63</height>
+			<visible>no</visible>
+			<markWidth>45</markWidth>
+    			<markHeight>28</markHeight>
+    			<markXOff>20</markXOff>
+			<textcolor>ffffffff</textcolor>
+			<textcolorNoFocus>ff666666</textcolorNoFocus>			
+			<textureFocus>button_rounded-focus.png</textureFocus>
+			<textureNoFocus>button_osd-nofocus.png</textureNoFocus>
+			<textureCheckmark>settings_checkmark_checked.png</textureCheckmark>
+    			<textureCheckmarkNoFocus>settings_checkmark_unchecked.png</textureCheckmarkNoFocus>
+			<animation effect="slide" start="0,-300" end="0,0" time="400">visible</animation>			
+			<animation effect="slide" start="0,0" end="0,-300" time="400" delay="2000">WindowClose</animation>
+			<animation effect="fade" start="100" end="0" time="0" condition="Control.HasFocus(995) | !Control.IsVisible(105)">conditional</animation> 						
+		</control>
+
+		<control>
+			<description>Subtitles List Control</description>
+			<type>listcontrol</type>
+			<id>802</id>
+			<posX>800</posX>
+			<posY>50</posY>
+			<width>385</width>
+			<height>200</height>
+			<textureHeight>61</textureHeight>
+			<onleft>801</onleft>
+			<onright>218</onright>			
+			<onup>801</onup>
+			<ondown>800</ondown>
+			<font>font12</font>
+			<spaceBetweenItems>10</spaceBetweenItems>
+			<colordiffuse>ffffffff</colordiffuse>
+			<textXOff>25</textXOff>
+			<textYOff>10</textYOff>
+			<textureFocus>button_rounded-focus.png</textureFocus>
+			<textureNoFocus>button_osd-nofocus.png</textureNoFocus>			
+			<dimColor>ffffffff</dimColor>
+			<unfocusedAlpha>255</unfocusedAlpha>
+			<visible>no</visible>
+			<animation effect="slide" start="0,-300" end="0,0" time="400">visible</animation>			
+			<animation effect="slide" start="0,0" end="0,-300" time="400" delay="2000">WindowClose</animation>
+			<animation effect="fade" start="100" end="0" time="0" condition="Control.HasFocus(995) | !Control.IsVisible(105)">conditional</animation> 					
+		</control>
+
+		<control>
+			<description>Subtitle Label</description>
+			<id>803</id>
+			<type>label</type>
+			<width>1070</width>
+			<height>24</height>
+			<posX>100</posX>
+			<posY>266</posY>
+			<font>font16</font>
+			<label>287</label>
+			<visible>no</visible>
+			<animation effect="slide" start="0,-300" end="0,0" time="400">visible</animation>			
+			<animation effect="slide" start="0,0" end="0,-300" time="400" delay="2000">WindowClose</animation>
+			<animation effect="fade" start="100" end="0" time="0" condition="Control.HasFocus(995) | !Control.IsVisible(105)">conditional</animation>				
+		</control>
+
+		<control>
+			<description>Subtitle Label</description>
+			<id>0</id>
+			<type>label</type>
+			<width>1070</width>
+			<height>24</height>
+			<posX>100</posX>
+			<posY>3</posY>
+			<font>font16</font>
+			<label>287</label>
+			<visible>Control.Hasfocus(218) + !control.IsVisible(801) + !control.IsVisible(500)</visible>
+			<animation effect="slide" start="0,-100" end="0,0" time="600" reversible="false">visible</animation>  
+			<animation effect="slide" time="250" start="0,-56">WindowOpen</animation>					
+			<animation effect="fade" start="100" end="0" time="0" condition="Control.HasFocus(995) | !Control.IsVisible(105)">conditional</animation>	
+		</control>
+
+			
+		
+<!-- Audio -->
+
+		<control>
+			<description>osd logo audio</description>
+			<type>image</type>
+			<id>0</id>
+			<posX>100</posX>
+			<posY>70</posY>
+			<width>187</width>
+			<height>127</height>
+			<texture>osd_logo_audio.png</texture>
+			<visible>control.IsVisible(550)+ !control.hasfocus(995121)</visible>
+			<animation effect="slide" start="0,-300" end="0,0" time="400">visible</animation>			
+			<animation effect="slide" start="0,0" end="0,-300" time="400" delay="2000">WindowClose</animation>
+			<animation effect="fade" start="100" end="0" time="0" condition="Control.HasFocus(995) | !Control.IsVisible(105)">conditional</animation> 
+		</control>
+
+		<control>
+			<description>Audio Menu</description>
+			<type>button</type>
+			<id>221</id>
+			<posY>863</posY>
+			<posX>1760</posX>
+			<width>51</width>
+			<height>51</height>
+			<onleft>218</onleft>
+			<onup>500</onup>
+			<onright>995121</onright>						
+			<textureFocus>osd_audio_button_focus.png</textureFocus>
+			<textureNoFocus>osd_audio_button_nofocus.png</textureNoFocus>
+			<label>-</label>
+			<font>-</font>
+			<visible>!control.hasfocus(995121)</visible>
+		</control>	
+
+		<control>
+			<description>A/v Delay label</description>
+			<type>label</type>
+			<id>550</id>
+			<posX>450</posX>
+			<posY>200</posY>
+			<align>left</align>
+			<font>font12</font>
+			<label>303</label>
+			<visible>no</visible>
+			<textcolor>ff666666</textcolor>
+			<animation effect="slide" start="0,-300" end="0,0" time="400">visible</animation>			
+			<animation effect="slide" start="0,0" end="0,-300" time="400" delay="2000">WindowClose</animation>
+			<animation effect="fade" start="100" end="0" time="0" condition="Control.HasFocus(995) | !Control.IsVisible(105)">conditional</animation> 			
+		</control>
+
+		<control>
+			<description>A/V Delay Slider</description>
+			<type>slider</type>
+			<id>500</id>
+			<posX>666</posX>
+			<posY>200</posY>
+			<spintype>float</spintype>
+			<showrange>no</showrange>
+			<textureSliderBar>osd_slider_bg.png</textureSliderBar>
+			<textureSliderNib>osd_slider_nibNF.png</textureSliderNib>
+			<textureSliderNibFocus>osd_slider_nibFO.png</textureSliderNibFocus>
+			<onup>501</onup>
+			<ondown>221</ondown>
+			<onleft>501</onleft>
+			<onright>501</onright>
+			<visible>no</visible>
+			<animation effect="slide" start="0,-300" end="0,0" time="400">visible</animation>			
+			<animation effect="slide" start="0,0" end="0,-300" time="400" delay="2000">WindowClose</animation>
+			<animation effect="fade" start="100" end="0" time="0" condition="Control.HasFocus(995) | !Control.IsVisible(105)">conditional</animation>
+			 	
+		</control>
+
+		<control>
+			<description>Audio Stream List Control</description>
+			<type>listcontrol</type>
+			<id>501</id>
+			<posX>672</posX>
+			<posY>50</posY>
+			<width>385</width>
+			<height>200</height>
+			<textureHeight>61</textureHeight>			
+			<onleft>500</onleft>
+			<onright>500</onright>
+			<onup>500</onup>
+			<ondown>500</ondown>
+			<textXOff>25</textXOff>
+			<textYOff>10</textYOff>
+			<spaceBetweenItems>10</spaceBetweenItems>
+			<textureFocus>button_rounded-focus.png</textureFocus>
+			<textureNoFocus>button_osd-nofocus.png</textureNoFocus>
+			<dimColor>ffffffff</dimColor>
+			<unfocusedAlpha>255</unfocusedAlpha>
+			<animation effect="slide" start="0,-300" end="0,0" time="400">visible</animation>			
+			<animation effect="slide" start="0,0" end="0,-300" time="400" delay="2000">WindowClose</animation>
+			<animation effect="fade" start="100" end="0" time="0" condition="Control.HasFocus(995) | !Control.IsVisible(105)">conditional</animation> 		
+		</control>
+
+		<control>
+			<description>Audio Label</description>
+			<id>0</id>
+			<type>label</type>
+			<width>1070</width>
+			<height>24</height>
+			<posX>100</posX>
+			<posY>266</posY>
+			<font>font16</font>
+			<label>292</label>
+			<visible>control.IsVisible(501)</visible>
+			<animation effect="slide" start="0,-300" end="0,0" time="400">visible</animation>			
+			<animation effect="slide" start="0,0" end="0,-300" time="400" delay="2000">WindowClose</animation>				
+			<animation effect="fade" start="100" end="0" time="0" condition="Control.HasFocus(995) | !Control.IsVisible(105)">conditional</animation>	
+		</control>
+		
+		<control>
+			<description>Audio label</description>
+			<type>label</type>
+			<id>0</id>
+			<width>400</width>
+			<posX>100</posX>
+			<posY>3</posY>
+			<label>292</label>
+			<font>font16</font>
+			<visible>Control.Hasfocus(221) + !control.IsVisible(550) + !control.hasfocus(995121) + !control.IsVisible(800)</visible>
+			<animation effect="slide" start="0,-100" end="0,0" time="600" reversible="false">visible</animation>  
+			<animation effect="slide" time="250" start="0,-56">WindowOpen</animation>				
+		</control>
+
+
+
+<!--  -->
+
+		<control>
+			<description>Create Bookmark</description>
+			<type>button</type>
+			<id>600</id>
+			<posX>328</posX>
+			<posY>462</posY>
+			<width>293</width>
+			<textureFocus>button_green_focus_165x32.png</textureFocus>
+			<textureNoFocus>button_green_nofocus_165x32.png</textureNoFocus>
+			<label>294</label>
+			<font>font13</font>
+			<colordiffuse>ffffffff</colordiffuse>
+			<onleft>600</onleft>
+			<onright>602</onright>
+			<onup>600</onup>
+			<ondown>601</ondown>
+			<visible>no</visible>
+		</control>
+
+		<control>
+			<description>Clear Bookmarks</description>
+			<type>button</type>
+			<id>602</id>
+			<posX>666</posX>
+			<posY>462</posY>
+			<width>293</width>
+			<textureFocus>button_green_focus_165x32.png</textureFocus>
+			<textureNoFocus>button_green_nofocus_165x32.png</textureNoFocus>
+			<label>296</label>
+			<font>font13</font>
+			<colordiffuse>ffffffff</colordiffuse>
+			<onleft>600</onleft>
+			<onright>601</onright>
+			<onup>600</onup>
+			<ondown>601</ondown>
+			<visible>no</visible>
+		</control>
+
+		<control>
+			<description>Bookmarks List Control</description>
+			<type>listcontrol</type>
+			<id>601</id>
+			<posX>328</posX>
+			<posY>512</posY>
+			<width>631</width>
+			<height>150</height>
+			<onleft>602</onleft>
+			<onright>600</onright>
+			<onup>600</onup>
+			<ondown>601</ondown>
+			<spinPosX>826</spinPosX>
+			<spinPosY>600</spinPosY>
+			<visible>no</visible>
+		</control>
+
+		<control>
+			<description>Bookmarks Menu</description>
+			<type>checkbutton</type>
+			<id>219</id>
+			<posX>-200</posX>
+			<posY>537</posY>
+			<width>62</width>
+			<height>43</height>
+			<AltTextureFocus>osd_info_button_focus.png</AltTextureFocus>
+			<AltTextureNoFocus>osd_info_button_nofocus.png</AltTextureNoFocus>
+			<textureFocus>-</textureFocus>
+			<textureNoFocus>osd_info_button_focus.png</textureNoFocus>
+			<label>-</label>
+			<font>-</font>
+			<onleft>213</onleft>
+			<onright>218</onright>
+			<onup>215</onup>
+			<ondown>214</ondown>
+			<visible>no</visible>
+			<animation effect="fade" start="0" end ="100" time="100" delay="350" reversible="false">visible</animation>
+			<animation effect="fade" start="100" end ="0" time="30" reversible="false">hidden</animation>			
+		</control>
+
+		<control>
+			<description>Volume Slider</description>
+			<type>slider</type>
+			<id>400</id>
+			<posX>320</posX>
+			<posY>394</posY>
+			<spintype>float</spintype>
+			<showrange>no</showrange>
+			<textureSliderBar>osd_slider_bg2.png</textureSliderBar>
+			<textureSliderNib>osd_slider_nibNF2.png</textureSliderNib>
+			<textureSliderNibFocus>osd_slider_nibFO2.png</textureSliderNibFocus>
+			<onup>216</onup>
+			<ondown>216</ondown>
+			<onleft>400</onleft>
+			<onright>400</onright>
+			<visible>no</visible>
+			<animation effect="fade" start="0" end ="100" time="100" delay="350" reversible="false">visible</animation>
+			<animation effect="fade" start="100" end ="0" time="30" reversible="false">hidden</animation>			
+		</control>
+
+<!-- Clear Art/Logo MePoTools-->
+
+ 	<control>
+ 		<description>Series ClearArt</description>
+ 		<type>image</type>
+ 		<id>159357</id>
+ 	    	<posX>1450</posX>
+      		<posY>658</posY>
+      		<width>407</width>
+      		<height>212</height>
+ 		<texture>#TVSeries.Play.ClearArt</texture>
+ 		<keepaspectratio>yes</keepaspectratio>
+ 		<centered>yes</centered>
+   		<align>center</align>
+ 		<zoom>no</zoom>
+ 		<valign>top</valign>
+ 		<visible>!control.hasfocus(995121)</visible>
+ 	</control>
+
+ 	<control>
+ 		<description>Series ClearLogo</description>
+ 		<type>image</type>
+ 		<id>159358</id>
+ 	    	<posX>1450</posX>
+      		<posY>710</posY>
+      		<width>400</width>
+      		<height>155</height>
+ 		<texture>#TVSeries.Play.ClearLogo</texture> 		
+ 		<centered>yes</centered>
+   		<align>center</align> 		
+ 		<valign>bottom</valign>
+ 		<visible>!control.hasthumb(159357)+!control.hasfocus(995121)</visible>
+ 	</control>
+
+	
+ 	<control>
+ 		<description>Moving Pictures ClearArt</description>
+ 		<type>image</type>
+ 		<id>357951</id>
+ 	    	<posX>1445</posX>
+      		<posY>658</posY>
+      		<width>407</width>
+      		<height>212</height>
+		<texture>..\..\..\Thumbs\ClearArt\Movies\#Play.Current.IMDBNumber</texture>
+ 		<keepaspectratio>yes</keepaspectratio>
+ 		<centered>yes</centered>
+   		<align>center</align>
+ 		<zoom>no</zoom>
+ 		<valign>top</valign>
+ 		<visible>!control.hasfocus(995121)</visible>
+ 	</control>
+
+ 	<control>
+ 		<description>Moving Pictures ClearLogo</description>
+ 		<type>image</type>
+ 		<id>357952</id>
+ 	    	<posX>1450</posX>
+      		<posY>710</posY>
+      		<width>400</width>
+      		<height>155</height>
+		<texture>..\..\..\Thumbs\ClearLogo\Movies\#Play.Current.IMDBNumber</texture> 		
+ 		<centered>yes</centered>
+   		<align>center</align> 		
+ 		<valign>bottom</valign>
+ 		<visible>!control.hasthumb(357951)+!control.hasfocus(995121)</visible>
+ 	</control>
+
+ 	<control>
+ 		<description>Movie ClearArt</description>
+ 		<type>image</type>
+ 		<id>753951</id>
+ 	    	<posX>1450</posX>
+      		<posY>658</posY>
+      		<width>407</width>
+      		<height>212</height>
+		<texture>..\..\..\Thumbs\ClearArt\Movies\#Play.Current.IMDBNumber.png</texture>
+ 		<keepaspectratio>yes</keepaspectratio>
+ 		<centered>yes</centered>
+   		<align>center</align>
+ 		<zoom>no</zoom>
+ 		<valign>top</valign>
+ 		<visible>!control.hasfocus(995121)</visible>
+ 	</control>
+
+ 	<control>
+ 		<description>Movie ClearLogo</description>
+ 		<type>image</type>
+ 		<id>0</id>
+ 	    	<posX>1450</posX>
+      		<posY>710</posY>
+      		<width>400</width>
+      		<height>155</height>
+		<texture>..\..\..\Thumbs\ClearLogo\Movies\#Play.Current.IMDBNumber.png</texture> 		
+ 		<centered>yes</centered>
+   		<align>center</align> 		
+ 		<valign>bottom</valign>
+ 		<visible>!control.hasthumb(753951)+!control.hasfocus(995121)</visible>
+ 	</control>
+
+ 	<control>
+ 		<description>mvCentral ClearArt</description>
+ 		<type>image</type>
+ 		<id>1122</id>
+ 	    	<posX>1450</posX>
+      		<posY>710</posY>
+      		<width>407</width>
+      		<height>212</height>
+		<texture>..\..\..\Thumbs\ClearArt\Music\#Play.Current.mvArtist.png</texture>
+ 		<keepaspectratio>yes</keepaspectratio>
+ 		<centered>yes</centered>
+   		<align>center</align>
+ 		<zoom>no</zoom>
+ 		<valign>top</valign>
+ 		<visible>!control.hasfocus(995121)</visible>
+ 	</control>
+ 	
+ 	<!-- -->
+
+		<!-- ClearArt/ClearLogo DVDArt-->
+
+			<control>
+     		<description>Series ClearArt</description>
+     		<type>image</type>
+     		<id>159360</id>
+     	    	<posX>1450</posX>
+      		<posY>658</posY>
+      		<width>407</width>
+      		<height>212</height>
+     		<texture>#TVSeries.Play.DVDArt.ClearArt</texture>
+     		<keepaspectratio>yes</keepaspectratio>
+     		<centered>yes</centered>
+       		<align>center</align>
+     		<zoom>no</zoom>
+     		<valign>top</valign>
+     		<visible>![control.hasthumb(159357) | control.hasthumb(159358) | control.hasfocus(995121]</visible>
+     	</control>
+		
+		<control>
+     		<description>Series ClearLogo</description>
+     		<type>image</type>
+     		<id>0</id>
+     	    	<posX>1450</posX>
+      		<posY>710</posY>
+      		<width>400</width>
+      		<height>155</height>
+     		<texture>#TVSeries.Play.DVDArt.ClearLogo</texture>     		
+     		<centered>yes</centered>
+       		<align>center</align>     		
+     		<valign>bottom</valign>
+     		<visible>![control.hasthumb(159360) | control.hasthumb(159357) | control.hasthumb(159358) | control.hasfocus(995121]</visible>
+     	</control>
+
+	<control>
+     		<description>Moving Pictures ClearArt</description>
+     		<type>image</type>
+     		<id>3579526</id>
+     	    	<posX>1450</posX>
+      		<posY>658</posY>
+      		<width>407</width>
+      		<height>212</height>
+    		<texture>..\..\..\thumbs\Movies\ClearArt\FullSize\#Play.Current.IMDBNumber</texture>
+     		<keepaspectratio>yes</keepaspectratio>
+     		<centered>yes</centered>
+       		<align>center</align>
+     		<zoom>no</zoom>
+     		<valign>top</valign>
+     		<visible>![control.hasthumb(357951) | control.hasthumb(357952) | control.hasthumb(753951) | control.hasthumb(159360) | control.hasfocus(995121]</visible>
+     	</control>
+
+     	<control>
+     		<description>Moving Pictures ClearLogo</description>
+     		<type>image</type>
+     		<id>0</id>
+     	    	<posX>1450</posX>
+      		<posY>710</posY>
+      		<width>400</width>
+      		<height>155</height>
+    		<texture>..\..\..\thumbs\MovingPictures\ClearLogo\FullSize\#Play.Current.IMDBNumber</texture>     		
+     		<centered>yes</centered>
+       		<align>center</align>     		
+     		<valign>bottom</valign>
+     		<visible>![control.hasthumb(357951) | control.hasthumb(357952) | control.hasthumb(753951) | control.hasthumb(3579526) | control.hasthumb(159360) | control.hasfocus(995121]</visible>
+     	</control>
+	
+
+	</controls>
+</window>
