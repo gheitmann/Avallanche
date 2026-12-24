@@ -8,10 +8,26 @@ fanart home layouts and a BasicHome editor.
 
 | Item | Value |
 |---|---|
-| Version | **1.6.1** (port of Avallanche 1.6.0.9, 18.07.2014) |
-| Package | `dist/Avallanche-1.6.1.0-MP139.mpe1` - 2131 files, 184 MB |
+| Version | **1.6.2** (port of Avallanche 1.6.0.9, 18.07.2014) |
+| Package | `dist/Avallanche-1.6.2.0-MP139.mpe1` - 2522 files, 183 MB |
 | Resolution | 1920x1080 (`references.xml`, skin engine 1.4.0.0) - no scaling needed |
 | Verified in | MediaPortal 1.39 x64 and x86 (`Main: Skin is Avallanche using theme Skin default`) |
+
+## Plugin layouts in the skin
+
+Since 1.6.2 the package carries the plugin layouts and media the skin owns:
+391 files that plugin packages used to install into the Avallanche folder
+(VeraControl, MyPipes, Frustration, Trakt, MySports, MyFilms, MyHexxagon,
+MyVideoImporter, MP-TVSeries, MovingPictures, WorldPlaces and 32 more plugins),
+plus `ClickfinderProgramGuide.xml`, `movingpictures.xml` and `TVSeries.xml` with
+the plugins' invisible compatibility stub controls appended to the existing
+layouts.
+
+Open: the older Avallanche layouts of six plugins do not define every control
+the current plugin builds look up (`myextensions2.xml`, `MyFilms.xml`,
+`myprograms.xml`, `ShowTimesGUI.xml`, `VolumeControl.xml`, `WorldClock.xml`).
+Those plugin packages must keep shipping their own layouts until the skin
+layouts are updated.
 
 ## What the port changes
 

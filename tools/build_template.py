@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""Builds the MediaPortalExtension.xml for the Avallanche 1.6.1.0 (MP 1.39) port."""
+"""Builds the MediaPortalExtension.xml for the Avallanche 1.6.2.0 (MP 1.39) port."""
 from __future__ import annotations
 
 import copy
@@ -15,7 +15,7 @@ ORIGINAL = os.path.join(ROOT, "_incoming", "Avallanche.zip")
 OUT = os.path.join(ROOT, "packaging", "template.xml")
 NS = uuid.UUID("9a4f1c27-6d3b-4e85-b0c2-7f5d8e1a6b34")
 SKIN_DEST = r"%Skin%\Avallanche"
-VERSION = (1, 6, 1, 0)
+VERSION = (1, 6, 2, 0)
 
 
 def relpath(path: str) -> str:
@@ -70,7 +70,7 @@ def main() -> None:
     ET.SubElement(root, "Version").text = "2.0"
 
     deps = ET.SubElement(ET.SubElement(root, "Dependencies"), "Items")
-    message = ("Avallanche 1.6.1 targets MediaPortal 1.39. Other MP1 releases are unverified; "
+    message = ("Avallanche 1.6.2 targets MediaPortal 1.39. Other MP1 releases are unverified; "
                "continue only if the skin engine is available.")
     dependency(deps, "MediaPortal", (1, 4, 0, 0), (1, 999, 999, 999), True, message)
     dependency(deps, "Installer", (1, 4, 0, 0), (1, 999, 999, 999), True, message)
@@ -79,7 +79,7 @@ def main() -> None:
     root.append(original_sections())
 
     general = ET.SubElement(root, "GeneralInfo")
-    ET.SubElement(general, "Name").text = "Avallanche 1.6.1 (MP 1.39)"
+    ET.SubElement(general, "Name").text = "Avallanche 1.6.2 (MP 1.39)"
     ET.SubElement(general, "Id").text = str(NS)
     ET.SubElement(general, "Author").text = "sweborn; 1.39 port by gheitmann"
     ET.SubElement(general, "HomePage").text = "https://github.com/gheitmann/Avallanche"
@@ -91,6 +91,12 @@ def main() -> None:
         "home layouts and a BasicHome editor. Unofficial MediaPortal 1.39 port (x86 and x64), "
         "original by sweborn.")
     ET.SubElement(general, "VersionDescription").text = (
+        "1.6.2: The skin now carries the plugin layouts and media it owns. 391 files that "
+        "plugin packages used to install into the Avallanche skin folder (VeraControl, MyPipes, "
+        "Frustration, Trakt, MySports, MyFilms, MyHexxagon, MyVideoImporter, MP-TVSeries, "
+        "MovingPictures, WorldPlaces and 32 more plugins) are part of this package. "
+        "ClickfinderProgramGuide.xml, movingpictures.xml and TVSeries.xml add the plugins' "
+        "invisible compatibility stub controls; the rest of those layouts is unchanged. "
         "1.6.1: MediaPortal 1.39 port of Avallanche 1.6.0.9 (2014). The 13 font names the skin "
         "referenced but never defined (mediastream*, Font8, Font20, fontB16, font13tvg, "
         "font18bold, AvalonLight16, menu, -) are now defined in fonts.xml as Avallanche aliases. "
@@ -104,7 +110,7 @@ def main() -> None:
         "1.6.0.9: last upstream release by sweborn.")
     ET.SubElement(general, "DevelopmentStatus").text = "Stable"
     ET.SubElement(general, "OnlineLocation")
-    ET.SubElement(general, "ReleaseDate").text = "2026-12-14T00:00:00"
+    ET.SubElement(general, "ReleaseDate").text = "2026-12-24T00:00:00"
     ET.SubElement(general, "Tags").text = "skin,avallanche,1920x1080,fanart"
     ET.SubElement(general, "Location")
     ET.SubElement(general, "PlatformCompatibility").text = "AnyCPU"
