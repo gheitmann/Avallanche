@@ -107,3 +107,9 @@ Package 1.6.6.0 rebuilt with the replaced layout member(s) (tree/Avallanche/MyFi
 WorldPlaces 2.1.22 no longer installs skin files; the skin owns its WorldPlaces layouts. `tree/Avallanche/WorldPlaces.xml`, `tree/Avallanche/WorldPlacesOverlay.xml` now carry WorldPlaces 2.1.22 layouts from the plugin repository Skins/Avallanche: status label id 8, list facade view, map image id 51 (#WorldPlaces.LocationItemMapImage), zoom button id 5 (#WorldPlaces.TranslationZoomMap), overlay #WorldPlaces.OverlayImage/#WorldPlaces.OverlayFooter.
 
 Package 1.6.7.0 rebuilt with the replaced layout member(s); bytes otherwise identical to the previous package. P4 sweep in both portable clients: WorldPlaces window 7981 opens on all 21 selectable skins x64 and x86, 0 missing controls, 0 skin errors (logs/sweep-wp-fix-x64.log, logs/sweep-wp-fix-x86.log).
+
+## WorldClock layout (1.6.8.0)
+
+WorldClock 2.0.4 no longer installs skin files; the skin owns its WorldClock layout. `tree/Avallanche/WorldClock.xml` now carry the invisible compatibility stub controls for the WorldClock plugin's [SkinControl] bindings (4 headerLabel, 5 footerLabel, 6 profileLabel).
+
+Package 1.6.8.0 rebuilt with the replaced layout member(s); bytes otherwise identical to the previous package. P4 sweep after tree sync and after standalone install in both portable clients: WorldClock window 7978 opens on x64 and x86, 0 missing controls, 0 log errors, 0 skin errors (logs/sweep-worldclock-fix-x64.log, -x86.log, logs/sweep-worldclock-final-x64.log, -x86.log).
