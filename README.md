@@ -8,8 +8,8 @@ fanart home layouts and a BasicHome editor.
 
 | Item | Value |
 |---|---|
-| Version | **1.6.2** (port of Avallanche 1.6.0.9, 18.07.2014) |
-| Package | `dist/Avallanche-1.6.2.0-MP139.mpe1` - 2522 files, 183 MB |
+| Version | **1.6.3** (port of Avallanche 1.6.0.9, 18.07.2014) |
+| Package | `dist/Avallanche-1.6.3.0-MP139.mpe1` - 2522 files, 183 MB |
 | Resolution | 1920x1080 (`references.xml`, skin engine 1.4.0.0) - no scaling needed |
 | Verified in | MediaPortal 1.39 x64 and x86 (`Main: Skin is Avallanche using theme Skin default`) |
 
@@ -28,6 +28,10 @@ the current plugin builds look up (`myextensions2.xml`, `MyFilms.xml`,
 `myprograms.xml`, `ShowTimesGUI.xml`, `VolumeControl.xml`, `WorldClock.xml`).
 Those plugin packages must keep shipping their own layouts until the skin
 layouts are updated.
+
+## 1.6.3 — MyPrograms layout
+
+`myprograms.xml` adapted to the 1.39 MyPrograms layout contract: View-As is a menubutton (control 2), Switch View moves to the views menubutton (control 5), Refresh becomes control 4, and the window carries the invisible sort button stub (control 3). MyPrograms no longer logs missing control ids or button type conversion errors for Avallanche. P4 sweep after standalone install into both portable clients: MyPrograms window 3 opens on x64 and x86, 0 missing controls, 0 log errors, 0 skin errors.
 
 ## What the port changes
 
