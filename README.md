@@ -9,7 +9,7 @@ fanart home layouts and a BasicHome editor.
 | Item | Value |
 |---|---|
 | Version | **1.6.3** (port of Avallanche 1.6.0.9, 18.07.2014) |
-| Package | `dist/Avallanche-1.6.3.0-MP139.mpe1` - 2522 files, 183 MB |
+| Package | `dist/Avallanche-1.6.4.0-MP139.mpe1` - 2522 files, 183 MB |
 | Resolution | 1920x1080 (`references.xml`, skin engine 1.4.0.0) - no scaling needed |
 | Verified in | MediaPortal 1.39 x64 and x86 (`Main: Skin is Avallanche using theme Skin default`) |
 
@@ -85,3 +85,7 @@ test client, not a skin defect.
 Credits: Avallanche by sweborn, based on Avalon by Team Maya (joostzilla, ncoh,
 dlarge500). Port and fixes by gheitmann. MediaPortal is a trademark of its
 respective owners.
+
+## Changes
+
+- 1.6.4.0: MPEIPlugin compatibility stub controls added to the Extensions layouts where the skin's older layout lacked the bound control ids (myextensions2.xml 9/10/11, myextensions2settings.xml 3, myextensions2info.xml 9); P4 sweep after standalone install into both portable clients: MPEIPlugin window 801 opens on all 21 complete skins x64 and x86 with 0 missing controls, 0 skin errors.

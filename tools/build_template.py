@@ -15,7 +15,7 @@ ORIGINAL = os.path.join(ROOT, "_incoming", "Avallanche.zip")
 OUT = os.path.join(ROOT, "packaging", "template.xml")
 NS = uuid.UUID("9a4f1c27-6d3b-4e85-b0c2-7f5d8e1a6b34")
 SKIN_DEST = r"%Skin%\Avallanche"
-VERSION = (1, 6, 3, 0)
+VERSION = (1, 6, 4, 0)
 
 
 def relpath(path: str) -> str:
@@ -70,7 +70,7 @@ def main() -> None:
     ET.SubElement(root, "Version").text = "2.0"
 
     deps = ET.SubElement(ET.SubElement(root, "Dependencies"), "Items")
-    message = ("Avallanche 1.6.3 targets MediaPortal 1.39. Other MP1 releases are unverified; "
+    message = ("Avallanche 1.6.4 targets MediaPortal 1.39. Other MP1 releases are unverified; "
                "continue only if the skin engine is available.")
     dependency(deps, "MediaPortal", (1, 4, 0, 0), (1, 999, 999, 999), True, message)
     dependency(deps, "Installer", (1, 4, 0, 0), (1, 999, 999, 999), True, message)
@@ -79,7 +79,7 @@ def main() -> None:
     root.append(original_sections())
 
     general = ET.SubElement(root, "GeneralInfo")
-    ET.SubElement(general, "Name").text = "Avallanche 1.6.3 (MP 1.39)"
+    ET.SubElement(general, "Name").text = "Avallanche 1.6.4 (MP 1.39)"
     ET.SubElement(general, "Id").text = str(NS)
     ET.SubElement(general, "Author").text = "sweborn; 1.39 port by gheitmann"
     ET.SubElement(general, "HomePage").text = "https://github.com/gheitmann/Avallanche"
@@ -91,7 +91,7 @@ def main() -> None:
         "home layouts and a BasicHome editor. Unofficial MediaPortal 1.39 port (x86 and x64), "
         "original by sweborn.")
     ET.SubElement(general, "VersionDescription").text = (
-        "1.6.3: myprograms.xml adapted to the 1.39 MyPrograms layout contract: the layout and views menu buttons are menubuttons (controls 2 and 5), refresh is control 4 and the window carries the invisible sort button stub (control 3). "
+        "1.6.4: myextensions2.xml, myextensions2info.xml and myextensions2settings.xml carry the invisible MPEIPlugin compatibility stub controls (10 Show Only Stable, 11 Show Only Compatible, 9 Screenshots). 1.6.3: myprograms.xml adapted to the 1.39 MyPrograms layout contract: the layout and views menu buttons are menubuttons (controls 2 and 5), refresh is control 4 and the window carries the invisible sort button stub (control 3). "
         "1.6.2: The skin now carries the plugin layouts and media it owns. 391 files that "
         "plugin packages used to install into the Avallanche skin folder (VeraControl, MyPipes, "
         "Frustration, Trakt, MySports, MyFilms, MyHexxagon, MyVideoImporter, MP-TVSeries, "
