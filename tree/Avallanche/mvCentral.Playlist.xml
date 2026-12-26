@@ -3,6 +3,8 @@
   <id>112012</id>
   <defaultcontrol>50</defaultcontrol>
   <allowoverlay>yes</allowoverlay>
+	<define>#mvCentral.Album.Rating:0</define>
+	<define>#mvCentral.Track.Rating:0</define>
   <define>#shadow.dark:ff000000</define>
   <define>#header.label:#currentmodule</define>
   <define>#usePlayFanart:Yes</define>
@@ -430,7 +432,7 @@
 			<type>image</type>
 			<posX>664</posX>
 			<posY>775</posY>			
-			<texture>star#mvCentral.Track.Rating.png</texture>
+			<texture>star.png</texture>
 			<visible>[facadeview.smallicons|facadeview.largeicons]</visible>
 			<animation effect="fade" delay="500" time="250">WindowOpen</animation>
 			<animation effect="fade" time="100">WindowClose</animation>

@@ -80,6 +80,7 @@
         
         <control Style="InfoValue">
             <description>GPU Usage value</description>
+			<type>label</type>
             <id>1</id>
             <posX>1300</posX>
             <posY>190</posY>

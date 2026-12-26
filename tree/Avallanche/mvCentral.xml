@@ -4,6 +4,8 @@
 	<id>112011</id>
 	<defaultcontrol>50</defaultcontrol>
 	<allowoverlay>yes</allowoverlay>
+	<define>#mvCentral.Album.Rating:0</define>
+	<define>#mvCentral.Track.Rating:0</define>
 	<define>#useSelectedFanart:Yes</define>
     
 	<controls>
@@ -397,7 +399,7 @@
 				<type>image</type>
 				<posX>664</posX>
 				<posY>775</posY>				
-				<texture>star#mvCentral.Album.Rating.png</texture>
+				<texture>star.png</texture>
 				<visible>[facadeview.smallicons|facadeview.largeicons]+string.equals(#mvCentral.AlbumView,true)</visible>
 				<animation effect="fade" delay="500" time="250">WindowOpen</animation>
 				<animation effect="fade" time="100">WindowClose</animation>
@@ -525,7 +527,7 @@
 			<type>image</type>
 			<posX>664</posX>
 			<posY>775</posY>			
-			<texture>star#mvCentral.Track.Rating.png</texture>
+			<texture>star.png</texture>
 			<visible>[facadeview.smallicons|facadeview.largeicons]+string.equals(#mvCentral.TrackView,true)</visible>
 			<animation effect="fade" delay="500" time="250">WindowOpen</animation>
 			<animation effect="fade" time="100">WindowClose</animation>
@@ -946,7 +948,7 @@
 				<height>35</height>
 				<font>font12</font>
 				<align>left</align>
-				<texture>star#mvCentral.Album.Rating.png</texture>
+				<texture>star.png</texture>
 				<visible>Control.HasFocus(80)+[facadeview.list]+string.equals(#mvCentral.AlbumView,true)</visible>
 				<animation effect="fade" time="0">WindowClose</animation>
 				<animation effect="slide" time="450" start="1200,0">visible</animation>
@@ -1016,7 +1018,7 @@
 				<height>35</height>
 				<font>font12</font>
 				<align>left</align>
-				<texture>star#mvCentral.Track.Rating.png</texture>
+				<texture>star.png</texture>
 				<visible>Control.HasFocus(80)+[facadeview.list]+string.equals(#mvCentral.TrackView,true)</visible>
 				<animation effect="fade" time="0">WindowClose</animation>
 				<animation effect="slide" time="450" start="1200,0">visible</animation>
@@ -1456,7 +1458,7 @@
         <control Style="HiddenMenuItems">
           <description>Search Youtube.FM</description>
           <id>12</id>
-          <type>button</type>
+          <type>progress</type>
           <textureFocus>hiddenmenu_item_selected.png</textureFocus>
           <textureNoFocus>-</textureNoFocus>
           <width>499</width>
