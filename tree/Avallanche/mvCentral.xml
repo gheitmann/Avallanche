@@ -535,7 +535,7 @@
 
 		<control>
 			<description>Video resolution</description>
-			<id>1</id>
+			<id>0</id>
 			<type>image</type>
 			<posX>1420</posX>
 			<posY>816</posY>		
@@ -549,7 +549,7 @@
 
 		<control>
 			<description>Videocodec</description>
-			<id>1</id>
+			<id>0</id>
 			<type>image</type>
 			<posX>1500</posX>
 			<posY>816</posY>		
@@ -563,7 +563,7 @@
 
 		<control>
 			<description>Audio Codecs</description>
-			<id>1</id>
+			<id>0</id>
 			<type>image</type>
 			<posX>1580</posX>
 			<posY>816</posY>
@@ -578,7 +578,7 @@
 
 		<control>
 			<description>Audio Channels</description>
-			<id>1</id>
+			<id>0</id>
 			<type>image</type>
 			<posX>1660</posX>
 			<posY>816</posY>		
@@ -592,7 +592,7 @@
 
 		<control>
 			<description>Aspect ratio</description>
-			<id>1</id>
+			<id>0</id>
 			<type>image</type>
 			<posX>1730</posX>
 			<posY>816</posY>
@@ -754,7 +754,7 @@
 			<!--::: Artist, Album, Track Screen - Listview Level 1,2,3 :::-->
 			<control>
 				<description>Artist/Album/Track (Artist/Album/Track View - Submenu)</description>
-				<id>1</id>
+				<id>0</id>
 				<type>label</type>
 				<posX>800</posX>
 				<posY>150</posY>
@@ -1135,7 +1135,7 @@
 		<!--                              HIDDEN MENU                             -->
 		<!-- ******************************************************************** -->
 		<control>
-			<id>1</id>
+			<id>0</id>
 			<type>image</type>
 			<posX>0</posX>
 			<posY>440</posY>
@@ -1148,7 +1148,7 @@
 		</control>
 
 		<control>
-			<id>1</id>
+			<id>0</id>
 			<type>image</type>
 			<posX>858</posX>
 			<posY>0</posY>
@@ -1171,7 +1171,7 @@
         
       <!--<control>
         <type>image</type>
-        <id>1</id>
+        <id>0</id>
         <width>1920</width>
         <height>1080</height>
         <texture>semi_trans_back_hidden_menu.png</texture>
@@ -1182,7 +1182,7 @@
         
       <control>
         <type>image</type>
-        <id>1</id>
+        <id>0</id>
         <posX>-17</posX>
         <posY>0</posY>
         <width>634</width>
@@ -1197,7 +1197,7 @@
         
       <control>
         <type>image</type>
-        <id>1</id>
+        <id>0</id>
         <posY>375</posY>
         <posX>116</posX>
         <width>369</width>
@@ -1212,7 +1212,7 @@
         
       <control>
         <type>image</type>
-        <id>1</id>
+        <id>0</id>
         <posX>116</posX>
         <posY>650</posY>
         <width>369</width>
@@ -1228,7 +1228,7 @@
       <control Style="HiddenMenuMenu">
         <description>Menu label</description>
         <type>label</type>
-        <id>1</id>
+        <id>0</id>
         <posX>128</posX>
         <posY>65</posY>
         <label>924</label>        
@@ -1398,7 +1398,7 @@
         <control>
           <description>Empty button</description>
           <type>button</type>
-          <id>1</id>
+          <id>0</id>
           <textureFocus>-</textureFocus>
           <textureNoFocus>-</textureNoFocus>
           <width>499</width>

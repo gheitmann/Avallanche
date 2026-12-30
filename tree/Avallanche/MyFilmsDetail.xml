@@ -661,7 +661,7 @@
 		<control>
 			<description>Actors 1 Label</description>
 			<type>label</type>
-			<id>1</id>
+			<id>0</id>
 			<posX>585</posX>
 			<posY>805</posY>
 			<width>1039</width>
@@ -690,7 +690,7 @@
 		<control>
 			<description>Actors 2 Label</description>
 			<type>label</type>
-			<id>1</id>
+			<id>0</id>
 			<posX>795</posX>
 			<posY>805</posY>
 			<width>1039</width>
@@ -719,7 +719,7 @@
 		<control>
 			<description>Actors 3 Label</description>
 			<type>label</type>
-			<id>1</id>
+			<id>0</id>
 			<posX>1025</posX>
 			<posY>805</posY>
 			<width>1039</width>
@@ -748,7 +748,7 @@
 		<control>
 			<description>Actors 4 Label</description>
 			<type>label</type>
-			<id>1</id>
+			<id>0</id>
 			<posX>1255</posX>
 			<posY>805</posY>
 			<width>1039</width>
@@ -777,7 +777,7 @@
 		<control>
 			<description>Actors 5 Label</description>
 			<type>label</type>
-			<id>1</id>
+			<id>0</id>
 			<posX>1485</posX>
 			<posY>805</posY>
 			<width>1039</width>
@@ -1440,7 +1440,7 @@
 		<control>
 			<type>image</type>
 			<description>Info Frame</description>			
-			<id>1</id>
+			<id>0</id>
 			<posX>587</posX>
 			<posY>834</posY>
 			<width>1041</width>
@@ -1454,7 +1454,7 @@
 		<control>
 			<type>image</type>
 			<description>Info Frame</description>			
-			<id>1</id>
+			<id>0</id>
 			<posX>297</posX>
 			<posY>906</posY>
 			<width>247</width>
@@ -1468,7 +1468,7 @@
 		<control>
 			<description>Languages label</description>
 			<type>label</type>
-			<id>1</id>
+			<id>0</id>
 			<posX>594</posX>
 			<posY>914</posY>
 			<label>#myfilms.db.languages.label:</label>
@@ -1482,7 +1482,7 @@
 		<control>
 			<description>Subtitle label </description>
 			<type>label</type>
-			<id>1</id>
+			<id>0</id>
 			<posX>904</posX>
 			<posY>914</posY>
 			<label>|  #myfilms.db.subtitles.label:</label>
@@ -1496,7 +1496,7 @@
 		<control>
 			<description>Languages value</description>
 			<type>fadelabel</type>
-			<id>1</id>
+			<id>0</id>
 			<posX>740</posX>
 			<posY>914</posY>
 			<label>#myfilms.db.languages.value</label>
@@ -1510,7 +1510,7 @@
 		<control>
 			<description>Subtitles value</description>
 			<type>fadelabel</type>
-			<id>1</id>
+			<id>0</id>
 			<posX>1029</posX>
 			<posY>914</posY>
 			<label>#myfilms.db.subtitles.value</label>
@@ -1572,7 +1572,7 @@
 		<control>
 			<type>fadelabel</type>
 			<description>Title (FullColor Fanart View)</description>
-			<id>1</id>
+			<id>0</id>
 			<posX>270</posX>
 			<posY>906</posY>
 			<width>1390</width>
@@ -1603,7 +1603,7 @@
 			<animation effect="fade" time="100">WindowOpen</animation>
 			<animation effect="fade" time="100">WindowClose</animation>
 			<type>imagelist</type>
-			<id>1</id>
+			<id>0</id>
 			<posX>772</posX>
 			<posY>986</posY>
 			<width>346</width>
@@ -1645,7 +1645,7 @@
 		<!-- 	<control>
 		<type>image</type>
 		<description>Watched Icon</description>
-		<id>1</id>
+		<id>0</id>
 		<posX>352</posX>
 		<posY>245</posY>
 		<width>45</width>
@@ -1659,7 +1659,7 @@
 	<control>
 		<type>image</type>
 		<description>UnWatched Icon</description>
-		<id>1</id>
+		<id>0</id>
 		<posX>352</posX>
 		<posY>245</posY>
 		<width>45</width>
@@ -1677,7 +1677,7 @@
 		<control>
 			<description>Movie available Info Label</description>
 			<type>fadelabel</type>
-			<id>1</id>
+			<id>0</id>
 			<posX>342</posX>
 			<posY>914</posY>
 			<width>80</width>
@@ -1691,7 +1691,7 @@
 		<control>
 			<description>Movie unavailable Icon</description>
 			<type>image</type>
-			<id>1</id>
+			<id>0</id>
 			<posX>297</posX>
 			<posY>911</posY>
 			<width>38</width>
@@ -1707,7 +1707,7 @@
 		<control>
 			<description>Movie available Icon</description>
 			<type>image</type>
-			<id>1</id>
+			<id>0</id>
 			<posX>297</posX>
 			<posY>911</posY>
 			<width>38</width>
@@ -1723,7 +1723,7 @@
 		<control>
 			<description>Movie available Icon</description>
 			<type>image</type>
-			<id>1</id>
+			<id>0</id>
 			<posX>297</posX>
 			<posY>911</posY>
 			<width>38</width>
@@ -1741,7 +1741,7 @@
 		<control>
 			<description>Trailer available Info Label</description>
 			<type>fadelabel</type>
-			<id>1</id>
+			<id>0</id>
 			<posX>480</posX>
 			<posY>914</posY>
 			<width>80</width>
@@ -1769,7 +1769,7 @@
 		<control>
 			<description>Trailer unavailable Icon</description>
 			<type>image</type>
-			<id>1</id>
+			<id>0</id>
 			<posX>435</posX>
 			<posY>911</posY>
 			<width>38</width>
@@ -1785,7 +1785,7 @@
 		<control>
 			<description>Trailer available Icon</description>
 			<type>image</type>
-			<id>1</id>
+			<id>0</id>
 			<posX>435</posX>
 			<posY>911</posY>
 			<width>38</width>
@@ -1801,7 +1801,7 @@
 		<control>
 			<description>Trailer available Icon</description>
 			<type>image</type>
-			<id>1</id>
+			<id>0</id>
 			<posX>435</posX>
 			<posY>911</posY>
 			<width>38</width>
@@ -1930,7 +1930,7 @@
 		<control>
 			<animation effect="slide" start="-60,0" end="0,0" tween="quadratic" easing="in" time="250" delay="400">WindowOpen</animation>
 			<animation effect="slide" start="0,0" end="-60,0" tween="quadratic" easing="in" time="250" delay="100">WindowClose</animation>
-			<id>1</id>
+			<id>0</id>
 			<type>image</type>
 			<posX>0</posX>
 			<posY>440</posY>
