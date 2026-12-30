@@ -141,7 +141,7 @@
 		<control>
 			<description>Fanart Overlay</description>
 			<type>image</type>
-			<id>1</id>
+			<id>0</id>
 			<posX>0</posX>
 			<posY>0</posY>
 			<width>1920</width>
@@ -153,7 +153,7 @@
 		<control>
 			<description>background listview poster enabled</description>
 			<type>image</type>
-			<id>1</id>
+			<id>0</id>
 			<posX>-107</posX>
 			<posY>115</posY>
 			<width>1040</width>
@@ -175,7 +175,7 @@
 		<control>
 			<description>background listview</description>
 			<type>image</type>
-			<id>1</id>
+			<id>0</id>
 			<posX>0</posX>
 			<posY>0</posY>
 			<width>1920</width>
@@ -207,7 +207,7 @@
 		<control>
 			<description>background filmstrip</description>
 			<type>image</type>
-			<id>1</id>
+			<id>0</id>
 			<posX>0</posX>
 			<posY>0</posY>
 			<width>1920</width>
@@ -278,7 +278,7 @@
     <control>
       <description>Selected Artist Label</description>
       <type>fadelabel</type>
-      <id>1</id>
+      <id>0</id>
       <posX>390</posX>
       <posY>800</posY>
       <width>925</width>
@@ -291,7 +291,7 @@
     <control>
       <description>Selected item Label</description>
       <type>fadelabel</type>
-      <id>1</id>
+      <id>0</id>
       <posX>390</posX>
       <posY>850</posY>
       <width>900</width>
@@ -308,7 +308,7 @@
      <control>
 	<description>Selected item Label</description>
 	<type>fadelabel</type>
-	<id>1</id>
+	<id>0</id>
 	<posX>1832</posX>
 	<posY>956</posY>
 	<width>1170</width>
@@ -440,7 +440,7 @@
 			
 		<control>
 			<description>Video resolution</description>
-			<id>1</id>
+			<id>0</id>
 			<type>image</type>
 			<posX>1420</posX>
 			<posY>816</posY>		
@@ -454,7 +454,7 @@
 
 		<control>
 			<description>Videocodec</description>
-			<id>1</id>
+			<id>0</id>
 			<type>image</type>
 			<posX>1500</posX>
 			<posY>816</posY>		
@@ -468,7 +468,7 @@
 
 		<control>
 			<description>Audio Codecs</description>
-			<id>1</id>
+			<id>0</id>
 			<type>image</type>
 			<posX>1580</posX>
 			<posY>816</posY>
@@ -483,7 +483,7 @@
 
 		<control>
 			<description>Audio Channels</description>
-			<id>1</id>
+			<id>0</id>
 			<type>image</type>
 			<posX>1660</posX>
 			<posY>816</posY>		
@@ -497,7 +497,7 @@
 
 		<control>
 			<description>Aspect ratio</description>
-			<id>1</id>
+			<id>0</id>
 			<type>image</type>
 			<posX>1730</posX>
 			<posY>816</posY>
@@ -688,7 +688,7 @@
     <!-- **************************************** -->
 
 	<control>
-		<id>1</id>
+		<id>0</id>
 		<type>image</type>
 		<posX>0</posX>
 		<posY>440</posY>
@@ -701,7 +701,7 @@
 		</control>
 
 	<control>
-		<id>1</id>
+		<id>0</id>
 		<type>image</type>
 		<posX>858</posX>
 		<posY>0</posY>
@@ -738,7 +738,7 @@
       </control>
       <control>
         <type>image</type>
-        <id>1</id>
+        <id>0</id>
         <posY>235</posY>
         <posX>116</posX>
         <width>369</width>
@@ -752,7 +752,7 @@
       </control>
       <control>
         <type>image</type>
-        <id>1</id>
+        <id>0</id>
         <posY>775</posY>
         <posX>116</posX>
         <width>369</width>

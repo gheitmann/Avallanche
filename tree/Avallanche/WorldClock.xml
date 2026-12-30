@@ -78,7 +78,7 @@
         	<control>
 			<description>BG</description>
 			<type>image</type>
-			<id>1</id>
+			<id>0</id>
 			<posX>0</posX>
 			<posY>92</posY>
 			<width>1890</width>
@@ -306,7 +306,7 @@
 		<control>
 			<description>Additional Clock 1 Description</description>
 			<type>label</type>
-			<id>91</id>
+			<id>0</id>
 			<posX>990</posX>
 			<posY>165</posY>
 			<align>center</align>
@@ -379,7 +379,7 @@
 		<control>
 			<description>Additional Clock 2 Description</description>
 			<type>label</type>
-			<id>92</id>
+			<id>0</id>
 			<posX>1350</posX>
 			<posY>165</posY>
 			<align>center</align>
@@ -451,7 +451,7 @@
 		<control>
 			<description>Additional Clock 3 Description</description>
 			<type>label</type>
-			<id>93</id>
+			<id>0</id>
 			<posX>1700</posX>
 			<posY>165</posY>
 			<align>center</align>

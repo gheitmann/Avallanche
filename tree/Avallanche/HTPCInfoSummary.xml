@@ -23,7 +23,7 @@
         <control>
             <description>Processor Label</description>
             <type>fadelabel</type>
-            <id>1</id>
+            <id>0</id>
             <posX>700</posX>
             <posY>150</posY>
             <width>150</width>
@@ -39,7 +39,7 @@
         <control>
             <description>Processor Usage Label</description>
             <type>label</type>
-            <id>1</id>
+            <id>0</id>
             <posX>1000</posX>
             <posY>160</posY>
             <label>#HTPCInfo.TranslationProcessorUsage</label>
@@ -67,7 +67,7 @@
         <control>
             <description>GPU Usage label</description>
             <type>label</type>
-            <id>1</id>
+            <id>0</id>
             <posX>1000</posX>
             <posY>190</posY>
             <label>#HTPCInfo.TranslationSensorTypeGraphicProcessorUsage</label>
@@ -95,7 +95,7 @@
         <control>
             <description>Uptime Label</description>
             <type>label</type>
-            <id>1</id>
+            <id>0</id>
             <posX>1000</posX>
             <posY>220</posY>
             <label>#HTPCInfo.TranslationUpTime</label>
@@ -124,7 +124,7 @@
         <control>
             <description>Bootime Label</description>
             <type>label</type>
-            <id>1</id>
+            <id>0</id>
             <posX>1000</posX>
             <posY>250</posY>
             <label>#HTPCInfo.TranslationBootTime</label>
@@ -153,7 +153,7 @@
         <control>
             <description>Memory Image</description>
             <type>image</type>
-            <id>1</id>
+            <id>0</id>
             <posX>605</posX>
             <posY>300</posY>
             <width>64</width>
@@ -168,7 +168,7 @@
         <control>
             <description>Memory Label</description>
             <type>fadelabel</type>
-            <id>1</id>
+            <id>0</id>
             <posX>700</posX>
             <posY>290</posY>
             <label>#HTPCInfo.TranslationMemory</label>
@@ -183,7 +183,7 @@
         <control>
             <description>Memory Usage Label</description>
             <type>label</type>
-            <id>1</id>
+            <id>0</id>
             <posX>1000</posX>
             <posY>315</posY>
             <label>#HTPCInfo.TranslationMemoryUsage</label>
@@ -211,7 +211,7 @@
         <control>
             <description>Pagefile Usage Label</description>
             <type>label</type>
-            <id>1</id>
+            <id>0</id>
             <posX>1000</posX>
             <posY>345</posY>
             <label>#HTPCInfo.TranslationMemoryPagefileUsage</label>
@@ -240,7 +240,7 @@
         <control>
             <description>Alert Status Image</description>
             <type>image</type>
-            <id>1</id>
+            <id>0</id>
             <posX>605</posX>
             <posY>440</posY>
             <width>64</width>
@@ -255,7 +255,7 @@
         <control>
             <description>Alert Status label</description>
             <type>label</type>
-            <id>1</id>
+            <id>0</id>
             <posX>700</posX>
             <posY>430</posY>
 			<font>font11</font>
@@ -269,7 +269,7 @@
         <control>
             <description>Alert system sensor label</description>
             <type>label</type>
-            <id>1</id>
+            <id>0</id>
             <posX>1000</posX>
             <posY>450</posY>
 			<font>font11</font>
@@ -296,7 +296,7 @@
         <control>
             <description>Alert voltage sensor label</description>
             <type>label</type>
-            <id>1</id>
+            <id>0</id>
             <posX>1000</posX>
             <posY>480</posY>
             <label>#HTPCInfo.TranslationSensorVoltage</label>
@@ -323,7 +323,7 @@
         <control>
             <description>Alert system sensor drive label</description>
             <type>label</type>
-            <id>1</id>
+            <id>0</id>
             <posX>1000</posX>
             <posY>510</posY>
 			<font>font11</font>
@@ -351,7 +351,7 @@
         <control>
             <description>Energy Consumption Image</description>
             <type>image</type>
-            <id>1</id>
+            <id>0</id>
             <posX>605</posX>
             <posY>580</posY>
             <width>64</width>
@@ -366,7 +366,7 @@
         <control>
             <description>Energy Consumption Label</description>
             <type>label</type>
-            <id>1</id>
+            <id>0</id>
             <posX>700</posX>
             <posY>570</posY>
             <label>#HTPCInfo.TranslationEnergyConsumption</label>
@@ -394,7 +394,7 @@
         <control>
             <description>SMART Status Image</description>
             <type>image</type>
-            <id>1</id>
+            <id>0</id>
             <posX>605</posX>
             <posY>690</posY>
             <width>64</width>
@@ -409,7 +409,7 @@
         <control>
             <description>SMART Status Label</description>
             <type>label</type>
-            <id>1</id>
+            <id>0</id>
             <posX>700</posX>
             <posY>680</posY>
             <label>#HTPCInfo.TranslationSMART</label>
@@ -423,7 +423,7 @@
         <control>
             <description>smart disk 1 label</description>
             <type>label</type>
-            <id>1</id>
+            <id>0</id>
             <posX>1000</posX>
             <posY>690</posY>
             <label>#HTPCInfo.Drive1SMARTDiskName</label>
@@ -451,7 +451,7 @@
         <control>
             <description>smart disk 2 label</description>
             <type>label</type>
-            <id>1</id>
+            <id>0</id>
             <posX>1000</posX>
             <posY>730</posY>
             <label>#HTPCInfo.Drive2SMARTDiskName</label>
@@ -479,7 +479,7 @@
         <control>
             <description>smart disk 3 label</description>
             <type>label</type>
-            <id>1</id>
+            <id>0</id>
             <posX>1000</posX>
             <posY>770</posY>
             <label>#HTPCInfo.Drive3SMARTDiskName</label>
@@ -507,7 +507,7 @@
         <control>
             <description>smart disk 4 label</description>
             <type>label</type>
-            <id>1</id>
+            <id>0</id>
             <posX>1000</posX>
             <posY>810</posY>
             <label>#HTPCInfo.Drive4SMARTDiskName</label>

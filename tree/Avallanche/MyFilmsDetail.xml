@@ -1292,7 +1292,7 @@
                         <posY>400</posY>
                         <width>245</width>
                         <height>245</height>
-                        <texture>..\..\..\thumbs\CDArt\Movies\cd.png</texture>
+                        texturecd.png..\..\..\thumbs\CDArt\Movies\cd.png
                         <keepaspectratio>yes</keepaspectratio>
 			<visible>![Control.HasFocus(10099)|control.hasfocus(10100)]</visible>
 			<animation effect="slide" start="0" end="0,-125" time="3000" delay="800" tween="back" condition="control.IsVisible(10000)" reversible="false">WindowOpen</animation>							
@@ -1402,7 +1402,7 @@
 			<animation effect="fade" time="100">WindowClose</animation>
 			<description>Thumbnail with no video playing</description>
 			<type>image</type>
-			<id>2024</id>
+			<id>0</id>
 			<posX>305</posX>
 			<posY>354</posY>
 			<width>250</width>
@@ -1624,7 +1624,7 @@
 		<control>
 			<description>Rating Value</description>
 			<type>label</type>
-			<id>2061</id>
+			<id>0</id>
 			<posX>1108</posX>
 			<posY>980</posY>
 			<label>#myfilms.db.rating.value</label>
@@ -1917,7 +1917,7 @@
       <fadetime>1000</fadetime>
       <loop>yes</loop>
       <align>center</align>
-      <valign>center</valign>
+      <valign>middle</valign>
       <randomize>true</randomize>
       <visible>Control.isvisible(45)+Control.HasFocus(10001)</visible>
       <animation effect="fade" time="250">visiblechange</animation>
