@@ -1,5 +1,13 @@
 # Avallanche for MediaPortal 1.39
 
+## Original project
+
+- Original repository: https://forum.team-mediaportal.com/threads/avallanche-a-skin-based-on-avalon.119852
+- Original author(s): sweborn
+- Licence: No licence file was included in the original package; no licence is claimed and all rights remain with the author.
+- This repository is an unofficial MediaPortal 1.39 port maintained by the
+  Mediaportal-Plugin-Team. All credit for the original work remains with its authors.
+
 Unofficial port of the **Avallanche** skin (sweborn; based on Avalon) to
 MediaPortal 1.39, x86 and x64. Avallanche is a light, clean 1920x1080 skin with
 fanart home layouts and a BasicHome editor.
