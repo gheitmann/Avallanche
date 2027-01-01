@@ -16,8 +16,8 @@ fanart home layouts and a BasicHome editor.
 
 | Item | Value |
 |---|---|
-| Version | **1.6.3** (port of Avallanche 1.6.0.9, 18.07.2014) |
-| Package | `dist/Avallanche-1.6.4.0-MP139.mpe1` - 2522 files, 183 MB |
+| Version | **1.6.12.1** (port of Avallanche 1.6.0.9, 18.07.2014) |
+| Package | `dist/Avallanche-1.6.12.1-MP139.mpe1` - 2523 payload files, 191,408,898 bytes |
 | Resolution | 1920x1080 (`references.xml`, skin engine 1.4.0.0) - no scaling needed |
 | Verified in | MediaPortal 1.39 x64 and x86 (`Main: Skin is Avallanche using theme Skin default`) |
 
